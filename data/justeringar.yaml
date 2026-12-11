@@ -1,0 +1,12 @@
+# Finjustering av det som hämtas automatiskt. Ange evenemangens id (syns i adressfältet efter #e= när kortet är öppet).
+dolj:         # visas inte på sidan
+  - gbg-0d32ea1b6f       # Wicked (Göteborgsoperan) – inte för småbarn
+  - kungalv-d11fe82795   # Kungälvs lovsida – mest för 12+
+  - vs-021df6e513        # GameSpace – datorspel för större barn
+  - vs-29fff309ed        # Fotoutställning på folkhögskolan
+toppval:      # får märket "Helgens tips"
+  - kungalv-006b40d43f   # Pettson får julbesök, Mimers teater
+  - gbg-bd51d8d839       # Julmarknad på Tofta herrgård (djur + lekplats)
+  - kungalv-ee9581fa41   # Luciatåg EPA-edition
+  - gbg-be32340551       # Alfons Åberg firar jul
+  - vs-0e7c3a61ae        # Julmarknad Skålldals ekomejeri, Kode

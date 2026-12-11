@@ -1,0 +1,83 @@
+{
+ "uppdaterad": "2026-12-11T15:44:02Z",
+ "kalla": "SMHI",
+ "dagar": {
+  "2026-12-11": {
+   "tmax": -2.8,
+   "tmin": -4.6,
+   "nederbord": 0.0,
+   "ikon": "🌤️",
+   "text": "Nästan klart"
+  },
+  "2026-12-12": {
+   "tmax": -3.5,
+   "tmin": -6.6,
+   "nederbord": 0.0,
+   "ikon": "☀️",
+   "text": "Klart"
+  },
+  "2026-12-13": {
+   "tmax": -4.5,
+   "tmin": -6.6,
+   "nederbord": 0.0,
+   "ikon": "☁️",
+   "text": "Mulet"
+  },
+  "2026-12-14": {
+   "tmax": -2.0,
+   "tmin": -5.1,
+   "nederbord": 0.0,
+   "ikon": "⛅",
+   "text": "Växlande moln"
+  },
+  "2026-12-15": {
+   "tmax": 4.2,
+   "tmin": -2.2,
+   "nederbord": 0.5,
+   "ikon": "☁️",
+   "text": "Mulet"
+  },
+  "2026-12-16": {
+   "tmax": 6.8,
+   "tmin": 4.2,
+   "nederbord": 1.1,
+   "ikon": "☁️",
+   "text": "Mulet"
+  },
+  "2026-12-17": {
+   "tmax": 5.6,
+   "tmin": 3.9,
+   "nederbord": 2.1,
+   "ikon": "🌦️",
+   "text": "Lätta regnskurar"
+  },
+  "2026-12-18": {
+   "tmax": 4.0,
+   "tmin": 3.2,
+   "nederbord": 1.8,
+   "ikon": "🌦️",
+   "text": "Lätta regnskurar"
+  },
+  "2026-12-19": {
+   "tmax": 4.0,
+   "tmin": 3.1,
+   "nederbord": 1.7,
+   "ikon": "🌦️",
+   "text": "Lätta regnskurar"
+  },
+  "2026-12-20": {
+   "tmax": 3.5,
+   "tmin": 2.3,
+   "nederbord": 0.9,
+   "ikon": "⛅",
+   "text": "Halvklart"
+  },
+  "2026-12-21": {
+   "tmax": 2.4,
+   "tmin": 1.2,
+   "nederbord": 0.5,
+   "ikon": "⛅",
+   "text": "Halvklart"
+  }
+ }
+}

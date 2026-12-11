@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Vad händer i helgen?</title>
+  <meta name="description" content="Familjeutflykter och evenemang runt Kungälv, helg för helg.">
+  <meta name="theme-color" content="#f6f1e7">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Helgen">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topp">
+    <div class="topp-rad">
+      <div>
+        <p class="overrubrik">Utflykter runt <span id="ort">Kungälv</span></p>
+        <h1>Vad händer i helgen?</h1>
+      </div>
+      <nav class="lagen" aria-label="Vy">
+        <button type="button" class="lage aktiv" data-vy="helg">Helger</button>
+        <button type="button" class="lage" data-vy="framat">Framåt</button>
+        <button type="button" class="lage" data-vy="sparat">Sparat <span id="sparat-antal" class="bricka" hidden></span></button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Helgvyn -->
+    <section id="vy-helg" class="vy">
+      <div class="helgvaljare-ram">
+        <button type="button" class="pil" id="pil-vanster" aria-label="Föregående helger">‹</button>
+        <div id="helgvaljare" class="helgvaljare" role="tablist" aria-label="Välj helg"></div>
+        <button type="button" class="pil" id="pil-hoger" aria-label="Fler helger">›</button>
+      </div>
+
+      <div class="helg-huvud">
+        <div>
+          <h2 id="helg-rubrik"></h2>
+          <p id="helg-undertext" class="helg-undertext"></p>
+        </div>
+        <div id="vader" class="vader" aria-label="Väder"></div>
+      </div>
+
+      <div id="filter" class="filter" role="group" aria-label="Filter">
+        <button type="button" class="chip" data-filter="inne">🏠 Inne</button>
+        <button type="button" class="chip" data-filter="ute">🌲 Ute</button>
+        <button type="button" class="chip" data-filter="gratis">Gratis</button>
+        <button type="button" class="chip" data-filter="nara">Under 20 min</button>
+        <button type="button" class="chip" data-filter="bebis">Funkar för bebis</button>
+      </div>
+
+      <div id="helg-innehall"></div>
+    </section>
+
+    <!-- Framåtvyn -->
+    <section id="vy-framat" class="vy" hidden>
+      <div class="framat-intro">
+        <h2>Blicka framåt</h2>
+        <p>Lov, långhelger och evenemang som brukar komma tillbaka. Datum med ”ca” är uppskattade från tidigare år.</p>
+      </div>
+      <div id="framat-innehall" class="tidslinje"></div>
+    </section>
+
+    <!-- Sparat -->
+    <section id="vy-sparat" class="vy" hidden>
+      <div class="framat-intro">
+        <h2>Sparat</h2>
+        <p>Det du stjärnmarkerat sparas på den här enheten. Dela ett kort med 📤 så hamnar det hos den andra.</p>
+      </div>
+      <div id="sparat-innehall"></div>
+    </section>
+  </main>
+
+  <footer class="fot">
+    <a id="tipsa" class="tipsa" href="#" target="_blank" rel="noopener">➕ Tipsa om ett evenemang</a>
+    <p id="uppdaterad" class="uppdaterad"></p>
+  </footer>
+
+  <dialog id="detalj" class="detalj" aria-labelledby="detalj-rubrik">
+    <article>
+      <button type="button" class="stang" id="stang" aria-label="Stäng">✕</button>
+      <div id="detalj-innehall"></div>
+    </article>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

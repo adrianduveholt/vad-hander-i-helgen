@@ -1,0 +1,37 @@
+name: Tipsa om ett evenemang
+description: Lägg till något ni sett, till exempel på Facebook.
+title: "Tips: "
+labels: [tips]
+body:
+  - type: input
+    id: titel
+    attributes: { label: Vad, placeholder: "Julmarknad på Fontin" }
+    validations: { required: true }
+  - type: input
+    id: datum
+    attributes: { label: Datum, description: "ÅÅÅÅ-MM-DD", placeholder: "2026-12-19" }
+    validations: { required: true }
+  - type: input
+    id: tid
+    attributes: { label: Tid, description: "Valfritt, t.ex. 11:00–15:00", placeholder: "11:00–15:00" }
+  - type: input
+    id: slutdatum
+    attributes: { label: Slutdatum, description: "Bara om det pågår flera dagar" }
+  - type: input
+    id: plats
+    attributes: { label: Plats, placeholder: "Fontin, Kungälv" }
+  - type: input
+    id: ort
+    attributes: { label: Ort, placeholder: "Kungälv" }
+  - type: input
+    id: lank
+    attributes: { label: Länk, description: "Facebook-evenemang eller annan sida" }
+  - type: input
+    id: pris
+    attributes: { label: Pris, placeholder: "Gratis" }
+  - type: dropdown
+    id: miljo
+    attributes: { label: Inne eller ute, options: [Vet ej, Inne, Ute, Både och] }
+  - type: textarea
+    id: beskrivning
+    attributes: { label: Om evenemanget, description: "Kort, gärna vad som passar barnen" }

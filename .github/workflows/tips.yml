@@ -1,0 +1,37 @@
+# Ett tips via issue-formuläret läggs till i data/tips.yaml och sidan publiceras om.
+# Bara repoägaren och inbjudna medarbetare kan lägga till tips (repot är publikt).
+name: Tips
+on:
+  issues:
+    types: [opened, labeled]
+permissions:
+  contents: write
+  issues: write
+  actions: write
+jobs:
+  lagg-till:
+    if: contains(github.event.issue.labels.*.name, 'tips') && contains(fromJSON('["OWNER","COLLABORATOR","MEMBER"]'), github.event.issue.author_association)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pyyaml
+      - name: Lägg till tipset
+        id: tips
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_NR: ${{ github.event.issue.number }}
+        run: python tools/tips_fran_issue.py >> "$GITHUB_OUTPUT"
+      - name: Spara och publicera
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "helgen-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/tips.yaml
+          git commit -m "Tips: ${{ steps.tips.outputs.titel }} (#${{ github.event.issue.number }})"
+          git pull --rebase && git push
+          gh workflow run publicera.yml
+          gh issue close ${{ github.event.issue.number }} --comment "Tack! ${{ steps.tips.outputs.titel }} ligger på sidan om ett par minuter."

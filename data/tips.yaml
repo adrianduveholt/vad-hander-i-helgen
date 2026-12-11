@@ -1,0 +1,4 @@
+# Manuellt tipsade evenemang (t.ex. från Facebook). Läggs till via "Tipsa"-knappen på sidan,
+# eller skriv direkt här. Fält: titel, start (ÅÅÅÅ-MM-DD eller ÅÅÅÅ-MM-DDTHH:MM), slut, plats, ort,
+# url, pris, miljo (inne/ute/blandat), beskrivning. Gamla tips sorteras bort automatiskt efter datum.
+tips: []

@@ -1,0 +1,27 @@
+{
+  "_info": "Framåtblicken. lov = skollov i Kungälv (https://www.kungalv.se/lasarstider), inklusive omgivande helger. aterkommande = evenemang som brukar komma tillbaka; ca=true betyder uppskattat datum från tidigare år. Röda dagar räknas ut automatiskt på sidan.",
+  "lov": [
+    { "namn": "Jullov", "fran": "2026-12-19", "till": "2027-01-10" },
+    { "namn": "Sportlov", "fran": "2027-02-13", "till": "2027-02-21" },
+    { "namn": "Påsklov", "fran": "2027-03-26", "till": "2027-04-04" },
+    { "namn": "Lovdag", "fran": "2027-05-07", "till": "2027-05-07" },
+    { "namn": "Sommarlov", "fran": "2027-06-11", "till": "2027-08-15", "ca": true },
+    { "namn": "Höstlov", "fran": "2027-10-30", "till": "2027-11-07", "ca": true },
+    { "namn": "Jullov", "fran": "2027-12-18", "till": "2028-01-09", "ca": true }
+  ],
+  "aterkommande": [
+    { "titel": "Valborgsbrasor", "emoji": "🔥", "ort": "Kungälv med omnejd", "beskrivning": "Brasor och vårsång på många håll. Lokala firanden brukar annonseras i slutet av april.", "datum": [{ "fran": "2027-04-30" }] },
+    { "titel": "Lisebergs säsongsstart", "emoji": "🎡", "ort": "Göteborg", "beskrivning": "Parken öppnar för vårsäsongen, med Kaninlandet för de minsta.", "url": "https://www.liseberg.se", "datum": [{ "fran": "2027-04-24", "ca": true }] },
+    { "titel": "Vetenskapsfestivalen", "emoji": "🔬", "ort": "Göteborg", "beskrivning": "Gratis experiment och prova-på för hela familjen på flera ställen i stan.", "datum": [{ "fran": "2027-04-22", "till": "2027-04-25" }] },
+    { "titel": "Minivarvet och Lilla Varvet", "emoji": "🏃", "ort": "Slottsskogen, Göteborg", "beskrivning": "Barnloppen i samband med Göteborgsvarvet. Minivarvet är för de allra minsta.", "datum": [{ "fran": "2027-05-22", "till": "2027-05-23" }] },
+    { "titel": "Nationaldagsfirande", "emoji": "🇸🇪", "ort": "Kungälv", "beskrivning": "Firanden runt om i kommunen och i Göteborg. Programmet brukar komma i maj.", "datum": [{ "fran": "2027-06-06" }] },
+    { "titel": "Midsommarfirande", "emoji": "💐", "ort": "Kungälv med omnejd", "beskrivning": "Dans kring stången på många håll. Håll utkik efter lokala firanden i hembygdsföreningar och på gårdar.", "datum": [{ "fran": "2027-06-25" }] },
+    { "titel": "Träbåtsfestivalen", "emoji": "⛵", "ort": "Skärhamn", "beskrivning": "Båtar, musik och marknad i hamnen på Tjörn.", "datum": [{ "fran": "2027-07-02", "till": "2027-07-04" }] },
+    { "titel": "Sekelskiftesdagarna i Marstrand", "emoji": "🎩", "ort": "Marstrand", "beskrivning": "Marstrand klär sig i sekelskiftesmiljö.", "datum": [{ "fran": "2027-08-05", "ca": true }] },
+    { "titel": "Göteborgs kulturkalas", "emoji": "🎪", "ort": "Göteborg", "beskrivning": "Stadsfest med massor av gratis barnprogram. Brukar vara i mitten av augusti.", "datum": [{ "fran": "2027-08-11", "till": "2027-08-15", "ca": true }] },
+    { "titel": "Halloween på Liseberg", "emoji": "🎃", "ort": "Göteborg", "beskrivning": "Pumpor och höstpynt i parken under höstlovet; mysigt även för små barn på dagtid.", "url": "https://www.liseberg.se", "datum": [{ "fran": "2027-10-01", "till": "2027-11-07", "ca": true }] },
+    { "titel": "Julmarknad på Tofta herrgård", "emoji": "🎄", "ort": "Lycke", "beskrivning": "Klassisk julmarknad i herrgårdsmiljö med öppen ladugård och lekplats. En tradition sedan över 40 år, helgerna före jul.", "url": "https://www.toftaherrgardmagasinet.com/", "datum": [{ "fran": "2027-11-27", "till": "2027-12-12", "ca": true }] },
+    { "titel": "Jul på Liseberg", "emoji": "✨", "ort": "Göteborg", "beskrivning": "Julmarknad, ljus och djur i parken.", "url": "https://www.liseberg.se", "datum": [{ "fran": "2027-11-13", "till": "2027-12-30", "ca": true }] },
+    { "titel": "Kronhusjul", "emoji": "🕯️", "ort": "Göteborg", "beskrivning": "Julhantverk i Kronhusbodarna, gratis.", "datum": [{ "fran": "2027-11-24", "till": "2027-12-20", "ca": true }] }
+  ]
+}
