@@ -33,13 +33,15 @@ jobs:
         run: python collector/collect.py
         continue-on-error: true
       - name: Spara ny data i repot
+        continue-on-error: true   # misslyckad sparning ska inte stoppa publiceringen
         run: |
           git config user.name "helgen-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add app/data
           if ! git diff --cached --quiet; then
             git commit -m "Uppdatera evenemang och väder [skip ci]"
-            git pull --rebase --autostash && git push
+            # Krockar det med en annan körnings data vinner den här (nyare) körningens filer.
+            git pull --rebase --autostash -X theirs && git push
           fi
       - uses: actions/configure-pages@v5
       - name: Bygg den fristående filen (helgen.html)
