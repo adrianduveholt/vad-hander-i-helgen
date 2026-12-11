@@ -88,7 +88,10 @@
   };
 
   /* ---------- Data ---------- */
-  const hamta = f => fetch(f, { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).catch(() => null);
+  // Fristående (sparad) version: hämta färsk data från den publicerade sidan, annars den inbakade kopian.
+  const FRI = window.HELGEN_FRISTAENDE;
+  const hamta = f => fetch(FRI ? FRI.bas + f : f, { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).catch(() => null)
+    .then(j => j || (FRI ? FRI.data[f] || null : null));
   let DATA = { events: [], platser: [], kalender: { lov: [], aterkommande: [] }, vader: {}, uppdaterad: null };
 
   function restid(e) {
@@ -397,7 +400,7 @@
   }
 
   async function dela(e) {
-    const url = `${location.origin}${location.pathname}#e=${encodeURIComponent(e.id)}`;
+    const url = `${FRI ? FRI.bas : location.origin + location.pathname}#e=${encodeURIComponent(e.id)}`;
     const text = `${e.titel}${e.typ === 'plats' ? '' : `, ${DAGAR[e._start.getDay()]} ${e._start.getDate()} ${MAN_KORT[e._start.getMonth()]}`}`;
     try {
       if (navigator.share) await navigator.share({ title: e.titel, text, url });

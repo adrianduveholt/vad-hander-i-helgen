@@ -42,6 +42,8 @@ jobs:
             git pull --rebase --autostash && git push
           fi
       - uses: actions/configure-pages@v5
+      - name: Bygg den fristående filen (helgen.html)
+        run: python tools/bygg_fristaende.py
       - uses: actions/upload-pages-artifact@v3
         with:
           path: app

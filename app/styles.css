@@ -212,3 +212,27 @@ a.fpost:hover, button.fpost:hover { background: var(--yta); }
   .skelett { height: 200px; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; scroll-behavior: auto !important; } }
+
+/* Mobil: flikarna blir en fast rad längst ned (tumvänligt, känns som en app på hemskärmen). */
+.lage .ph { display: none; }
+@media (max-width: 640px) {
+  .topp { padding-bottom: 0; }
+  .lagen {
+    position: fixed; left: 12px; right: 12px; bottom: max(12px, env(safe-area-inset-bottom)); z-index: 5;
+    justify-content: space-around; padding: 6px; background: color-mix(in srgb, var(--kort) 94%, transparent);
+    backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+    box-shadow: 0 0 0 1px var(--linje), 0 10px 30px rgb(10 20 14 / .18);
+  }
+  .lage { flex: 1; flex-direction: column; gap: 2px; padding: 7px 4px 6px; font-size: .74rem; position: relative; }
+  .lage .ph { display: block; font-size: 1.35rem; }
+  .lage .bricka { position: absolute; top: 2px; left: calc(50% + 8px); }
+  body { padding-bottom: calc(84px + env(safe-area-inset-bottom)); }
+  .toast { bottom: calc(96px + env(safe-area-inset-bottom)); }
+  .filter { flex-wrap: nowrap; overflow-x: auto; margin: 0 -20px 8px; padding: 0 20px 4px; scrollbar-width: none; }
+  .filter::-webkit-scrollbar { display: none; }
+  .chip { flex: none; }
+  .helg-huvud { margin-top: 8px; }
+  .detalj { width: 100vw; max-width: 100vw; max-height: 92dvh; margin: auto 0 0; border-radius: 20px 20px 0 0; }
+  .detalj-text { padding-bottom: max(22px, env(safe-area-inset-bottom)); }
+}
+@media (prefers-reduced-transparency: reduce) { .lagen { background: var(--kort); backdrop-filter: none; } }

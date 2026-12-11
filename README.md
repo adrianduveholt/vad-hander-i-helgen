@@ -38,3 +38,10 @@ Varje evenemang är en dict med `titel`, `start` (ISO-datum eller datum+tid), oc
 `ort`, `lat`/`lon`, `pris`, `beskrivning`, `url`, `bild`. Sätt `_familjekalla: True` om källan
 redan bara innehåller barn-/familjeevenemang; annars sållar `common.passar_smabarn` på nyckelord.
 En källa som kraschar stoppar inte de andra; dess senaste data behålls.
+
+## Fristående fil (sparad HTML)
+
+`tools/bygg_fristaende.py` bakar ihop hela sidan till `app/helgen.html`: css, js, typsnitt, ikoner och en
+kopia av datan i en enda fil. Publiceringen bygger den varje gång, och den laddas ned via "Spara som fil"
+längst ned på sidan. Den sparade filen hämtar färsk data från den publicerade sidan när den har nät, och
+visar den inbakade kopian när den saknar nät. Filen ligger inte i git.
