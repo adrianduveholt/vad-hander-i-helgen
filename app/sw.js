@@ -1,6 +1,6 @@
 // Nätet först (data uppdateras varje natt), cachen när nätet saknas. Höj VERSION vid ändring av appfilerna.
-const VERSION = 'helgen-v3';
-const FILES = ['./', 'index.html', 'styles.css', 'app.js', 'config.js', 'manifest.webmanifest', 'icons/icon.svg', 'fonts/fonts.css', 'fonts/BricolageGrotesque.woff2', 'fonts/Figtree.woff2', 'vendor/phosphor/regular.css', 'vendor/phosphor/fill.css', 'vendor/phosphor/Phosphor.woff2', 'vendor/phosphor/Phosphor-Fill.woff2'];
+const VERSION = 'helgen-v4';
+const FILES = ['./', 'index.html', 'styles.css', 'app.js', 'config.js', 'manifest.webmanifest', 'icons/icon.svg', 'fonts/fonts.css', 'fonts/Archivo.woff2', 'fonts/Doto.woff2', 'vendor/phosphor/regular.css', 'vendor/phosphor/fill.css', 'vendor/phosphor/Phosphor.woff2', 'vendor/phosphor/Phosphor-Fill.woff2'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
 });

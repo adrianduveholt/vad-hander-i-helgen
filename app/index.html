@@ -5,14 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Vad händer i helgen?</title>
   <meta name="description" content="Familjeutflykter och evenemang runt Kungälv, helg för helg.">
-  <meta name="theme-color" content="#f2f3ee" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#111714" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#0d0f10">
+  <script>/* Temat sätts före första målningen så att sidan inte blinkar. */
+    (function () { var t = localStorage.getItem('helgen-tema') || 'auto';
+      if (t === 'auto') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'perrong' : 'tidtabell';
+      document.documentElement.dataset.tema = t; })();</script>
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="icons/icon-180.png">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="Helgen">
-  <link rel="preload" href="fonts/BricolageGrotesque.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/Archivo.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="vendor/phosphor/regular.css">
   <link rel="stylesheet" href="vendor/phosphor/fill.css">
   <link rel="stylesheet" href="styles.css">
@@ -20,8 +23,8 @@
 <body>
   <header class="topp">
     <div class="topp-rad">
-      <div>
-        <p class="overrubrik">Utflykter runt <span id="ort">Kungälv</span></p>
+      <div class="skylt">
+        <p class="overrubrik">Avgångar från <span id="ort">Kungälv</span></p>
         <h1>Vad händer i helgen?</h1>
       </div>
       <nav class="lagen" aria-label="Vy">
@@ -29,6 +32,10 @@
         <button type="button" class="lage" data-vy="framat"><i class="ph ph-binoculars" aria-hidden="true"></i><span>Framåt</span></button>
         <button type="button" class="lage" data-vy="sparat"><i class="ph ph-star" aria-hidden="true"></i><span>Sparat</span> <span id="sparat-antal" class="bricka" hidden></span></button>
       </nav>
+      <div class="temaval">
+        <button type="button" class="temaknapp" id="temaknapp" aria-expanded="false" aria-controls="temapanel" aria-label="Byt färgtema"><i class="ph ph-palette" aria-hidden="true"></i></button>
+        <div id="temapanel" class="temapanel" hidden role="group" aria-label="Färgtema"></div>
+      </div>
     </div>
   </header>
 
@@ -41,13 +48,7 @@
         <button type="button" class="pil" id="pil-hoger" aria-label="Fler helger"><i class="ph ph-caret-right"></i></button>
       </div>
 
-      <div class="helg-huvud">
-        <div>
-          <h2 id="helg-rubrik"></h2>
-          <p id="helg-undertext" class="helg-undertext"></p>
-        </div>
-        <div id="vader" class="vader" aria-label="Väder"></div>
-      </div>
+      <section id="prognos" class="prognos" aria-live="polite"></section>
 
       <div id="filter" class="filter" role="group" aria-label="Filter">
         <button type="button" class="chip" data-filter="inne"><i class="ph ph-house"></i>Inne</button>
@@ -57,7 +58,7 @@
         <button type="button" class="chip" data-filter="bebis"><i class="ph ph-baby"></i>Funkar för bebis</button>
       </div>
 
-      <div id="helg-innehall"><div class="dag"><div class="kortrutnat" aria-label="Laddar"><div class="skelett"></div><div class="skelett"></div><div class="skelett"></div><div class="skelett"></div></div></div></div>
+      <div id="helg-innehall"><section class="tavla" aria-label="Laddar"><div class="tavla-huvud"><span class="skelett-text"></span></div><div class="skelett"></div><div class="skelett"></div><div class="skelett"></div><div class="skelett"></div></section></div>
     </section>
 
     <!-- Framåtvyn -->
@@ -66,7 +67,7 @@
         <h2>Blicka framåt</h2>
         <p>Lov, långhelger och evenemang som brukar komma tillbaka. Datum med "ca" är uppskattade från tidigare år.</p>
       </div>
-      <div id="framat-innehall" class="tidslinje"></div>
+      <div id="framat-innehall" class="tavlor"></div>
     </section>
 
     <!-- Sparat -->
