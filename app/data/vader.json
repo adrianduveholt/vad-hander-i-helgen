@@ -1,13 +1,13 @@
 {
- "uppdaterad": "2026-12-11T16:16:15Z",
+ "uppdaterad": "2026-12-11T16:30:42Z",
  "kalla": "SMHI",
  "dagar": {
   "2026-12-11": {
    "tmax": -3.3,
    "tmin": -4.6,
    "nederbord": 0.0,
-   "ikon": "🌤️",
-   "text": "Nästan klart"
+   "ikon": "☀️",
+   "text": "Klart"
   },
   "2026-12-12": {
    "tmax": -3.5,
