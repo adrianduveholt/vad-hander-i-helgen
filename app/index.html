@@ -5,15 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Vad händer i helgen?</title>
   <meta name="description" content="Familjeutflykter och evenemang runt Kungälv, helg för helg.">
-  <meta name="theme-color" content="#f6f1e7">
+  <meta name="theme-color" content="#f2f3ee" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#111714" media="(prefers-color-scheme: dark)">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="icons/icon-180.png">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="Helgen">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;700&display=swap">
+  <link rel="preload" href="fonts/BricolageGrotesque.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="vendor/phosphor/regular.css">
+  <link rel="stylesheet" href="vendor/phosphor/fill.css">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -35,9 +36,9 @@
     <!-- Helgvyn -->
     <section id="vy-helg" class="vy">
       <div class="helgvaljare-ram">
-        <button type="button" class="pil" id="pil-vanster" aria-label="Föregående helger">‹</button>
+        <button type="button" class="pil" id="pil-vanster" aria-label="Föregående helger"><i class="ph ph-caret-left"></i></button>
         <div id="helgvaljare" class="helgvaljare" role="tablist" aria-label="Välj helg"></div>
-        <button type="button" class="pil" id="pil-hoger" aria-label="Fler helger">›</button>
+        <button type="button" class="pil" id="pil-hoger" aria-label="Fler helger"><i class="ph ph-caret-right"></i></button>
       </div>
 
       <div class="helg-huvud">
@@ -49,21 +50,21 @@
       </div>
 
       <div id="filter" class="filter" role="group" aria-label="Filter">
-        <button type="button" class="chip" data-filter="inne">🏠 Inne</button>
-        <button type="button" class="chip" data-filter="ute">🌲 Ute</button>
-        <button type="button" class="chip" data-filter="gratis">Gratis</button>
-        <button type="button" class="chip" data-filter="nara">Under 20 min</button>
-        <button type="button" class="chip" data-filter="bebis">Funkar för bebis</button>
+        <button type="button" class="chip" data-filter="inne"><i class="ph ph-house"></i>Inne</button>
+        <button type="button" class="chip" data-filter="ute"><i class="ph ph-tree"></i>Ute</button>
+        <button type="button" class="chip" data-filter="gratis"><i class="ph ph-tag"></i>Gratis</button>
+        <button type="button" class="chip" data-filter="nara"><i class="ph ph-car-simple"></i>Under 20 min</button>
+        <button type="button" class="chip" data-filter="bebis"><i class="ph ph-baby"></i>Funkar för bebis</button>
       </div>
 
-      <div id="helg-innehall"></div>
+      <div id="helg-innehall"><div class="dag"><div class="kortrutnat" aria-label="Laddar"><div class="skelett"></div><div class="skelett"></div><div class="skelett"></div><div class="skelett"></div></div></div></div>
     </section>
 
     <!-- Framåtvyn -->
     <section id="vy-framat" class="vy" hidden>
       <div class="framat-intro">
         <h2>Blicka framåt</h2>
-        <p>Lov, långhelger och evenemang som brukar komma tillbaka. Datum med ”ca” är uppskattade från tidigare år.</p>
+        <p>Lov, långhelger och evenemang som brukar komma tillbaka. Datum med "ca" är uppskattade från tidigare år.</p>
       </div>
       <div id="framat-innehall" class="tidslinje"></div>
     </section>
@@ -72,20 +73,20 @@
     <section id="vy-sparat" class="vy" hidden>
       <div class="framat-intro">
         <h2>Sparat</h2>
-        <p>Det du stjärnmarkerat sparas på den här enheten. Dela ett kort med 📤 så hamnar det hos den andra.</p>
+        <p>Det du stjärnmarkerat sparas på den här enheten. Dela ett kort så hamnar det hos den andra.</p>
       </div>
       <div id="sparat-innehall"></div>
     </section>
   </main>
 
   <footer class="fot">
-    <a id="tipsa" class="tipsa" href="#" target="_blank" rel="noopener">➕ Tipsa om ett evenemang</a>
+    <a id="tipsa" class="tipsa" href="#" target="_blank" rel="noopener"><i class="ph ph-plus-circle"></i>Tipsa om ett evenemang</a>
     <p id="uppdaterad" class="uppdaterad"></p>
   </footer>
 
   <dialog id="detalj" class="detalj" aria-labelledby="detalj-rubrik">
     <article>
-      <button type="button" class="stang" id="stang" aria-label="Stäng">✕</button>
+      <button type="button" class="stang" id="stang" aria-label="Stäng"><i class="ph ph-x"></i></button>
       <div id="detalj-innehall"></div>
     </article>
   </dialog>

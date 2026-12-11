@@ -1,4 +1,4 @@
-/* Vad händer i helgen? – statisk sida som läser data/*.json och visar helg för helg. */
+/* Vad händer i helgen? Statisk sida som läser data/*.json och visar helg för helg. */
 (() => {
   'use strict';
   const C = window.HELGEN;
@@ -84,7 +84,7 @@
 
   const spann = (a, b) => {
     if (iso(a) === iso(b)) return `${a.getDate()} ${MAN_KORT[a.getMonth()]}`;
-    return a.getMonth() === b.getMonth() ? `${a.getDate()}–${b.getDate()} ${MAN_KORT[a.getMonth()]}` : `${a.getDate()} ${MAN_KORT[a.getMonth()]}–${b.getDate()} ${MAN_KORT[b.getMonth()]}`;
+    return a.getMonth() === b.getMonth() ? `${a.getDate()}-${b.getDate()} ${MAN_KORT[a.getMonth()]}` : `${a.getDate()} ${MAN_KORT[a.getMonth()]} - ${b.getDate()} ${MAN_KORT[b.getMonth()]}`;
   };
 
   /* ---------- Data ---------- */
@@ -118,7 +118,7 @@
     else { const { _start, _slut, _min, _langd, ...rent } = post; sparat[post.id] = { ...rent, sparad: iso(new Date()) }; }
     localStorage.setItem(SPAR_NYCKEL, JSON.stringify(sparat));
     uppdateraSparatAntal();
-    toast(sparat[post.id] ? '⭐ Sparad' : 'Borttagen från sparat');
+    toast(sparat[post.id] ? 'Sparad' : 'Borttagen från sparat');
   }
   function uppdateraSparatAntal() {
     const n = Object.keys(sparat).length, b = $('#sparat-antal');
@@ -140,9 +140,10 @@
 
   /* ---------- Kort ---------- */
   const KATEGORI = {
-    jul: ['🎄', 'gran'], musik: ['🎵', 'lila'], teater: ['🎭', 'lila'], natur: ['🌲', 'gran'], bibliotek: ['📚', 'bla'],
-    museum: ['🦕', 'bla'], marknad: ['🛍️', 'sol'], sport: ['⛸️', 'bla'], lek: ['🧸', 'korall'], djur: ['🐐', 'sol'],
-    bad: ['🏊', 'bla'], fest: ['🎉', 'korall'], skapa: ['🎨', 'korall'], film: ['🎬', 'lila'], ovrigt: ['✨', 'sol'],
+    jul: ['tree-evergreen', 'gran'], musik: ['music-notes', 'sol'], teater: ['mask-happy', 'sol'], natur: ['tree', 'gran'],
+    bibliotek: ['books', 'sten'], museum: ['bank', 'sten'], marknad: ['storefront', 'sol'], sport: ['person-simple-run', 'sten'],
+    lek: ['puzzle-piece', 'gran'], djur: ['paw-print', 'gran'], bad: ['swimming-pool', 'sten'], fest: ['confetti', 'sol'],
+    skapa: ['palette', 'sol'], film: ['film-strip', 'sten'], ovrigt: ['sparkle', 'sten'],
   };
   const kat = e => KATEGORI[e.kategori] || KATEGORI.ovrigt;
 
@@ -150,32 +151,31 @@
     if (e.typ === 'plats') return e.oppettider_kort || 'Utflyktsmål';
     if (e._langd > 1) {
       if (block && e._start <= block.fran && e._slut >= block.till) return 'Hela helgen';
-      return `${DAG_KORT[e._start.getDay()]} ${e._start.getDate()}/${e._start.getMonth() + 1} – ${DAG_KORT[e._slut.getDay()]} ${e._slut.getDate()}/${e._slut.getMonth() + 1}`;
+      return `${DAG_KORT[e._start.getDay()]} ${e._start.getDate()}/${e._start.getMonth() + 1} - ${DAG_KORT[e._slut.getDay()]} ${e._slut.getDate()}/${e._slut.getMonth() + 1}`;
     }
     const a = tid(e.start), b = tid(e.slut);
-    return a ? (b && b !== a ? `${a}–${b}` : a) : 'Hela dagen';
+    return a ? (b && b !== a ? `${a}-${b}` : a) : 'Hela dagen';
   }
 
   function kortHTML(e, block, opts = {}) {
-    const [emoji, farg] = kat(e);
+    const [ikon, ton] = kat(e);
     const min = e._min != null ? `${e._min} min` : '';
     const etiketter = [
       e.gratis ? '<span class="etikett gratis">Gratis</span>' : (e.pris ? `<span class="etikett">${esc(e.pris)}</span>` : ''),
       e.miljo === 'inne' ? '<span class="etikett">Inne</span>' : e.miljo === 'ute' ? '<span class="etikett">Ute</span>' : '',
-      e.alder ? `<span class="etikett">${e.alder[0]}–${e.alder[1] >= 99 ? '' : e.alder[1]} år</span>`.replace('– år', '+ år') : '',
+      e.alder ? `<span class="etikett">${e.alder[1] >= 99 ? `${e.alder[0]}+` : `${e.alder[0]}-${e.alder[1]}`} år</span>` : '',
     ].join('');
     const datumrad = opts.visaDatum ? `${DAG_KORT[e._start.getDay()]} ${e._start.getDate()} ${MAN_KORT[e._start.getMonth()]} · ` : '';
     return `
-      <article class="kort ${e.tips ? 'tipsat' : ''}" data-id="${esc(e.id)}" tabindex="0">
-        <div class="kort-bild farg-${farg}">${e.bild ? `<img src="${esc(e.bild)}" alt="" loading="lazy">` : `<span>${emoji}</span>`}
-          ${e.toppval ? '<span class="toppval">Helgens tips</span>' : ''}</div>
+      <article class="kort ${e.tips ? 'tipsat' : ''}" data-id="${esc(e.id)}" tabindex="0" style="--i:${opts.i || 0}">
+        <div class="kort-bild ton-${ton}">${e.bild ? `<img src="${esc(e.bild)}" alt="" loading="lazy" onerror="this.remove()">` : ''}<i class="ph ph-${ikon}" aria-hidden="true"></i></div>
         <div class="kort-text">
           <p class="kort-tid">${datumrad}${esc(tidText(e, block))}</p>
           <h3>${esc(e.titel)}</h3>
           <p class="kort-plats">${esc(e.plats || e.ort || '')}${min ? ` <span class="min">· ${min}</span>` : ''}</p>
           <div class="etiketter">${etiketter}</div>
         </div>
-        <button type="button" class="stjarna ${arSparad(e.id) ? 'pa' : ''}" data-spara="${esc(e.id)}" aria-label="Spara">${arSparad(e.id) ? '★' : '☆'}</button>
+        <button type="button" class="stjarna ${arSparad(e.id) ? 'pa' : ''}" data-spara="${esc(e.id)}" aria-label="${arSparad(e.id) ? 'Ta bort från sparat' : 'Spara'}"><i class="${arSparad(e.id) ? 'ph-fill' : 'ph'} ph-star"></i></button>
       </article>`;
   }
 
@@ -204,6 +204,17 @@
     return Math.ceil(((t - new Date(Date.UTC(t.getUTCFullYear(), 0, 1))) / 864e5 + 1) / 7);
   }
 
+  function vaderIkon(v) {
+    const k = v.kod || 0;
+    if (k === 1) return 'sun';
+    if (k >= 2 && k <= 4) return 'cloud-sun';
+    if (k === 5 || k === 6) return 'cloud';
+    if (k === 7) return 'cloud-fog';
+    if (k === 11 || k === 21) return 'cloud-lightning';
+    if ((k >= 12 && k <= 17) || k >= 22) return 'cloud-snow';
+    if (k >= 8) return 'cloud-rain';
+    return /regn/i.test(v.text || '') ? 'cloud-rain' : /snö/i.test(v.text || '') ? 'cloud-snow' : /klart/i.test(v.text || '') ? 'sun' : 'cloud';
+  }
   function vaderFor(d) { return (DATA.vader.dagar || {})[iso(d)]; }
   const regnigt = v => v && (v.nederbord >= 2 || /regn|snöblandat/i.test(v.text || ''));
 
@@ -218,7 +229,7 @@
 
     // Väder
     const vd = h.dagar.map(d => ({ d, v: vaderFor(d) })).filter(x => x.v);
-    $('#vader').innerHTML = vd.map(({ d, v }) => `<div class="vaderdag" title="${esc(v.text || '')}"><span class="vd-dag">${DAG_KORT[d.getDay()]}</span><span class="vd-ikon">${v.ikon || '·'}</span><span class="vd-temp">${Math.round(v.tmax)}°</span></div>`).join('');
+    $('#vader').innerHTML = vd.map(({ d, v }) => `<div class="vaderdag" title="${esc(v.text || '')}"><span class="vd-dag">${DAG_KORT[d.getDay()]}</span><i class="ph ph-${vaderIkon(v)} vd-ikon" aria-hidden="true"></i><span class="vd-temp">${Math.round(v.tmax)}°</span></div>`).join('');
     const blotHelg = vd.length && vd.every(x => regnigt(x.v));
 
     const iHelgen = DATA.events.filter(e => e._start <= h.till && e._slut >= h.fran && passar(e));
@@ -229,10 +240,11 @@
       || (tid(a.start) || '99').localeCompare(tid(b.start) || '99') || (a._min ?? 99) - (b._min ?? 99);
 
     let html = '';
-    if (blotHelg) html += `<p class="tips-rad">☔ Det ser blött ut, så inomhusförslagen ligger först.</p>`;
+    if (DATA.fel) html += `<div class="tomt"><p class="tomt-ikon"><i class="ph ph-warning"></i></p><p>Evenemangen gick inte att hämta just nu. Utflyktstipsen nedan funkar ändå.</p><button type="button" class="knapp" data-ladda-om="1"><i class="ph ph-arrow-clockwise"></i>Försök igen</button></div>`;
+    if (blotHelg) html += `<p class="tips-rad"><i class="ph ph-umbrella"></i>Det ser blött ut, så inomhusförslagen ligger först.</p>`;
 
     const tips = iHelgen.filter(e => e.toppval).sort(sortera);
-    if (tips.length) html += sektion('Helgens tips', tips, h, 'tipsen');
+    if (tips.length) html += sektion('<i class="ph-fill ph-star"></i>Helgens tips', tips, h, 'tipsen');
     const ovriga = enstaka.filter(e => !e.toppval);
     for (const d of h.dagar) {
       const dagens = ovriga.filter(e => e._langd === 1 && iso(e._start) === iso(d)).sort(sortera);
@@ -240,21 +252,21 @@
       const hd = helgdag(d);
       html += sektion(`${DAGAR[d.getDay()][0].toUpperCase() + DAGAR[d.getDay()].slice(1)} ${d.getDate()} ${MANADER[d.getMonth()]}${hd ? ` <span class="dagnamn">${esc(hd.namn)}</span>` : ''}`, dagens, h);
     }
-    if (!enstaka.length) {
+    if (!enstaka.length && !DATA.fel) {
       const framtid = h.fran > plusDagar(idag, 21);
-      html += `<div class="tomt"><p class="tomt-ikon">${framtid ? '🔭' : '🌤️'}</p><p>${framtid
+      html += `<div class="tomt"><p class="tomt-ikon"><i class="ph ${framtid ? 'ph-binoculars' : 'ph-sun-horizon'}"></i></p><p>${framtid
         ? 'Det är långt kvar, och de flesta arrangörer har inte lagt ut något än. Kolla igen närmare inpå, eller se tipsen nedan.'
         : 'Inga evenemang hittade som passar filtret. Här är några utflykter som alltid funkar.'}</p></div>`;
     }
     const flerdag = ovriga.filter(e => e._langd > 1);
-    if (flerdag.length) html += sektion('Hela helgen <span class="dagnamn">sådant som pågår flera dagar</span>', flerdag.sort(sortera), h);
-    if (pagar.length) html += sektion('Pågår längre <span class="dagnamn">utställningar och säsongsprogram</span>', pagar.filter(e => !e.toppval).sort(sortera), h, 'pagar');
+    if (flerdag.length) html += sektion('Hela helgen <span class="dagnamn dov">sådant som pågår flera dagar</span>', flerdag.sort(sortera), h);
+    if (pagar.length) html += sektion('Pågår längre <span class="dagnamn dov">utställningar och säsongsprogram</span>', pagar.filter(e => !e.toppval).sort(sortera), h, 'pagar');
     html += alltidBra(h, blotHelg, enstaka.length < 4 ? 8 : 4);
     $('#helg-innehall').innerHTML = html;
   }
 
   function sektion(rubrik, lista, block, klass = '') {
-    return `<section class="dag ${klass}"><h3 class="dagrubrik">${rubrik}</h3><div class="kortrutnat">${lista.map(e => kortHTML(e, block)).join('')}</div></section>`;
+    return `<section class="dag ${klass}"><h3 class="dagrubrik">${rubrik}</h3><div class="kortrutnat">${lista.map((e, i) => kortHTML(e, block, { i: Math.min(i, 12) })).join('')}</div></section>`;
   }
 
   function alltidBra(h, blott, antal) {
@@ -266,8 +278,8 @@
     const v = veckonr(h.fran), n = lista.length;
     lista = lista.map((p, i) => ({ p, k: (i * 7 + v * 3) % Math.max(n, 1) })).sort((a, b) => a.k - b.k).map(x => x.p).slice(0, antal);
     if (!lista.length) return '';
-    return `<section class="dag alltidbra"><h3 class="dagrubrik">Alltid bra <span class="dagnamn">utflykter som inte kräver ett evenemang</span></h3>
-      <div class="kortrutnat">${lista.map(p => kortHTML(p, null)).join('')}</div></section>`;
+    return `<section class="dag alltidbra"><h3 class="dagrubrik">Alltid bra <span class="dagnamn dov">utflykter som inte kräver ett evenemang</span></h3>
+      <div class="kortrutnat">${lista.map((p, i) => kortHTML(p, null, { i })).join('')}</div></section>`;
   }
 
   /* ---------- Framåtvyn ---------- */
@@ -279,19 +291,19 @@
       for (const [dag, h] of helgdagar(y)) {
         const d = parseDag(dag);
         if (d < idag || d > slut || h.vikt < 2) continue;
-        poster.push({ d, typ: h.typ === 'info' ? 'info' : 'rod', titel: h.namn, emoji: h.typ === 'info' ? '📌' : '🔴' });
+        poster.push({ d, typ: h.typ === 'info' ? 'info' : 'rod', titel: h.namn, ikon: h.typ === 'info' ? 'push-pin' : 'flag-banner' });
       }
     }
     for (const l of DATA.kalender.lov || []) {
       const f = parseDag(l.fran), t = parseDag(l.till);
       if (t < idag || f > slut) continue;
-      poster.push({ d: f, till: t, typ: 'lov', titel: l.namn, emoji: '🎒', text: `${spann(f, t)}${l.ca ? ' · preliminärt' : ''}` });
+      poster.push({ d: f, till: t, typ: 'lov', titel: l.namn, ikon: 'backpack', text: `${spann(f, t)}${l.ca ? ' · preliminärt' : ''}` });
     }
     for (const a of DATA.kalender.aterkommande || []) {
       for (const tillf of a.datum || []) {
         const f = parseDag(tillf.fran), t = tillf.till ? parseDag(tillf.till) : f;
         if (t < idag || f > slut) continue;
-        poster.push({ d: f, till: t, typ: 'aterkommande', titel: a.titel, emoji: a.emoji || '🔁', text: `${tillf.ca ? 'ca ' : ''}${spann(f, t)} · ${a.plats || a.ort || ''}`, url: tillf.url || a.url, beskrivning: a.beskrivning, ca: tillf.ca });
+        poster.push({ d: f, till: t, typ: 'aterkommande', titel: a.titel, ikon: 'arrows-clockwise', text: `${tillf.ca ? 'ca ' : ''}${spann(f, t)} · ${a.plats || a.ort || ''}`, url: tillf.url || a.url, beskrivning: a.beskrivning, ca: tillf.ca });
       }
     }
     // Evenemang längre fram än helgväljaren räcker
@@ -301,7 +313,7 @@
       if (!(e._start > sistaHelg && e._start <= slut && passar(e))) continue;
       const k = `${e.titel}|${e.plats || ''}`;
       if (forsta.has(k)) { forsta.get(k).fler++; continue; }
-      const p = { d: e._start, till: e._slut, typ: 'event', titel: e.titel, emoji: kat(e)[0], plats: e.plats || e.ort || '', id: e.id, fler: 0 };
+      const p = { d: e._start, till: e._slut, typ: 'event', titel: e.titel, ikon: kat(e)[0], plats: e.plats || e.ort || '', id: e.id, fler: 0 };
       forsta.set(k, p); poster.push(p);
     }
     for (const p of forsta.values()) p.text = `${spann(p.d, p.till)}${p.fler ? ` + ${p.fler} till` : ''} · ${p.plats}`;
@@ -315,7 +327,7 @@
         html += `<div class="manad"><h3 class="manadrubrik">${MANADER[manad]} <span>${ar}</span></h3><div class="manad-poster">`;
       }
       const datum = p.text || `${DAGAR[p.d.getDay()]} ${p.d.getDate()} ${MAN_KORT[p.d.getMonth()]}`;
-      const inner = `<span class="fp-emoji">${p.emoji}</span><span class="fp-text"><strong>${esc(p.titel)}</strong><span>${esc(datum)}</span>${p.beskrivning ? `<em>${esc(p.beskrivning)}</em>` : ''}</span>`;
+      const inner = `<i class="ph ph-${p.ikon} fp-ikon" aria-hidden="true"></i><span class="fp-text"><strong>${esc(p.titel)}</strong><span>${esc(datum)}</span>${p.beskrivning ? `<em>${esc(p.beskrivning)}</em>` : ''}</span>`;
       html += p.id ? `<button type="button" class="fpost typ-${p.typ}" data-id="${esc(p.id)}">${inner}</button>`
         : p.url ? `<a class="fpost typ-${p.typ}" href="${esc(p.url)}" target="_blank" rel="noopener">${inner}</a>`
         : `<div class="fpost typ-${p.typ}">${inner}</div>`;
@@ -330,7 +342,7 @@
     const kommande = lista.filter(e => e._slut >= idag || e.typ === 'plats');
     const gamla = lista.filter(e => !(e._slut >= idag || e.typ === 'plats'));
     let html = kommande.length ? `<div class="kortrutnat">${kommande.map(e => kortHTML(e, null, { visaDatum: e.typ !== 'plats' })).join('')}</div>`
-      : '<div class="tomt"><p class="tomt-ikon">☆</p><p>Inget sparat än. Tryck på stjärnan på ett kort.</p></div>';
+      : '<div class="tomt"><p class="tomt-ikon"><i class="ph ph-star"></i></p><p>Inget sparat än. Tryck på stjärnan på ett kort.</p></div>';
     if (gamla.length) html += `<section class="dag"><h3 class="dagrubrik">Har varit</h3><div class="kortrutnat gammalt">${gamla.map(e => kortHTML(e, null, { visaDatum: true })).join('')}</div></section>`;
     $('#sparat-innehall').innerHTML = html;
   }
@@ -342,11 +354,11 @@
   function oppnaDetalj(id) {
     const e = hittaPost(id);
     if (!e) return;
-    const [emoji, farg] = kat(e);
+    const [ikon, ton] = kat(e);
     const plats = e.typ === 'plats';
     const karta = e.lat ? `https://www.google.com/maps/dir/?api=1&destination=${e.lat},${e.lon}` : `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent([e.plats, e.ort].filter(Boolean).join(', '))}`;
     $('#detalj-innehall').innerHTML = `
-      <div class="detalj-bild farg-${farg}">${e.bild ? `<img src="${esc(e.bild)}" alt="">` : `<span>${emoji}</span>`}</div>
+      <div class="detalj-bild ton-${ton}"><i class="ph ph-${ikon}" aria-hidden="true"></i>${e.bild ? `<img src="${esc(e.bild)}" alt="" onerror="this.remove()">` : ''}</div>
       <div class="detalj-text">
         ${plats ? '' : `<p class="kort-tid">${e._langd > 1 ? esc(tidText(e, null)) : `${DAGAR[e._start.getDay()]} ${e._start.getDate()} ${MANADER[e._start.getMonth()]} · ${esc(tidText(e, null))}`}</p>`}
         <h2 id="detalj-rubrik">${esc(e.titel)}</h2>
@@ -355,11 +367,11 @@
         ${e.pris ? `<p><strong>Pris:</strong> ${esc(e.pris)}</p>` : ''}
         ${e.oppettider ? `<p><strong>Öppet:</strong> ${esc(e.oppettider)}</p>` : ''}
         <div class="knapprad">
-          ${e.url ? `<a class="knapp prim" href="${esc(e.url)}" target="_blank" rel="noopener">Läs mer${e.kalla ? ` hos ${esc(e.kalla)}` : ''} ↗</a>` : ''}
-          <a class="knapp" href="${karta}" target="_blank" rel="noopener">🗺️ Vägbeskrivning</a>
-          ${plats ? '' : `<button type="button" class="knapp" data-ics="${esc(e.id)}">📅 Lägg i kalendern</button>`}
-          <button type="button" class="knapp" data-dela="${esc(e.id)}">📤 Dela</button>
-          <button type="button" class="knapp" data-spara="${esc(e.id)}">${arSparad(e.id) ? '★ Sparad' : '☆ Spara'}</button>
+          ${e.url ? `<a class="knapp prim" href="${esc(e.url)}" target="_blank" rel="noopener"><i class="ph ph-arrow-square-out"></i>Läs mer</a>` : ''}
+          <a class="knapp" href="${karta}" target="_blank" rel="noopener"><i class="ph ph-map-trifold"></i>Vägbeskrivning</a>
+          ${plats ? '' : `<button type="button" class="knapp" data-ics="${esc(e.id)}"><i class="ph ph-calendar-plus"></i>Lägg i kalendern</button>`}
+          <button type="button" class="knapp" data-dela="${esc(e.id)}"><i class="ph ph-share-network"></i>Dela</button>
+          <button type="button" class="knapp" data-spara="${esc(e.id)}">${arSparad(e.id) ? '<i class="ph-fill ph-star"></i>Sparad' : '<i class="ph ph-star"></i>Spara'}</button>
         </div>
         ${e.kalla ? `<p class="kalla">Källa: ${esc(e.kalla)}${e.tips ? ' · tipsat av familjen' : ''}</p>` : ''}
       </div>`;
@@ -386,7 +398,7 @@
 
   async function dela(e) {
     const url = `${location.origin}${location.pathname}#e=${encodeURIComponent(e.id)}`;
-    const text = `${e.titel}${e.typ === 'plats' ? '' : ` – ${DAGAR[e._start.getDay()]} ${e._start.getDate()} ${MAN_KORT[e._start.getMonth()]}`}`;
+    const text = `${e.titel}${e.typ === 'plats' ? '' : `, ${DAGAR[e._start.getDay()]} ${e._start.getDate()} ${MAN_KORT[e._start.getMonth()]}`}`;
     try {
       if (navigator.share) await navigator.share({ title: e.titel, text, url });
       else { await navigator.clipboard.writeText(`${text}\n${url}`); toast('Länken är kopierad'); }
@@ -410,8 +422,9 @@
   }
 
   document.addEventListener('click', ev => {
-    const t = ev.target.closest('[data-spara],[data-ics],[data-dela],[data-helg],[data-filter],[data-vy],.kort,.fpost[data-id]');
+    const t = ev.target.closest('[data-spara],[data-ics],[data-dela],[data-helg],[data-filter],[data-vy],[data-ladda-om],.kort,.fpost[data-id]');
     if (!t) return;
+    if (t.dataset.laddaOm) { location.reload(); return; }
     if (t.dataset.spara) { ev.stopPropagation(); const p = hittaPost(t.dataset.spara); if (p) { vaxlaSpara(p); ritaOm(); if ($('#detalj').open) oppnaDetalj(p.id); } return; }
     if (t.dataset.ics) { const p = hittaPost(t.dataset.ics); if (p) ics(p); return; }
     if (t.dataset.dela) { const p = hittaPost(t.dataset.dela); if (p) dela(p); return; }
@@ -433,6 +446,7 @@
     if (C.repo) $('#tipsa').href = `https://github.com/${C.repo}/issues/new?template=tips.yml`;
     else $('#tipsa').hidden = true;
     const [ev, pl, ka, va] = await Promise.all(['data/events.json', 'data/platser.json', 'data/kalender.json', 'data/vader.json'].map(hamta));
+    DATA.fel = !ev;
     DATA.events = (ev?.events || []).map(normalisera);
     DATA.platser = (pl?.platser || []).map(p => normalisera({ ...p, typ: 'plats', start: iso(idag) }));
     DATA.kalender = ka || DATA.kalender;
