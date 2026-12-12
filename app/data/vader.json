@@ -1,74 +1,74 @@
 {
- "uppdaterad": "2026-12-11T18:00:50Z",
+ "uppdaterad": "2026-12-12T19:35:32Z",
  "kalla": "SMHI",
  "dagar": {
-  "2026-12-12": {
-   "tmax": -3.5,
-   "tmin": -6.6,
-   "nederbord": 0.0,
-   "ikon": "☀️",
-   "text": "Klart"
-  },
   "2026-12-13": {
-   "tmax": -4.5,
-   "tmin": -6.6,
+   "tmax": -3.7,
+   "tmin": -6.5,
    "nederbord": 0.0,
    "ikon": "☁️",
    "text": "Mulet"
   },
   "2026-12-14": {
-   "tmax": -2.0,
-   "tmin": -5.3,
+   "tmax": -2.4,
+   "tmin": -7.2,
    "nederbord": 0.0,
    "ikon": "⛅",
-   "text": "Växlande moln"
+   "text": "Halvklart"
   },
   "2026-12-15": {
-   "tmax": 4.2,
-   "tmin": -2.2,
+   "tmax": 6.1,
+   "tmin": -2.0,
    "nederbord": 0.5,
    "ikon": "☁️",
    "text": "Mulet"
   },
   "2026-12-16": {
    "tmax": 6.8,
-   "tmin": 4.2,
-   "nederbord": 1.1,
-   "ikon": "☁️",
-   "text": "Mulet"
+   "tmin": 4.9,
+   "nederbord": 0.9,
+   "ikon": "🌧️",
+   "text": "Lätt regn"
   },
   "2026-12-17": {
-   "tmax": 5.6,
-   "tmin": 3.9,
-   "nederbord": 2.1,
-   "ikon": "🌦️",
-   "text": "Lätta regnskurar"
-  },
-  "2026-12-18": {
-   "tmax": 4.0,
-   "tmin": 3.2,
-   "nederbord": 1.8,
-   "ikon": "🌦️",
-   "text": "Lätta regnskurar"
-  },
-  "2026-12-19": {
-   "tmax": 4.0,
-   "tmin": 3.1,
-   "nederbord": 1.7,
-   "ikon": "🌦️",
-   "text": "Lätta regnskurar"
-  },
-  "2026-12-20": {
-   "tmax": 3.5,
-   "tmin": 2.3,
-   "nederbord": 0.9,
+   "tmax": 6.3,
+   "tmin": 3.4,
+   "nederbord": 1.1,
    "ikon": "⛅",
    "text": "Halvklart"
   },
+  "2026-12-18": {
+   "tmax": 4.6,
+   "tmin": 3.4,
+   "nederbord": 0.8,
+   "ikon": "⛅",
+   "text": "Halvklart"
+  },
+  "2026-12-19": {
+   "tmax": 4.6,
+   "tmin": 3.8,
+   "nederbord": 1.6,
+   "ikon": "🌧️",
+   "text": "Lätt regn"
+  },
+  "2026-12-20": {
+   "tmax": 4.4,
+   "tmin": 3.7,
+   "nederbord": 0.8,
+   "ikon": "☁️",
+   "text": "Mulet"
+  },
   "2026-12-21": {
-   "tmax": 2.4,
-   "tmin": 1.2,
+   "tmax": 3.7,
+   "tmin": 2.3,
    "nederbord": 0.5,
+   "ikon": "⛅",
+   "text": "Halvklart"
+  },
+  "2026-12-22": {
+   "tmax": 2.6,
+   "tmin": 1.3,
+   "nederbord": 0.8,
    "ikon": "⛅",
    "text": "Halvklart"
   }
