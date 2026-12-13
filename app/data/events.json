@@ -1,9 +1,9 @@
 {
- "uppdaterad": "2026-12-13T05:37+00:00",
+ "uppdaterad": "2026-12-13T19:06+00:00",
  "kallor": [
   {
    "kalla": "Göteborgs bibliotek",
-   "antal": 30,
+   "antal": 26,
    "ok": true
   },
   {
@@ -169,23 +169,6 @@
    "kalla": "goteborg.com",
    "bild": "https://cms.goteborg.com/uploads/2026/11/Namnlos-design-44-750x563.png",
    "_mod": "goteborg"
-  },
-  {
-   "id": "gbib-42a1a8c17e",
-   "titel": "Utställning: Jag är jag!",
-   "start": "2026-12-13T10:00",
-   "slut": "2026-12-13T18:00",
-   "plats": "Stadsbiblioteket på Götaplatsen",
-   "ort": "Stadset på Götaplatsen",
-   "minuter": 20,
-   "pris": "Gratis",
-   "gratis": true,
-   "miljo": "inne",
-   "kategori": "bibliotek",
-   "url": "https://goteborg.se/wps/portal/start/uppleva-och-gora/bibliotek/for-barn/bibliotekens-aktiviteter-for-barn?activityId=b7c3d1a0-a4da-493f-80f2-97f3fc2a15db",
-   "kalla": "Göteborgs bibliotek",
-   "bild": "https://s3.eu-central-1.amazonaws.com/gbg.images/c60eb8f7-74b7-4779-a4db-d2ab570ea16d.jpg",
-   "_mod": "gbg_bibliotek"
   },
   {
    "id": "gbg-c2dae9f81b",
@@ -711,23 +694,6 @@
    "kalla": "Västsverige",
    "bild": "https://www.vastsverige.com/contentassets/3893399da6b445e69bad8c29f17c0c77/pexels-karola-g-5725872.jpg",
    "_mod": "vastsverige"
-  },
-  {
-   "id": "gbib-bbcafe6cab",
-   "titel": "Högläsning",
-   "start": "2026-12-25T10:00",
-   "slut": "2026-12-25T10:30",
-   "plats": "Hjällbo bibliotek",
-   "ort": "Hjällbo",
-   "minuter": 22,
-   "pris": "Gratis",
-   "gratis": true,
-   "miljo": "inne",
-   "kategori": "bibliotek",
-   "url": "https://goteborg.se/wps/portal/start/uppleva-och-gora/bibliotek/for-barn/bibliotekens-aktiviteter-for-barn?activityId=5abc9eaa-a40b-4cf4-9c3e-7c2b0b4e9344",
-   "kalla": "Göteborgs bibliotek",
-   "bild": "https://s3.eu-central-1.amazonaws.com/gbg.images/9f92cd37-2575-4ced-bb7a-6301beb9212f.jpg",
-   "_mod": "gbg_bibliotek"
   },
   {
    "id": "gbg-8982c9a07c",
