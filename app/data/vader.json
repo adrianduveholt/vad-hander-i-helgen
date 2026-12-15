@@ -1,74 +1,81 @@
 {
- "uppdaterad": "2026-12-14T20:51:29Z",
+ "uppdaterad": "2026-12-15T11:17:29Z",
  "kalla": "SMHI",
  "dagar": {
   "2026-12-15": {
-   "tmax": 4.4,
-   "tmin": -0.2,
-   "nederbord": 0.5,
-   "ikon": "🌧️",
-   "text": "Lätt regn"
+   "tmax": 6.3,
+   "tmin": 4.3,
+   "nederbord": 0.0,
+   "ikon": "🌫️",
+   "text": "Dimma"
   },
   "2026-12-16": {
-   "tmax": 7.6,
-   "tmin": 4.6,
-   "nederbord": 1.1,
-   "ikon": "🌧️",
-   "text": "Lätt regn"
+   "tmax": 8.2,
+   "tmin": 4.9,
+   "nederbord": 0.9,
+   "ikon": "🌫️",
+   "text": "Dimma"
   },
   "2026-12-17": {
-   "tmax": 6.3,
-   "tmin": 3.2,
-   "nederbord": 0.7,
-   "ikon": "🌤️",
-   "text": "Nästan klart"
+   "tmax": 6.9,
+   "tmin": 2.2,
+   "nederbord": 0.0,
+   "ikon": "☀️",
+   "text": "Klart"
   },
   "2026-12-18": {
-   "tmax": 3.9,
+   "tmax": 2.9,
    "tmin": 2.3,
-   "nederbord": 0.4,
+   "nederbord": 0.2,
    "ikon": "☁️",
    "text": "Mulet"
   },
   "2026-12-19": {
-   "tmax": 3.2,
-   "tmin": 2.5,
-   "nederbord": 0.5,
+   "tmax": 3.4,
+   "tmin": 3.0,
+   "nederbord": 0.9,
+   "ikon": "🌧️",
+   "text": "Lätt regn"
+  },
+  "2026-12-20": {
+   "tmax": 4.1,
+   "tmin": 3.0,
+   "nederbord": 0.1,
    "ikon": "☁️",
    "text": "Mulet"
   },
-  "2026-12-20": {
-   "tmax": 4.0,
-   "tmin": 2.9,
-   "nederbord": 0.5,
-   "ikon": "⛅",
-   "text": "Halvklart"
-  },
   "2026-12-21": {
    "tmax": 3.4,
-   "tmin": 2.7,
-   "nederbord": 0.4,
+   "tmin": 2.5,
+   "nederbord": 0.7,
    "ikon": "☁️",
    "text": "Mulet"
   },
   "2026-12-22": {
    "tmax": 3.5,
-   "tmin": 2.6,
-   "nederbord": 0.5,
+   "tmin": 2.7,
+   "nederbord": 0.6,
    "ikon": "☁️",
    "text": "Mulet"
   },
   "2026-12-23": {
-   "tmax": 3.3,
-   "tmin": 2.4,
-   "nederbord": 0.4,
+   "tmax": 3.2,
+   "tmin": 2.0,
+   "nederbord": 0.2,
    "ikon": "☁️",
    "text": "Mulet"
   },
   "2026-12-24": {
    "tmax": 2.4,
    "tmin": 1.4,
-   "nederbord": 0.3,
+   "nederbord": 0.1,
+   "ikon": "⛅",
+   "text": "Halvklart"
+  },
+  "2026-12-25": {
+   "tmax": 1.9,
+   "tmin": 1.0,
+   "nederbord": 0.5,
    "ikon": "⛅",
    "text": "Halvklart"
   }
