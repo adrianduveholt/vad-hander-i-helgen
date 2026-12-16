@@ -1,81 +1,74 @@
 {
- "uppdaterad": "2026-12-15T11:17:29Z",
+ "uppdaterad": "2026-12-16T00:20:00Z",
  "kalla": "SMHI",
  "dagar": {
-  "2026-12-15": {
-   "tmax": 6.3,
-   "tmin": 4.3,
-   "nederbord": 0.0,
-   "ikon": "🌫️",
-   "text": "Dimma"
-  },
   "2026-12-16": {
-   "tmax": 8.2,
-   "tmin": 4.9,
-   "nederbord": 0.9,
-   "ikon": "🌫️",
-   "text": "Dimma"
+   "tmax": 8.1,
+   "tmin": 5.2,
+   "nederbord": 1.1,
+   "ikon": "🌧️",
+   "text": "Lätt regn"
   },
   "2026-12-17": {
-   "tmax": 6.9,
-   "tmin": 2.2,
-   "nederbord": 0.0,
-   "ikon": "☀️",
-   "text": "Klart"
+   "tmax": 7.0,
+   "tmin": 2.3,
+   "nederbord": 1.7,
+   "ikon": "☁️",
+   "text": "Mulet"
   },
   "2026-12-18": {
-   "tmax": 2.9,
-   "tmin": 2.3,
-   "nederbord": 0.2,
+   "tmax": 2.8,
+   "tmin": 1.5,
+   "nederbord": 0.0,
    "ikon": "☁️",
    "text": "Mulet"
   },
   "2026-12-19": {
-   "tmax": 3.4,
-   "tmin": 3.0,
-   "nederbord": 0.9,
-   "ikon": "🌧️",
-   "text": "Lätt regn"
+   "tmax": 4.2,
+   "tmin": 2.9,
+   "nederbord": 0.6,
+   "ikon": "☁️",
+   "text": "Mulet"
   },
   "2026-12-20": {
-   "tmax": 4.1,
-   "tmin": 3.0,
-   "nederbord": 0.1,
+   "tmax": 3.2,
+   "tmin": 2.2,
+   "nederbord": 0.3,
    "ikon": "☁️",
    "text": "Mulet"
   },
   "2026-12-21": {
-   "tmax": 3.4,
-   "tmin": 2.5,
-   "nederbord": 0.7,
+   "tmax": 3.0,
+   "tmin": 2.2,
+   "nederbord": 0.3,
    "ikon": "☁️",
    "text": "Mulet"
   },
   "2026-12-22": {
-   "tmax": 3.5,
+   "tmax": 3.4,
    "tmin": 2.7,
-   "nederbord": 0.6,
+   "nederbord": 0.5,
    "ikon": "☁️",
    "text": "Mulet"
   },
   "2026-12-23": {
    "tmax": 3.2,
-   "tmin": 2.0,
-   "nederbord": 0.2,
+   "tmin": 2.3,
+   "nederbord": 0.3,
    "ikon": "☁️",
    "text": "Mulet"
   },
   "2026-12-24": {
-   "tmax": 2.4,
-   "tmin": 1.4,
-   "nederbord": 0.1,
+   "tmax": 2.6,
+   "tmin": 1.5,
+   "nederbord": 0.6,
    "ikon": "⛅",
    "text": "Halvklart"
   },
   "2026-12-25": {
-   "tmax": 1.9,
+   "tmax": 2.8,
    "tmin": 1.0,
-   "nederbord": 0.5,
+   "nederbord": 0.7,
    "ikon": "⛅",
    "text": "Halvklart"
   }
