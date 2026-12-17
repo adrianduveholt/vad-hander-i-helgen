@@ -1,14 +1,14 @@
 {
- "uppdaterad": "2026-12-16T22:11+00:00",
+ "uppdaterad": "2026-12-17T10:58+00:00",
  "kallor": [
   {
    "kalla": "Göteborgs bibliotek",
-   "antal": 31,
+   "antal": 34,
    "ok": true
   },
   {
    "kalla": "goteborg.com",
-   "antal": 54,
+   "antal": 53,
    "ok": true
   },
   {
@@ -18,7 +18,7 @@
   },
   {
    "kalla": "Västsverige",
-   "antal": 63,
+   "antal": 65,
    "ok": true
   }
  ],
@@ -58,9 +58,29 @@
    "_mod": "kungalv"
   },
   {
+   "id": "gbg-c2054dcfe9",
+   "titel": "Betraktelser i miniatyr",
+   "start": "2026-12-17",
+   "slut": "2027-01-31",
+   "plats": "Mölndals stadsmuseum",
+   "ort": "Göteborg",
+   "lat": 57.6577,
+   "lon": 12.0321,
+   "minuter": 31,
+   "pris": "Gratis",
+   "gratis": true,
+   "miljo": "inne",
+   "kategori": "museum",
+   "beskrivning": "En utställning fylld av dockskåp, dioramor och andra miniatyrer, i den mindre utställningsytan på 45 kubik.",
+   "url": "https://www.goteborg.com/evenemang/betraktelser-i-miniatyr/",
+   "kalla": "goteborg.com",
+   "bild": "https://cms.goteborg.com/uploads/2026/08/Hostmys-i-Lundby-2000x1500-1-750x563.jpg",
+   "_mod": "goteborg"
+  },
+  {
    "id": "gbg-e02043709b",
    "titel": "Djuren i staden",
-   "start": "2026-12-16",
+   "start": "2026-12-17",
    "slut": "2028-01-09",
    "plats": "Göteborgs Naturhistoriska Museum",
    "ort": "Göteborg",
@@ -79,7 +99,7 @@
   {
    "id": "gbg-c764189a45",
    "titel": "Jul i Lisebergsparken 2026",
-   "start": "2026-12-16",
+   "start": "2026-12-17",
    "slut": "2026-12-23",
    "plats": "Liseberg",
    "ort": "Göteborg",
@@ -98,7 +118,7 @@
   {
    "id": "gbg-79f2c6ce35",
    "titel": "Kronhusjul 2026",
-   "start": "2026-12-16",
+   "start": "2026-12-17",
    "slut": "2026-12-20",
    "plats": "Kronhuset och Kronhusbodarna",
    "ort": "Göteborg",
@@ -118,7 +138,7 @@
   {
    "id": "gbg-aa1a1b49df",
    "titel": "Upptäck Alfons sagolika värld på jullovet",
-   "start": "2026-12-16",
+   "start": "2026-12-17",
    "slut": "2027-01-10",
    "plats": "Alfons Åbergs Kulturhus",
    "ort": "Göteborg",
@@ -137,7 +157,7 @@
   {
    "id": "vs-ec08e336b5",
    "titel": "Utställning: Britta Marakatt-Labba",
-   "start": "2026-12-16",
+   "start": "2026-12-17",
    "slut": "2027-04-11",
    "plats": "Nordiska Akvarellmuseet",
    "ort": "Tjörn",
@@ -154,7 +174,7 @@
   {
    "id": "gbg-73dcc4fa02",
    "titel": "Vinterljus i Göteborg – Reflektioner i Kungsparken",
-   "start": "2026-12-16",
+   "start": "2026-12-17",
    "slut": "2027-02-28",
    "ort": "Göteborg",
    "lat": 57.7008,
@@ -168,26 +188,6 @@
    "url": "https://www.goteborg.com/evenemang/reflektioner-i-kungsparken/",
    "kalla": "goteborg.com",
    "bild": "https://cms.goteborg.com/uploads/2026/11/stills_kungsparken2025_jonatanfernstrom-750x562.jpg",
-   "_mod": "goteborg"
-  },
-  {
-   "id": "gbg-bcdc44cf42",
-   "titel": "Betraktelser i miniatyr",
-   "start": "2026-12-16T12:00",
-   "slut": "2026-12-16T16:00",
-   "plats": "Mölndals stadsmuseum",
-   "ort": "Göteborg",
-   "lat": 57.6577,
-   "lon": 12.0321,
-   "minuter": 31,
-   "pris": "Gratis",
-   "gratis": true,
-   "miljo": "inne",
-   "kategori": "museum",
-   "beskrivning": "En utställning fylld av dockskåp, dioramor och andra miniatyrer, i den mindre utställningsytan på 45 kubik.",
-   "url": "https://www.goteborg.com/evenemang/betraktelser-i-miniatyr/",
-   "kalla": "goteborg.com",
-   "bild": "https://cms.goteborg.com/uploads/2026/08/Hostmys-i-Lundby-2000x1500-1-750x563.jpg",
    "_mod": "goteborg"
   },
   {
@@ -809,6 +809,21 @@
    "_mod": "gbg_bibliotek"
   },
   {
+   "id": "vs-250e9e197a",
+   "titel": "Funkisglamour med drakar och dragqueens",
+   "start": "2027-01-16T14:00",
+   "slut": "2027-01-16T15:30",
+   "ort": "Stenungsund",
+   "minuter": 25,
+   "gratis": false,
+   "kategori": "teater",
+   "beskrivning": "Välkommen till en varm, musikalisk och lustfylld föreställning!",
+   "url": "https://www.vastsverige.com/stenungsund/evenemang/funkisglamour-med-drakar-och-dragqueens/",
+   "kalla": "Västsverige",
+   "bild": "https://www.vastsverige.com/contentassets/e5bff6c453e34251a624bf5d94d8fe60/bland-drakar-och-dragqueens-artist-inga-tvivel.-foto-av-johannes-helje.jpg",
+   "_mod": "vastsverige"
+  },
+  {
    "id": "gbib-b1a8b26c5d",
    "titel": "Utställning: Barn har också rättigheter!",
    "start": "2027-01-23",
@@ -859,6 +874,21 @@
    "_mod": "vastsverige"
   },
   {
+   "id": "vs-738254645c",
+   "titel": "Sagofredag på bibblan",
+   "start": "2027-01-29",
+   "slut": "2027-06-04",
+   "ort": "Stenungsund",
+   "minuter": 25,
+   "gratis": false,
+   "kategori": "ovrigt",
+   "beskrivning": "Vi upptäcker bilderbokens fantastiska värld tillsammans.",
+   "url": "https://www.vastsverige.com/stenungsund/evenemang/sagofredag-pa-bibblan/",
+   "kalla": "Västsverige",
+   "bild": "https://www.vastsverige.com/contentassets/cb1cc6c952724441865eb82c97655939/sagofredag-1.png",
+   "_mod": "vastsverige"
+  },
+  {
    "id": "gbib-f2d03bc78a",
    "titel": "Utställning: Barn har också rättigheter!",
    "start": "2027-01-30",
@@ -873,6 +903,23 @@
    "url": "https://goteborg.se/wps/portal/start/uppleva-och-gora/bibliotek/for-barn/bibliotekens-aktiviteter-for-barn?activityId=b17205a6-cb01-4334-b4a1-a8224cd3ccf0",
    "kalla": "Göteborgs bibliotek",
    "bild": "https://s3.eu-central-1.amazonaws.com/gbg.images/d3daff49-8754-42ab-842a-d7f4d36b5d42.jpg",
+   "_mod": "gbg_bibliotek"
+  },
+  {
+   "id": "gbib-c33bdc449a",
+   "titel": "Biejvve bájttá -Solen skiner",
+   "start": "2027-01-30T11:00",
+   "slut": "2027-01-30T11:35",
+   "plats": "Guldhedens bibliotek",
+   "ort": "Guldhedens",
+   "minuter": 20,
+   "pris": "Gratis",
+   "gratis": true,
+   "miljo": "inne",
+   "kategori": "bibliotek",
+   "url": "https://goteborg.se/wps/portal/start/uppleva-och-gora/bibliotek/for-barn/bibliotekens-aktiviteter-for-barn?activityId=c3961cc0-3b53-4fa1-b3c3-e5562c3d76d8",
+   "kalla": "Göteborgs bibliotek",
+   "bild": "https://s3.eu-central-1.amazonaws.com/gbg.images/80bfefc6-f00e-4c41-b05c-94e751f035b5.jpg",
    "_mod": "gbg_bibliotek"
   },
   {
@@ -895,26 +942,6 @@
    "kalla": "Göteborgs bibliotek",
    "bild": "https://s3.eu-central-1.amazonaws.com/gbg.images/abf39e00-5889-49eb-bb71-c28e9b490e6d.jpg",
    "_mod": "gbg_bibliotek"
-  },
-  {
-   "id": "gbg-5b19cdc3c8",
-   "titel": "Betraktelser i miniatyr",
-   "start": "2027-01-31T12:00",
-   "slut": "2027-01-31T16:00",
-   "plats": "Mölndals stadsmuseum",
-   "ort": "Göteborg",
-   "lat": 57.6577,
-   "lon": 12.0321,
-   "minuter": 31,
-   "pris": "Gratis",
-   "gratis": true,
-   "miljo": "inne",
-   "kategori": "museum",
-   "beskrivning": "En utställning fylld av dockskåp, dioramor och andra miniatyrer, i den mindre utställningsytan på 45 kubik.",
-   "url": "https://www.goteborg.com/evenemang/betraktelser-i-miniatyr/",
-   "kalla": "goteborg.com",
-   "bild": "https://cms.goteborg.com/uploads/2026/08/Hostmys-i-Lundby-2000x1500-1-750x563.jpg",
-   "_mod": "goteborg"
   },
   {
    "id": "vs-37974e4265",
@@ -962,9 +989,10 @@
    "_mod": "gbg_bibliotek"
   },
   {
-   "id": "vs-40e1848c61",
+   "id": "vs-d925abad1e",
    "titel": "Bebben på bibblan",
-   "start": "2027-02-09",
+   "start": "2027-02-09T10:30",
+   "slut": "2027-02-09T11:30",
    "ort": "Stenungsund",
    "minuter": 25,
    "gratis": false,
@@ -1011,6 +1039,23 @@
    "_mod": "gbg_bibliotek"
   },
   {
+   "id": "gbib-7202d13620",
+   "titel": "Alla hjärtans dag-pyssel",
+   "start": "2027-02-13T13:00",
+   "slut": "2027-02-13T14:30",
+   "plats": "Guldhedens bibliotek",
+   "ort": "Guldhedens",
+   "minuter": 20,
+   "pris": "Gratis",
+   "gratis": true,
+   "miljo": "inne",
+   "kategori": "bibliotek",
+   "url": "https://goteborg.se/wps/portal/start/uppleva-och-gora/bibliotek/for-barn/bibliotekens-aktiviteter-for-barn?activityId=fdd73d39-9377-4a89-a231-334fec901b9f",
+   "kalla": "Göteborgs bibliotek",
+   "bild": "https://s3.eu-central-1.amazonaws.com/gbg.images/21c351a8-486b-4304-a7fe-645c1a12e249.jpg",
+   "_mod": "gbg_bibliotek"
+  },
+  {
    "id": "vs-12ee30ac33",
    "titel": "Pappa Kapsyl - Dinosaurielåtar",
    "start": "2027-02-17",
@@ -1039,6 +1084,23 @@
    "url": "https://goteborg.se/wps/portal/start/uppleva-och-gora/bibliotek/for-barn/bibliotekens-aktiviteter-for-barn?activityId=b17205a6-cb01-4334-b4a1-a8224cd3ccf0",
    "kalla": "Göteborgs bibliotek",
    "bild": "https://s3.eu-central-1.amazonaws.com/gbg.images/d3daff49-8754-42ab-842a-d7f4d36b5d42.jpg",
+   "_mod": "gbg_bibliotek"
+  },
+  {
+   "id": "gbib-f9ebcbdc04",
+   "titel": "Tummelisa",
+   "start": "2027-02-20T11:00",
+   "slut": "2027-02-20T11:30",
+   "plats": "Guldhedens bibliotek",
+   "ort": "Guldhedens",
+   "minuter": 20,
+   "pris": "Gratis",
+   "gratis": true,
+   "miljo": "inne",
+   "kategori": "bibliotek",
+   "url": "https://goteborg.se/wps/portal/start/uppleva-och-gora/bibliotek/for-barn/bibliotekens-aktiviteter-for-barn?activityId=dc18563c-80a3-4115-a60a-24f27f857e6f",
+   "kalla": "Göteborgs bibliotek",
+   "bild": "https://s3.eu-central-1.amazonaws.com/gbg.images/3e64e108-f53a-491f-aa61-b7cdef5b9a10.jpg",
    "_mod": "gbg_bibliotek"
   },
   {
@@ -1109,9 +1171,9 @@
    "_mod": "gbg_bibliotek"
   },
   {
-   "id": "vs-1430a4a209",
+   "id": "vs-787d4953c2",
    "titel": "Bebben på bibblan",
-   "start": "2027-03-09",
+   "start": "2027-03-09T10:30",
    "ort": "Stenungsund",
    "minuter": 25,
    "gratis": false,
