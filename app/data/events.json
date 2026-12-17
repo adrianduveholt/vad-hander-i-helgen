@@ -1,9 +1,9 @@
 {
- "uppdaterad": "2026-12-17T10:58+00:00",
+ "uppdaterad": "2026-12-17T18:59+00:00",
  "kallor": [
   {
    "kalla": "Göteborgs bibliotek",
-   "antal": 34,
+   "antal": 37,
    "ok": true
   },
   {
@@ -245,6 +245,23 @@
    "bild": "https://cms.goteborg.com/uploads/2026/11/1920x1254-1_1920x860_acf_cropped-750x336.jpg",
    "toppval": true,
    "_mod": "goteborg"
+  },
+  {
+   "id": "gbib-8dd5981dd5",
+   "titel": "En lång och julig sagostund",
+   "start": "2026-12-19T11:00",
+   "slut": "2026-12-19T15:00",
+   "plats": "Lundby bibliotek",
+   "ort": "Lundby",
+   "minuter": 18,
+   "pris": "Gratis",
+   "gratis": true,
+   "miljo": "inne",
+   "kategori": "bibliotek",
+   "url": "https://goteborg.se/wps/portal/start/uppleva-och-gora/bibliotek/for-barn/bibliotekens-aktiviteter-for-barn?activityId=c8e4e60c-ba10-440c-bc14-600d6d14ae23",
+   "kalla": "Göteborgs bibliotek",
+   "bild": "https://s3.eu-central-1.amazonaws.com/gbg.images/72d3f956-f41d-4e52-8365-9dd60e7a8148.jpg",
+   "_mod": "gbg_bibliotek"
   },
   {
    "id": "gbg-1e5e3b54a7",
@@ -599,10 +616,10 @@
    "_mod": "gbg_bibliotek"
   },
   {
-   "id": "gbib-b92f69ba9e",
+   "id": "gbib-9eb7b12f92",
    "titel": "Kreativt skrivande unga",
-   "start": "2026-12-30T16:30",
-   "slut": "2026-12-30T18:00",
+   "start": "2026-12-30T15:00",
+   "slut": "2026-12-30T16:30",
    "plats": "Lundby bibliotek",
    "ort": "Lundby",
    "minuter": 18,
@@ -859,6 +876,23 @@
    "_mod": "goteborg"
   },
   {
+   "id": "gbib-b1cd6e02fe",
+   "titel": "Origami",
+   "start": "2027-01-24T13:00",
+   "slut": "2027-01-24T15:00",
+   "plats": "Hjällbo bibliotek",
+   "ort": "Hjällbo",
+   "minuter": 22,
+   "pris": "Gratis",
+   "gratis": true,
+   "miljo": "inne",
+   "kategori": "bibliotek",
+   "url": "https://goteborg.se/wps/portal/start/uppleva-och-gora/bibliotek/for-barn/bibliotekens-aktiviteter-for-barn?activityId=c2fbd0d2-408c-40ca-9532-db69c426cda9",
+   "kalla": "Göteborgs bibliotek",
+   "bild": "https://s3.eu-central-1.amazonaws.com/gbg.images/abc15fee-6b05-490f-b070-033b24b233eb.jpeg",
+   "_mod": "gbg_bibliotek"
+  },
+  {
    "id": "vs-f0f84be955",
    "titel": "Bibblans bok- och skrivklubb",
    "start": "2027-01-25T15:00",
@@ -992,7 +1026,7 @@
    "id": "vs-d925abad1e",
    "titel": "Bebben på bibblan",
    "start": "2027-02-09T10:30",
-   "slut": "2027-02-09T11:30",
+   "slut": "2027-02-09T11:00",
    "ort": "Stenungsund",
    "minuter": 25,
    "gratis": false,
@@ -1171,17 +1205,18 @@
    "_mod": "gbg_bibliotek"
   },
   {
-   "id": "vs-787d4953c2",
+   "id": "vs-ee3bf40296",
    "titel": "Bebben på bibblan",
    "start": "2027-03-09T10:30",
+   "slut": "2027-03-09T11:00",
    "ort": "Stenungsund",
    "minuter": 25,
    "gratis": false,
    "kategori": "musik",
-   "beskrivning": "Ett sång- och sagoäventyr för dig och din bebis.",
+   "beskrivning": "Ett sång- och sagoäventyr för dig och din bebis",
    "url": "https://www.vastsverige.com/stenungsund/evenemang/bebben-pa-bibblan-2/",
    "kalla": "Västsverige",
-   "bild": "https://www.vastsverige.com/contentassets/71a3f9cb392c4bcd8522ca1e972656ae/bebben-pa-bibblan-vt-27.jpeg",
+   "bild": "https://www.vastsverige.com/contentassets/669ddc9b07df4a87ab5091e6ceb333ea/bebben-pa-bibblan-vt-27.jpeg",
    "_mod": "vastsverige"
   },
   {
@@ -1288,6 +1323,23 @@
    "url": "https://goteborg.se/wps/portal/start/uppleva-och-gora/bibliotek/for-barn/bibliotekens-aktiviteter-for-barn?activityId=b17205a6-cb01-4334-b4a1-a8224cd3ccf0",
    "kalla": "Göteborgs bibliotek",
    "bild": "https://s3.eu-central-1.amazonaws.com/gbg.images/d3daff49-8754-42ab-842a-d7f4d36b5d42.jpg",
+   "_mod": "gbg_bibliotek"
+  },
+  {
+   "id": "gbib-f3abc29786",
+   "titel": "Påskpyssel",
+   "start": "2027-03-20T13:00",
+   "slut": "2027-03-20T14:30",
+   "plats": "Guldhedens bibliotek",
+   "ort": "Guldhedens",
+   "minuter": 20,
+   "pris": "Gratis",
+   "gratis": true,
+   "miljo": "inne",
+   "kategori": "bibliotek",
+   "url": "https://goteborg.se/wps/portal/start/uppleva-och-gora/bibliotek/for-barn/bibliotekens-aktiviteter-for-barn?activityId=6bfd0484-4ec3-43cc-8fdd-bc212a953de7",
+   "kalla": "Göteborgs bibliotek",
+   "bild": "https://s3.eu-central-1.amazonaws.com/gbg.images/f5cc3ed5-ac3e-4313-836c-0adb304fb1eb.png",
    "_mod": "gbg_bibliotek"
   },
   {
@@ -1430,17 +1482,18 @@
    "_mod": "gbg_bibliotek"
   },
   {
-   "id": "vs-4c33fc8d3a",
+   "id": "vs-3ae21938d5",
    "titel": "Bebben på bibblan",
-   "start": "2027-04-06",
+   "start": "2027-04-06T10:30",
+   "slut": "2027-04-06T11:00",
    "ort": "Stenungsund",
    "minuter": 25,
    "gratis": false,
    "kategori": "musik",
-   "beskrivning": "Ett sång- och sagoäventyr för dig och din bebis.",
-   "url": "https://www.vastsverige.com/stenungsund/evenemang/bebben-pa-bibblan-3/",
+   "beskrivning": "Ett sång- och sagoäventyr för dig och din bebis",
+   "url": "https://www.vastsverige.com/stenungsund/evenemang/bebben-pa-bibblan-22/",
    "kalla": "Västsverige",
-   "bild": "https://www.vastsverige.com/contentassets/71a3f9cb392c4bcd8522ca1e972656ae/bebben-pa-bibblan-vt-27.jpeg",
+   "bild": "https://www.vastsverige.com/contentassets/ecfb784b40c64fe88d8384fa446830e2/bebben-pa-bibblan-vt-27.jpeg",
    "_mod": "vastsverige"
   },
   {
@@ -1552,17 +1605,18 @@
    "_mod": "goteborg"
   },
   {
-   "id": "vs-284b21b463",
+   "id": "vs-b25e4a63d3",
    "titel": "Bebben på bibblan",
-   "start": "2027-05-11",
+   "start": "2027-05-11T10:30",
+   "slut": "2027-05-11T11:00",
    "ort": "Stenungsund",
    "minuter": 25,
    "gratis": false,
    "kategori": "musik",
-   "beskrivning": "Ett sång- och sagoäventyr för dig och din bebis.",
-   "url": "https://www.vastsverige.com/stenungsund/evenemang/bebben-pa-bibblan-4/",
+   "beskrivning": "Ett sång- och sagoäventyr för dig och din bebis",
+   "url": "https://www.vastsverige.com/stenungsund/evenemang/bebben-pa-bibblan-3/",
    "kalla": "Västsverige",
-   "bild": "https://www.vastsverige.com/contentassets/71a3f9cb392c4bcd8522ca1e972656ae/bebben-pa-bibblan-vt-27.jpeg",
+   "bild": "https://www.vastsverige.com/contentassets/74b89a474f4c4f22b1e78522f1a27b04/bebben-pa-bibblan-vt-27.jpeg",
    "_mod": "vastsverige"
   },
   {
