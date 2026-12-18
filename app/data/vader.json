@@ -1,31 +1,24 @@
 {
- "uppdaterad": "2026-12-18T10:32:42Z",
+ "uppdaterad": "2026-12-18T18:50:31Z",
  "kalla": "SMHI",
  "dagar": {
-  "2026-12-18": {
-   "tmax": 6.1,
-   "tmin": 3.8,
-   "nederbord": 0.4,
-   "ikon": "☁️",
-   "text": "Mulet"
-  },
   "2026-12-19": {
-   "tmax": 6.1,
+   "tmax": 5.6,
    "tmin": 4.0,
    "nederbord": 0.0,
    "ikon": "☁️",
    "text": "Mulet"
   },
   "2026-12-20": {
-   "tmax": 4.9,
-   "tmin": 3.6,
-   "nederbord": 1.0,
+   "tmax": 4.4,
+   "tmin": 3.4,
+   "nederbord": 2.0,
    "ikon": "🌧️",
    "text": "Lätt regn"
   },
   "2026-12-21": {
    "tmax": 4.2,
-   "tmin": 3.7,
+   "tmin": 2.9,
    "nederbord": 0.3,
    "ikon": "☁️",
    "text": "Mulet"
@@ -39,7 +32,7 @@
   },
   "2026-12-23": {
    "tmax": 3.6,
-   "tmin": 2.7,
+   "tmin": 3.1,
    "nederbord": 0.2,
    "ikon": "☁️",
    "text": "Mulet"
