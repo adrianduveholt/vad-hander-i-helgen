@@ -1,9 +1,9 @@
 {
- "uppdaterad": "2026-12-17T18:59+00:00",
+ "uppdaterad": "2026-12-18T10:34+00:00",
  "kallor": [
   {
    "kalla": "Göteborgs bibliotek",
-   "antal": 37,
+   "antal": 44,
    "ok": true
   },
   {
@@ -13,7 +13,7 @@
   },
   {
    "kalla": "Kungälvs kommun",
-   "antal": 3,
+   "antal": 5,
    "ok": true
   },
   {
@@ -27,7 +27,7 @@
    "id": "kungalv-943b3fe37c",
    "titel": "Skaparateljé",
    "start": "2026-08-15",
-   "slut": "2026-12-19",
+   "slut": "2027-05-29",
    "plats": "Ateljén, Mimers Kulturhus",
    "ort": "Kungälv",
    "minuter": 5,
@@ -37,7 +37,7 @@
    "beskrivning": "I Mimers ateljé finns möjligheter till skapande för hela familjen. Kreativt skapande med pedagog från Kungälvs kulturskola. För alla åldrar! Stängt helgdagar. Du hittar Ateljén mittemot teatern eller via biblioteket. Välkomna! Arrangör: Kungälvs kommun",
    "url": "https://www.kungalv.se/kultur--fritid/evenemang-kungalv/skaparatelje2/",
    "kalla": "Kungälvs kommun",
-   "bild": "https://www.kungalv.se/siteassets/bilder/evenemangskalendern/mp32890998-little-girl-paints-a-coloring-book.jpg?preset=large",
+   "bild": "https://www.kungalv.se/siteassets/bilder/evenemangskalendern/skaparatelje.jpg?preset=large",
    "_mod": "kungalv"
   },
   {
@@ -60,7 +60,7 @@
   {
    "id": "gbg-c2054dcfe9",
    "titel": "Betraktelser i miniatyr",
-   "start": "2026-12-17",
+   "start": "2026-12-18",
    "slut": "2027-01-31",
    "plats": "Mölndals stadsmuseum",
    "ort": "Göteborg",
@@ -80,7 +80,7 @@
   {
    "id": "gbg-e02043709b",
    "titel": "Djuren i staden",
-   "start": "2026-12-17",
+   "start": "2026-12-18",
    "slut": "2028-01-09",
    "plats": "Göteborgs Naturhistoriska Museum",
    "ort": "Göteborg",
@@ -99,7 +99,7 @@
   {
    "id": "gbg-c764189a45",
    "titel": "Jul i Lisebergsparken 2026",
-   "start": "2026-12-17",
+   "start": "2026-12-18",
    "slut": "2026-12-23",
    "plats": "Liseberg",
    "ort": "Göteborg",
@@ -116,9 +116,27 @@
    "_mod": "goteborg"
   },
   {
+   "id": "gbg-67e3f7153b",
+   "titel": "Julpaddan till Liseberg",
+   "start": "2026-12-18",
+   "slut": "2026-12-20",
+   "ort": "Göteborg",
+   "lat": 57.7041,
+   "lon": 11.9694,
+   "minuter": 25,
+   "gratis": false,
+   "miljo": "ute",
+   "kategori": "jul",
+   "beskrivning": "En stämningsfull live-guidad båttur genom Göteborgs kanaler. Succén och jultraditionen är tillbaka! Den riktiga julkänslan kommer garanterat att infinna sig efter en tur med Julpaddan till Liseberg. Starta turen med glögg och pepparkakor innan turen tar dig genom Göteborgs kanaler till Liseberg. Under den cirka 40 minuter långa båtturen bjuder en guide på berättelser om platserna längs vägen. En av turens…",
+   "url": "https://www.goteborg.com/evenemang/julpaddan-till-liseberg/",
+   "kalla": "goteborg.com",
+   "bild": "https://cms.goteborg.com/uploads/2021/09/Julpaddan-2019_med_sightseeing_logga-750x470.jpg",
+   "_mod": "goteborg"
+  },
+  {
    "id": "gbg-79f2c6ce35",
    "titel": "Kronhusjul 2026",
-   "start": "2026-12-17",
+   "start": "2026-12-18",
    "slut": "2026-12-20",
    "plats": "Kronhuset och Kronhusbodarna",
    "ort": "Göteborg",
@@ -138,7 +156,7 @@
   {
    "id": "gbg-aa1a1b49df",
    "titel": "Upptäck Alfons sagolika värld på jullovet",
-   "start": "2026-12-17",
+   "start": "2026-12-18",
    "slut": "2027-01-10",
    "plats": "Alfons Åbergs Kulturhus",
    "ort": "Göteborg",
@@ -157,7 +175,7 @@
   {
    "id": "vs-ec08e336b5",
    "titel": "Utställning: Britta Marakatt-Labba",
-   "start": "2026-12-17",
+   "start": "2026-12-18",
    "slut": "2027-04-11",
    "plats": "Nordiska Akvarellmuseet",
    "ort": "Tjörn",
@@ -174,7 +192,7 @@
   {
    "id": "gbg-73dcc4fa02",
    "titel": "Vinterljus i Göteborg – Reflektioner i Kungsparken",
-   "start": "2026-12-17",
+   "start": "2026-12-18",
    "slut": "2027-02-28",
    "ort": "Göteborg",
    "lat": 57.7008,
@@ -188,24 +206,6 @@
    "url": "https://www.goteborg.com/evenemang/reflektioner-i-kungsparken/",
    "kalla": "goteborg.com",
    "bild": "https://cms.goteborg.com/uploads/2026/11/stills_kungsparken2025_jonatanfernstrom-750x562.jpg",
-   "_mod": "goteborg"
-  },
-  {
-   "id": "gbg-67e3f7153b",
-   "titel": "Julpaddan till Liseberg",
-   "start": "2026-12-18",
-   "slut": "2026-12-20",
-   "ort": "Göteborg",
-   "lat": 57.7041,
-   "lon": 11.9694,
-   "minuter": 25,
-   "gratis": false,
-   "miljo": "ute",
-   "kategori": "jul",
-   "beskrivning": "En stämningsfull live-guidad båttur genom Göteborgs kanaler. Succén och jultraditionen är tillbaka! Den riktiga julkänslan kommer garanterat att infinna sig efter en tur med Julpaddan till Liseberg. Starta turen med glögg och pepparkakor innan turen tar dig genom Göteborgs kanaler till Liseberg. Under den cirka 40 minuter långa båtturen bjuder en guide på berättelser om platserna längs vägen. En av turens…",
-   "url": "https://www.goteborg.com/evenemang/julpaddan-till-liseberg/",
-   "kalla": "goteborg.com",
-   "bild": "https://cms.goteborg.com/uploads/2021/09/Julpaddan-2019_med_sightseeing_logga-750x470.jpg",
    "_mod": "goteborg"
   },
   {
@@ -791,6 +791,22 @@
    "_mod": "vastsverige"
   },
   {
+   "id": "kungalv-c50ab81648",
+   "titel": "Bokgransplundring",
+   "start": "2027-01-09T11:30",
+   "plats": "Mimers kulturhus",
+   "ort": "Kungälv",
+   "minuter": 5,
+   "gratis": false,
+   "miljo": "inne",
+   "kategori": "jul",
+   "beskrivning": "Dans kring granen med Romelanda Folkdanslag. Efter dansen får alla barn välja en bok under granen! Medarrangör: Romelanda Folkdanslag",
+   "url": "https://www.kungalv.se/kultur--fritid/evenemang-kungalv/bokgransplundring/",
+   "kalla": "Kungälvs kommun",
+   "bild": "https://www.kungalv.se/siteassets/bilder/evenemangskalendern/snoglob.jpg?preset=large",
+   "_mod": "kungalv"
+  },
+  {
    "id": "gbg-440f187ea9",
    "titel": "Disney On Ice",
    "start": "2027-01-15",
@@ -954,6 +970,23 @@
    "url": "https://goteborg.se/wps/portal/start/uppleva-och-gora/bibliotek/for-barn/bibliotekens-aktiviteter-for-barn?activityId=c3961cc0-3b53-4fa1-b3c3-e5562c3d76d8",
    "kalla": "Göteborgs bibliotek",
    "bild": "https://s3.eu-central-1.amazonaws.com/gbg.images/80bfefc6-f00e-4c41-b05c-94e751f035b5.jpg",
+   "_mod": "gbg_bibliotek"
+  },
+  {
+   "id": "gbib-b55146b711",
+   "titel": "Familjelördag",
+   "start": "2027-01-30T11:00",
+   "slut": "2027-01-30T14:00",
+   "plats": "Torslanda bibliotek",
+   "ort": "Torslanda",
+   "minuter": 22,
+   "pris": "Gratis",
+   "gratis": true,
+   "miljo": "inne",
+   "kategori": "bibliotek",
+   "url": "https://goteborg.se/wps/portal/start/uppleva-och-gora/bibliotek/for-barn/bibliotekens-aktiviteter-for-barn?activityId=f88d129b-00c8-420d-a736-03bd8740b350",
+   "kalla": "Göteborgs bibliotek",
+   "bild": "https://s3.eu-central-1.amazonaws.com/gbg.images/46bb4d25-1b93-4104-9806-df806ddbb549.png",
    "_mod": "gbg_bibliotek"
   },
   {
@@ -1121,6 +1154,23 @@
    "_mod": "gbg_bibliotek"
   },
   {
+   "id": "gbib-65ac963e1c",
+   "titel": "Familjelördag",
+   "start": "2027-02-20T11:00",
+   "slut": "2027-02-20T14:00",
+   "plats": "Torslanda bibliotek",
+   "ort": "Torslanda",
+   "minuter": 22,
+   "pris": "Gratis",
+   "gratis": true,
+   "miljo": "inne",
+   "kategori": "bibliotek",
+   "url": "https://goteborg.se/wps/portal/start/uppleva-och-gora/bibliotek/for-barn/bibliotekens-aktiviteter-for-barn?activityId=f88d129b-00c8-420d-a736-03bd8740b350",
+   "kalla": "Göteborgs bibliotek",
+   "bild": "https://s3.eu-central-1.amazonaws.com/gbg.images/46bb4d25-1b93-4104-9806-df806ddbb549.png",
+   "_mod": "gbg_bibliotek"
+  },
+  {
    "id": "gbib-f9ebcbdc04",
    "titel": "Tummelisa",
    "start": "2027-02-20T11:00",
@@ -1234,6 +1284,23 @@
    "url": "https://goteborg.se/wps/portal/start/uppleva-och-gora/bibliotek/for-barn/bibliotekens-aktiviteter-for-barn?activityId=b17205a6-cb01-4334-b4a1-a8224cd3ccf0",
    "kalla": "Göteborgs bibliotek",
    "bild": "https://s3.eu-central-1.amazonaws.com/gbg.images/d3daff49-8754-42ab-842a-d7f4d36b5d42.jpg",
+   "_mod": "gbg_bibliotek"
+  },
+  {
+   "id": "gbib-345cdff9c1",
+   "titel": "Familjelördag",
+   "start": "2027-03-13T11:00",
+   "slut": "2027-03-13T14:00",
+   "plats": "Torslanda bibliotek",
+   "ort": "Torslanda",
+   "minuter": 22,
+   "pris": "Gratis",
+   "gratis": true,
+   "miljo": "inne",
+   "kategori": "bibliotek",
+   "url": "https://goteborg.se/wps/portal/start/uppleva-och-gora/bibliotek/for-barn/bibliotekens-aktiviteter-for-barn?activityId=f88d129b-00c8-420d-a736-03bd8740b350",
+   "kalla": "Göteborgs bibliotek",
+   "bild": "https://s3.eu-central-1.amazonaws.com/gbg.images/46bb4d25-1b93-4104-9806-df806ddbb549.png",
    "_mod": "gbg_bibliotek"
   },
   {
@@ -1482,6 +1549,23 @@
    "_mod": "gbg_bibliotek"
   },
   {
+   "id": "gbib-a0291cb348",
+   "titel": "Familjelördag",
+   "start": "2027-04-03T11:00",
+   "slut": "2027-04-03T14:00",
+   "plats": "Torslanda bibliotek",
+   "ort": "Torslanda",
+   "minuter": 22,
+   "pris": "Gratis",
+   "gratis": true,
+   "miljo": "inne",
+   "kategori": "bibliotek",
+   "url": "https://goteborg.se/wps/portal/start/uppleva-och-gora/bibliotek/for-barn/bibliotekens-aktiviteter-for-barn?activityId=f88d129b-00c8-420d-a736-03bd8740b350",
+   "kalla": "Göteborgs bibliotek",
+   "bild": "https://s3.eu-central-1.amazonaws.com/gbg.images/46bb4d25-1b93-4104-9806-df806ddbb549.png",
+   "_mod": "gbg_bibliotek"
+  },
+  {
    "id": "vs-3ae21938d5",
    "titel": "Bebben på bibblan",
    "start": "2027-04-06T10:30",
@@ -1546,6 +1630,23 @@
    "kalla": "Västsverige",
    "bild": "https://www.vastsverige.com/contentassets/d6aaeb81da2c40d58aeadfafd78ad1a7/bild--20250519-135200-e69a1df4.jpeg",
    "_mod": "vastsverige"
+  },
+  {
+   "id": "gbib-b56e834b9c",
+   "titel": "Familjelördag",
+   "start": "2027-04-24T11:00",
+   "slut": "2027-04-24T14:00",
+   "plats": "Torslanda bibliotek",
+   "ort": "Torslanda",
+   "minuter": 22,
+   "pris": "Gratis",
+   "gratis": true,
+   "miljo": "inne",
+   "kategori": "bibliotek",
+   "url": "https://goteborg.se/wps/portal/start/uppleva-och-gora/bibliotek/for-barn/bibliotekens-aktiviteter-for-barn?activityId=f88d129b-00c8-420d-a736-03bd8740b350",
+   "kalla": "Göteborgs bibliotek",
+   "bild": "https://s3.eu-central-1.amazonaws.com/gbg.images/46bb4d25-1b93-4104-9806-df806ddbb549.png",
+   "_mod": "gbg_bibliotek"
   },
   {
    "id": "gbib-b9a22bef84",
@@ -1618,6 +1719,23 @@
    "kalla": "Västsverige",
    "bild": "https://www.vastsverige.com/contentassets/74b89a474f4c4f22b1e78522f1a27b04/bebben-pa-bibblan-vt-27.jpeg",
    "_mod": "vastsverige"
+  },
+  {
+   "id": "gbib-1d046f1711",
+   "titel": "Familjelördag",
+   "start": "2027-05-15T11:00",
+   "slut": "2027-05-15T14:00",
+   "plats": "Torslanda bibliotek",
+   "ort": "Torslanda",
+   "minuter": 22,
+   "pris": "Gratis",
+   "gratis": true,
+   "miljo": "inne",
+   "kategori": "bibliotek",
+   "url": "https://goteborg.se/wps/portal/start/uppleva-och-gora/bibliotek/for-barn/bibliotekens-aktiviteter-for-barn?activityId=f88d129b-00c8-420d-a736-03bd8740b350",
+   "kalla": "Göteborgs bibliotek",
+   "bild": "https://s3.eu-central-1.amazonaws.com/gbg.images/46bb4d25-1b93-4104-9806-df806ddbb549.png",
+   "_mod": "gbg_bibliotek"
   },
   {
    "id": "vs-08d3b8e9cb",
@@ -1739,6 +1857,23 @@
    "kalla": "Västsverige",
    "bild": "https://www.vastsverige.com/contentassets/bbebcec09e364049908754a75e2672b5/den-roda-kantelen--anna-heikkinen-foto-magnus-lorentzson.jpg",
    "_mod": "vastsverige"
+  },
+  {
+   "id": "gbib-f272b4d649",
+   "titel": "Familjelördag",
+   "start": "2027-06-05T11:00",
+   "slut": "2027-06-05T14:00",
+   "plats": "Torslanda bibliotek",
+   "ort": "Torslanda",
+   "minuter": 22,
+   "pris": "Gratis",
+   "gratis": true,
+   "miljo": "inne",
+   "kategori": "bibliotek",
+   "url": "https://goteborg.se/wps/portal/start/uppleva-och-gora/bibliotek/for-barn/bibliotekens-aktiviteter-for-barn?activityId=f88d129b-00c8-420d-a736-03bd8740b350",
+   "kalla": "Göteborgs bibliotek",
+   "bild": "https://s3.eu-central-1.amazonaws.com/gbg.images/46bb4d25-1b93-4104-9806-df806ddbb549.png",
+   "_mod": "gbg_bibliotek"
   },
   {
    "id": "gbg-e1949c263a",
