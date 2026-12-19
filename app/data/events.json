@@ -1,9 +1,9 @@
 {
- "uppdaterad": "2026-12-19T10:04+00:00",
+ "uppdaterad": "2026-12-19T18:22+00:00",
  "kallor": [
   {
    "kalla": "Göteborgs bibliotek",
-   "antal": 45,
+   "antal": 43,
    "ok": true
   },
   {
@@ -247,23 +247,6 @@
    "_mod": "goteborg"
   },
   {
-   "id": "gbib-8dd5981dd5",
-   "titel": "En lång och julig sagostund",
-   "start": "2026-12-19T11:00",
-   "slut": "2026-12-19T15:00",
-   "plats": "Lundby bibliotek",
-   "ort": "Lundby",
-   "minuter": 18,
-   "pris": "Gratis",
-   "gratis": true,
-   "miljo": "inne",
-   "kategori": "bibliotek",
-   "url": "https://goteborg.se/wps/portal/start/uppleva-och-gora/bibliotek/for-barn/bibliotekens-aktiviteter-for-barn?activityId=c8e4e60c-ba10-440c-bc14-600d6d14ae23",
-   "kalla": "Göteborgs bibliotek",
-   "bild": "https://s3.eu-central-1.amazonaws.com/gbg.images/72d3f956-f41d-4e52-8365-9dd60e7a8148.jpg",
-   "_mod": "gbg_bibliotek"
-  },
-  {
    "id": "gbg-1e5e3b54a7",
    "titel": "Jul på Grönsakstorget",
    "start": "2026-12-19T11:00",
@@ -297,23 +280,6 @@
    "kalla": "Västsverige",
    "bild": "https://www.vastsverige.com/contentassets/44a07d1cc0274acc9b1babd58c91bdcb/julgran-img_4185_jpg.jpeg.webp",
    "_mod": "vastsverige"
-  },
-  {
-   "id": "gbib-3a416930be",
-   "titel": "Sagostund på arabiska",
-   "start": "2026-12-19T13:00",
-   "slut": "2026-12-19T13:45",
-   "plats": "Lagerhusets Bibliotek",
-   "ort": "Lagerhusets Bibliotek",
-   "minuter": 20,
-   "pris": "Gratis",
-   "gratis": true,
-   "miljo": "inne",
-   "kategori": "bibliotek",
-   "url": "https://goteborg.se/wps/portal/start/uppleva-och-gora/bibliotek/for-barn/bibliotekens-aktiviteter-for-barn?activityId=3fe2bb79-5faf-4829-8119-d769a1b0b14f",
-   "kalla": "Göteborgs bibliotek",
-   "bild": "https://s3.eu-central-1.amazonaws.com/gbg.images/b0dac45c-54c1-42b7-bee1-f3629e41b65e.JPG",
-   "_mod": "gbg_bibliotek"
   },
   {
    "id": "gbg-27c5f993f7",
