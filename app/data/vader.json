@@ -1,30 +1,23 @@
 {
- "uppdaterad": "2026-12-20T10:02:07Z",
+ "uppdaterad": "2026-12-20T17:59:00Z",
  "kalla": "SMHI",
  "dagar": {
-  "2026-12-20": {
-   "tmax": 4.7,
-   "tmin": 3.2,
-   "nederbord": 0.1,
-   "ikon": "🌧️",
-   "text": "Lätt regn"
-  },
   "2026-12-21": {
-   "tmax": 4.4,
-   "tmin": 1.9,
+   "tmax": 4.1,
+   "tmin": 2.0,
    "nederbord": 0.0,
    "ikon": "☁️",
    "text": "Mulet"
   },
   "2026-12-22": {
-   "tmax": 4.5,
-   "tmin": 3.0,
+   "tmax": 4.3,
+   "tmin": 3.6,
    "nederbord": 0.0,
    "ikon": "☁️",
    "text": "Mulet"
   },
   "2026-12-23": {
-   "tmax": 4.3,
+   "tmax": 4.0,
    "tmin": 3.1,
    "nederbord": 0.1,
    "ikon": "☁️",
@@ -52,8 +45,8 @@
    "text": "Lätt regn"
   },
   "2026-12-27": {
-   "tmax": 5.1,
-   "tmin": 3.8,
+   "tmax": 6.2,
+   "tmin": 4.2,
    "nederbord": 1.1,
    "ikon": "⛅",
    "text": "Växlande moln"

@@ -1,9 +1,9 @@
 {
- "uppdaterad": "2026-12-20T10:09+00:00",
+ "uppdaterad": "2026-12-20T18:20+00:00",
  "kallor": [
   {
    "kalla": "Göteborgs bibliotek",
-   "antal": 43,
+   "antal": 42,
    "ok": true
   },
   {
@@ -224,23 +224,6 @@
    "kalla": "goteborg.com",
    "bild": "https://cms.goteborg.com/uploads/2024/11/Skarmbild-2026-09-18-150242-750x505.png",
    "_mod": "goteborg"
-  },
-  {
-   "id": "gbib-7c650d23e5",
-   "titel": "Let's Nail It! - Kreativ julworkshop med THREADIST!",
-   "start": "2026-12-20T12:00",
-   "slut": "2026-12-20T15:00",
-   "plats": "Opaltorgets Bibliotek",
-   "ort": "Opaltorgets Bibliotek",
-   "minuter": 20,
-   "pris": "Gratis",
-   "gratis": true,
-   "miljo": "inne",
-   "kategori": "bibliotek",
-   "url": "https://goteborg.se/wps/portal/start/uppleva-och-gora/bibliotek/for-barn/bibliotekens-aktiviteter-for-barn?activityId=e97bb332-01bf-4d31-803f-6746f8325195",
-   "kalla": "Göteborgs bibliotek",
-   "bild": "https://s3.eu-central-1.amazonaws.com/gbg.images/cd8fdc7d-5b87-4674-9acd-1f9ad0f244bf.jpeg",
-   "_mod": "gbg_bibliotek"
   },
   {
    "id": "gbg-24e5d7333e",
