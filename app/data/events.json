@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-20T18:20+00:00",
+ "uppdaterad": "2026-12-21T11:51+00:00",
  "kallor": [
   {
    "kalla": "Göteborgs bibliotek",
@@ -8,8 +8,9 @@
   },
   {
    "kalla": "goteborg.com",
-   "antal": 51,
-   "ok": true
+   "antal": 40,
+   "ok": false,
+   "fel": "403 Client Error: Forbidden for url: https://www.goteborg.com/evenemang?tags=2508&page=1"
   },
   {
    "kalla": "Kungälvs kommun",
@@ -58,26 +59,6 @@
    "_mod": "kungalv"
   },
   {
-   "id": "gbg-c2054dcfe9",
-   "titel": "Betraktelser i miniatyr",
-   "start": "2026-12-20",
-   "slut": "2027-01-31",
-   "plats": "Mölndals stadsmuseum",
-   "ort": "Göteborg",
-   "lat": 57.6577,
-   "lon": 12.0321,
-   "minuter": 31,
-   "pris": "Gratis",
-   "gratis": true,
-   "miljo": "inne",
-   "kategori": "museum",
-   "beskrivning": "En utställning fylld av dockskåp, dioramor och andra miniatyrer, i den mindre utställningsytan på 45 kubik.",
-   "url": "https://www.goteborg.com/evenemang/betraktelser-i-miniatyr/",
-   "kalla": "goteborg.com",
-   "bild": "https://cms.goteborg.com/uploads/2026/08/Hostmys-i-Lundby-2000x1500-1-750x563.jpg",
-   "_mod": "goteborg"
-  },
-  {
    "id": "gbg-e02043709b",
    "titel": "Djuren i staden",
    "start": "2026-12-20",
@@ -93,27 +74,7 @@
    "beskrivning": "Djuren i staden är en utställning baserad på Sarah Sheppards populära barnbok. Här möter du skvallriga sparvar, kan kika ner i råttornas gångar och upptäcka stadens hemliga invånare när de åker spårvagn, smyger i parken eller kalasar på bullar. Utställningen är fylld av humor, kunskap och wow-fakta – för barn och vuxna som vill se staden med nya ögon. Planera ditt besök Det är många som vill hälsa på sparvarna,…",
    "url": "https://www.goteborg.com/evenemang/djuren-i-staden/",
    "kalla": "goteborg.com",
-   "bild": "https://cms.goteborg.com/uploads/2025/09/1080x1080_3-750x750.jpeg",
-   "_mod": "goteborg"
-  },
-  {
-   "id": "gbg-c764189a45",
-   "titel": "Jul i Lisebergsparken 2026",
-   "start": "2026-12-20",
-   "slut": "2026-12-23",
-   "plats": "Liseberg",
-   "ort": "Göteborg",
-   "lat": 57.6952,
-   "lon": 11.9925,
-   "minuter": 26,
-   "gratis": false,
-   "miljo": "ute",
-   "kategori": "jul",
-   "beskrivning": "Julen på Liseberg välkomnar till en vintervärld med julmarknader, vintervakna karuseller och sex miljoner juleljus. Årets stora nyhet är Luma Celestia – en kilometerlång ljusvandring runt berget inne i parken. Julsäsongen pågår utvalda dagar 14 november–30 december.",
-   "url": "https://www.goteborg.com/evenemang/jul-i-lisebergsparken/",
-   "kalla": "goteborg.com",
-   "bild": "https://cms.goteborg.com/uploads/2022/09/luma_celestia_liseberg-750x422.jpg",
-   "_mod": "goteborg"
+   "bild": "https://cms.goteborg.com/uploads/2025/09/1080x1080_3-750x750.jpeg"
   },
   {
    "id": "gbg-a849b45819",
@@ -131,8 +92,7 @@
    "beskrivning": "En av Astrid Lindgrens mest älskade berättelser tar plats på Lorensbergsteaterns scen i jul. Ronja Rövardotter blir ett spännande och storslaget teateräventyr för hela familjen fylld av musik, magi och äventyr i julens stora familjeföreställning.",
    "url": "https://www.goteborg.com/evenemang/ronja-rovardotter/",
    "kalla": "goteborg.com",
-   "bild": "https://cms.goteborg.com/uploads/2026/05/Ronja-GBG-1920x1005-1-750x393.jpg",
-   "_mod": "goteborg"
+   "bild": "https://cms.goteborg.com/uploads/2026/05/Ronja-GBG-1920x1005-1-750x393.jpg"
   },
   {
    "id": "gbg-aa1a1b49df",
@@ -150,116 +110,7 @@
    "beskrivning": "Fira jullovet på Alfons Åbergs Kulturhus! Här kan du träffa nya kompisar och upptäck Alfons sagolika värld.",
    "url": "https://www.goteborg.com/evenemang/upptack-alfons-sagolika-varld-pa-jullovet/",
    "kalla": "goteborg.com",
-   "bild": "https://cms.goteborg.com/uploads/2023/10/Alfons_jul_Alfons-Abergs-Kulturhus-750x750.png",
-   "_mod": "goteborg"
-  },
-  {
-   "id": "vs-ec08e336b5",
-   "titel": "Utställning: Britta Marakatt-Labba",
-   "start": "2026-12-20",
-   "slut": "2027-04-11",
-   "plats": "Nordiska Akvarellmuseet",
-   "ort": "Tjörn",
-   "minuter": 40,
-   "gratis": false,
-   "miljo": "inne",
-   "kategori": "museum",
-   "beskrivning": "För allra första gången visas en utställning med Marakatt-Labbas verk på papper!",
-   "url": "https://www.vastsverige.com/tjorn/evenemang/utstallning-britta-marakatt-labba/",
-   "kalla": "Västsverige",
-   "bild": "https://www.vastsverige.com/contentassets/ffd856dad8184a96b0867a286124dfea/-britta-marakatt-labba--bildupphovsratt-2026.jpg",
-   "_mod": "vastsverige"
-  },
-  {
-   "id": "gbg-73dcc4fa02",
-   "titel": "Vinterljus i Göteborg – Reflektioner i Kungsparken",
-   "start": "2026-12-20",
-   "slut": "2027-02-28",
-   "ort": "Göteborg",
-   "lat": 57.7008,
-   "lon": 11.9659,
-   "minuter": 25,
-   "pris": "Gratis",
-   "gratis": true,
-   "miljo": "blandat",
-   "kategori": "jul",
-   "beskrivning": "Upptäck Göteborg i vinterskrud! Följ ljuskonsten genom Kungsparken, testa interaktiva ljus- och ljudinstallationer på vintertorgen och njut av stämningsfull körsång mitt i stan. Reflektioner i Kungsparken I Kungsparken väntar Reflektioner, en ljuskonstupplevelse med konstnärliga installationer och interaktiva verk. Följ parkens gångar och upptäck bland annat ljus- och ljudkonstverket Klockspelet, svävande…",
-   "url": "https://www.goteborg.com/evenemang/reflektioner-i-kungsparken/",
-   "kalla": "goteborg.com",
-   "bild": "https://cms.goteborg.com/uploads/2026/11/stills_kungsparken2025_jonatanfernstrom-750x562.jpg",
-   "_mod": "goteborg"
-  },
-  {
-   "id": "vs-0e7c3a61ae",
-   "titel": "Julmarknad hos oss på Skålldals lilla Ekomejeri",
-   "start": "2026-12-20T11:00",
-   "slut": "2026-12-20T14:00",
-   "ort": "Kode",
-   "minuter": 15,
-   "gratis": false,
-   "kategori": "jul",
-   "beskrivning": "Mathantverk • Fika • Julklappar",
-   "url": "https://www.vastsverige.com/kungalv/evenemang/julmarknad-hos-oss-pa-skalldals-lilla-ekomejeri/",
-   "kalla": "Västsverige",
-   "bild": "https://www.vastsverige.com/contentassets/6ebb0cd4ab6549fb9caf26e2b88ed745/da361f31-73f6-48f3-bf53-1689a6e9d13e.webp",
-   "toppval": true,
-   "_mod": "vastsverige"
-  },
-  {
-   "id": "gbg-0504ca9c02",
-   "titel": "Kronhusjul 2026",
-   "start": "2026-12-20T12:00",
-   "slut": "2026-12-20T16:00",
-   "plats": "Kronhuset och Kronhusbodarna",
-   "ort": "Göteborg",
-   "lat": 57.7079,
-   "lon": 11.9636,
-   "minuter": 24,
-   "pris": "Gratis",
-   "gratis": true,
-   "miljo": "ute",
-   "kategori": "jul",
-   "beskrivning": "Kronhusjul hälsar välkommen till en unik julupplevelse i det anrika Kronhuset och de mysiga Kronhusbodarna, mitt i Göteborgs historiska hjärta. Den 25 november–20 december fylls området med smakupplevelser, konsthantverk, design och vintage i Kronhusbodarna. Kronhuset presenterar tretton olika teman där du hittar unikt hantverk, småskalig design och en varm känsla av julgemenskap. Du har även en möjlighet att ta en…",
-   "url": "https://www.goteborg.com/evenemang/kronhusjul/",
-   "kalla": "goteborg.com",
-   "bild": "https://cms.goteborg.com/uploads/2024/11/Skarmbild-2026-09-18-150242-750x505.png",
-   "_mod": "goteborg"
-  },
-  {
-   "id": "gbg-24e5d7333e",
-   "titel": "Julpaddan till Liseberg",
-   "start": "2026-12-20T13:00",
-   "slut": "2026-12-20T13:40",
-   "ort": "Göteborg",
-   "lat": 57.7041,
-   "lon": 11.9694,
-   "minuter": 25,
-   "gratis": false,
-   "miljo": "ute",
-   "kategori": "jul",
-   "beskrivning": "En stämningsfull live-guidad båttur genom Göteborgs kanaler. Succén och jultraditionen är tillbaka! Den riktiga julkänslan kommer garanterat att infinna sig efter en tur med Julpaddan till Liseberg. Starta turen med glögg och pepparkakor innan turen tar dig genom Göteborgs kanaler till Liseberg. Under den cirka 40 minuter långa båtturen bjuder en guide på berättelser om platserna längs vägen. En av turens…",
-   "url": "https://www.goteborg.com/evenemang/julpaddan-till-liseberg/",
-   "kalla": "goteborg.com",
-   "bild": "https://cms.goteborg.com/uploads/2021/09/Julpaddan-2019_med_sightseeing_logga-750x470.jpg",
-   "_mod": "goteborg"
-  },
-  {
-   "id": "gbg-71731ab3c1",
-   "titel": "Julglädje",
-   "start": "2026-12-20T16:00",
-   "plats": "Haga Konserthall",
-   "ort": "Göteborg",
-   "lat": 57.6993,
-   "lon": 11.9634,
-   "minuter": 25,
-   "gratis": false,
-   "miljo": "blandat",
-   "kategori": "jul",
-   "beskrivning": "En gnistrande julkonsert för hela familjen.",
-   "url": "https://www.goteborg.com/evenemang/julgladje/",
-   "kalla": "goteborg.com",
-   "bild": "https://cms.goteborg.com/uploads/2026/09/GO_Julgladje_1200x1200-750x750.jpg",
-   "_mod": "goteborg"
+   "bild": "https://cms.goteborg.com/uploads/2023/10/Alfons_jul_Alfons-Abergs-Kulturhus-750x750.png"
   },
   {
    "id": "gbib-9ab0e2563f",
@@ -293,8 +144,7 @@
    "beskrivning": "Världsklassföreställning av Etoile Production. Den världsberömda baletten Nutcracker framförd av ukrainska balettstjärnor blir en magisk julklapp till hela familjen!",
    "url": "https://www.goteborg.com/evenemang/notknapparen-klassisk-julbalett-med-strakkvartett/",
    "kalla": "goteborg.com",
-   "bild": "https://cms.goteborg.com/uploads/2026/11/nutcracker-1920x1080-empty-1920x860-1-750x336.png",
-   "_mod": "goteborg"
+   "bild": "https://cms.goteborg.com/uploads/2026/11/nutcracker-1920x1080-empty-1920x860-1-750x336.png"
   },
   {
    "id": "gbib-228a8892d0",
@@ -331,6 +181,23 @@
    "url": "https://www.vastsverige.com/tjorn/evenemang/fragesport--frisk-luft/",
    "kalla": "Västsverige",
    "bild": "https://www.vastsverige.com/contentassets/ddd39909a8514bada4fd929be10e0cb0/sundsb16_mrj-1-2-2.jpg",
+   "_mod": "vastsverige"
+  },
+  {
+   "id": "vs-ec08e336b5",
+   "titel": "Utställning: Britta Marakatt-Labba",
+   "start": "2026-12-22",
+   "slut": "2027-04-11",
+   "plats": "Nordiska Akvarellmuseet",
+   "ort": "Tjörn",
+   "minuter": 40,
+   "gratis": false,
+   "miljo": "inne",
+   "kategori": "museum",
+   "beskrivning": "För allra första gången visas en utställning med Marakatt-Labbas verk på papper!",
+   "url": "https://www.vastsverige.com/tjorn/evenemang/utstallning-britta-marakatt-labba/",
+   "kalla": "Västsverige",
+   "bild": "https://www.vastsverige.com/contentassets/ffd856dad8184a96b0867a286124dfea/-britta-marakatt-labba--bildupphovsratt-2026.jpg",
    "_mod": "vastsverige"
   },
   {
@@ -382,43 +249,6 @@
    "kalla": "Västsverige",
    "bild": "https://www.vastsverige.com/contentassets/3893399da6b445e69bad8c29f17c0c77/pexels-karola-g-5725872.jpg",
    "_mod": "vastsverige"
-  },
-  {
-   "id": "gbg-8982c9a07c",
-   "titel": "Jul i Lisebergsparken 2026",
-   "start": "2026-12-26",
-   "slut": "2026-12-30",
-   "plats": "Liseberg",
-   "ort": "Göteborg",
-   "lat": 57.6952,
-   "lon": 11.9925,
-   "minuter": 26,
-   "gratis": false,
-   "miljo": "ute",
-   "kategori": "jul",
-   "beskrivning": "Julen på Liseberg välkomnar till en vintervärld med julmarknader, vintervakna karuseller och sex miljoner juleljus. Årets stora nyhet är Luma Celestia – en kilometerlång ljusvandring runt berget inne i parken. Julsäsongen pågår utvalda dagar 14 november–30 december.",
-   "url": "https://www.goteborg.com/evenemang/jul-i-lisebergsparken/",
-   "kalla": "goteborg.com",
-   "bild": "https://cms.goteborg.com/uploads/2022/09/luma_celestia_liseberg-750x422.jpg",
-   "_mod": "goteborg"
-  },
-  {
-   "id": "gbg-04cab51bcb",
-   "titel": "Jul på Aeroseum",
-   "start": "2026-12-26",
-   "slut": "2027-01-10",
-   "plats": "Aeroseum",
-   "ort": "Göteborg",
-   "lat": 57.7735,
-   "lon": 11.8839,
-   "minuter": 18,
-   "gratis": false,
-   "kategori": "jul",
-   "beskrivning": "Bland historiska flygplan, julgranar och glittrande ljusslingor skapas en unik atmosfär där julens traditioner möter flygets historia.",
-   "url": "https://www.goteborg.com/evenemang/jul-pa-aeroseum/",
-   "kalla": "goteborg.com",
-   "bild": "https://cms.goteborg.com/uploads/2026/11/Affisch-jullov-750x530.jpg",
-   "_mod": "goteborg"
   },
   {
    "id": "vs-c7380c4821",
@@ -509,24 +339,6 @@
    "_mod": "gbg_bibliotek"
   },
   {
-   "id": "gbg-f4cc86ac14",
-   "titel": "Jullov i Kaninlandet",
-   "start": "2026-12-31",
-   "slut": "2027-01-10",
-   "plats": "Liseberg",
-   "ort": "Göteborg",
-   "lat": 57.6952,
-   "lon": 11.9925,
-   "minuter": 26,
-   "gratis": false,
-   "kategori": "jul",
-   "beskrivning": "Förläng jullovet i Kaninlandet!",
-   "url": "https://www.goteborg.com/evenemang/jullov-i-kaninlandet/",
-   "kalla": "goteborg.com",
-   "bild": "https://cms.goteborg.com/uploads/2026/11/JuliKaninlander_hero_1920x1080-750x422.jpg",
-   "_mod": "goteborg"
-  },
-  {
    "id": "vs-c8d82bca98",
    "titel": "Jullov: Tomteluvejakt",
    "start": "2027-01-02T11:00",
@@ -559,45 +371,7 @@
    "beskrivning": "Under jullovet fylls hallen med hoppborgar, hinderbanor, äventyr och utmaningar där hela familjen kan samlas.",
    "url": "https://www.goteborg.com/evenemang/eriksberg-fun-zone/",
    "kalla": "goteborg.com",
-   "bild": "https://cms.goteborg.com/uploads/2026/08/Fun-Zone-3-750x422.jpg",
-   "_mod": "goteborg"
-  },
-  {
-   "id": "gbg-fee8e519c6",
-   "titel": "Gothia Cup Innebandy 2027",
-   "start": "2027-01-03",
-   "slut": "2027-01-06",
-   "ort": "Göteborg",
-   "lat": 57.7,
-   "lon": 11.9894,
-   "minuter": 25,
-   "pris": "Gratis",
-   "gratis": true,
-   "miljo": "inne",
-   "kategori": "ovrigt",
-   "beskrivning": "Gothia Cup Innebandy är världens största och mest internationella innebandyturnering för ungdomar. Varje år deltar runt 500 lag från åtta nationer och det spelas fler än 1300 matcher i över 30 hallar.",
-   "url": "https://www.goteborg.com/evenemang/gothia-cup-innebandy-cup/",
-   "kalla": "goteborg.com",
-   "bild": "https://cms.goteborg.com/uploads/2021/11/nattmatch-2-5-750x501.jpg",
-   "_mod": "goteborg"
-  },
-  {
-   "id": "gbg-1aee170612",
-   "titel": "MyDOG 2027",
-   "start": "2027-01-03",
-   "slut": "2027-01-06",
-   "plats": "Svenska Mässan",
-   "ort": "Göteborg",
-   "lat": 57.6981,
-   "lon": 11.989,
-   "minuter": 25,
-   "gratis": false,
-   "kategori": "marknad",
-   "beskrivning": "Välkommen in i hundens värld! MyDOG är Nordens största hundevenemang – mötesplatsen är ett paradis för hundägare, hundälskare och alla som vill lära sig mer om hundar.",
-   "url": "https://www.goteborg.com/evenemang/mydog/",
-   "kalla": "goteborg.com",
-   "bild": "https://cms.goteborg.com/uploads/2023/02/mydog-webb-herobild-1920x1080-low-750x422.jpg",
-   "_mod": "goteborg"
+   "bild": "https://cms.goteborg.com/uploads/2026/08/Fun-Zone-3-750x422.jpg"
   },
   {
    "id": "gbib-bb9f478fa7",
@@ -684,6 +458,21 @@
    "_mod": "vastsverige"
   },
   {
+   "id": "vs-ddf53d3df1",
+   "titel": "GameSpace",
+   "start": "2027-01-08",
+   "slut": "2027-07-02",
+   "ort": "Stenungsund",
+   "minuter": 25,
+   "gratis": false,
+   "kategori": "ovrigt",
+   "beskrivning": "Spela VR och PlayStation i Rum1 varje fredag",
+   "url": "https://www.vastsverige.com/stenungsund/evenemang/gamespace/",
+   "kalla": "Västsverige",
+   "bild": "https://www.vastsverige.com/contentassets/295f96620e474fd9ae0a093e8741b6b8/gamespace24.webp",
+   "_mod": "vastsverige"
+  },
+  {
    "id": "kungalv-c50ab81648",
    "titel": "Bokgransplundring",
    "start": "2027-01-09T11:30",
@@ -714,8 +503,7 @@
    "beskrivning": "Hela familjens stora favorit Disney On Ice kommer tillbaka till Göteborg! Denna gång med föreställningen Discover the Magic. Du följer väl med?",
    "url": "https://www.goteborg.com/evenemang/disney-on-ice/",
    "kalla": "goteborg.com",
-   "bild": "https://cms.goteborg.com/uploads/2026/07/hero-disney-on-ice-scandinavium-750x333.jpg",
-   "_mod": "goteborg"
+   "bild": "https://cms.goteborg.com/uploads/2026/07/hero-disney-on-ice-scandinavium-750x333.jpg"
   },
   {
    "id": "gbib-0b31c04fb9",
@@ -781,8 +569,7 @@
    "beskrivning": "Pappa Kapsyl gör musik, böcker, videor och föreställningar om dinosaurier! Med en kavalkad av sina mest populära dinosaurielåtar bjuder familjefavoriten Pappa Kapsyl på en fartfylld show där rockiga köttätarlåtar blandas med allsång och roliga upptåg",
    "url": "https://www.goteborg.com/evenemang/pappa-kapsyl-dinosaurielatar-2/",
    "kalla": "goteborg.com",
-   "bild": "https://cms.goteborg.com/uploads/2026/11/Pappa_Kapsyl_Dinosaurielatar_liggande_utant_text_5016x2376-750x355.jpg",
-   "_mod": "goteborg"
+   "bild": "https://cms.goteborg.com/uploads/2026/11/Pappa_Kapsyl_Dinosaurielatar_liggande_utant_text_5016x2376-750x355.jpg"
   },
   {
    "id": "gbib-b1cd6e02fe",
@@ -1027,6 +814,21 @@
    "_mod": "gbg_bibliotek"
   },
   {
+   "id": "vs-997d66aa3f",
+   "titel": "Körsång - för dig med IF",
+   "start": "2027-02-07T17:00",
+   "slut": "2027-02-07T17:45",
+   "ort": "Stenungsund",
+   "minuter": 25,
+   "gratis": false,
+   "kategori": "musik",
+   "beskrivning": "Välkommen att testa på att sjunga i kör!",
+   "url": "https://www.vastsverige.com/stenungsund/evenemang/korsang---for-dig-med-if/",
+   "kalla": "Västsverige",
+   "bild": "https://www.vastsverige.com/contentassets/b020f787c07245f0aed15d15a784a8b0/korbild.jpg",
+   "_mod": "vastsverige"
+  },
+  {
    "id": "vs-d925abad1e",
    "titel": "Bebben på bibblan",
    "start": "2027-02-09T10:30",
@@ -1040,24 +842,6 @@
    "kalla": "Västsverige",
    "bild": "https://www.vastsverige.com/contentassets/71a3f9cb392c4bcd8522ca1e972656ae/bebben-pa-bibblan-vt-27.jpeg",
    "_mod": "vastsverige"
-  },
-  {
-   "id": "gbg-324aa96183",
-   "titel": "Melodifestivalen",
-   "start": "2027-02-12",
-   "slut": "2027-02-13",
-   "plats": "Scandinavium",
-   "ort": "Göteborg",
-   "lat": 57.6992,
-   "lon": 11.9878,
-   "minuter": 25,
-   "gratis": false,
-   "kategori": "teater",
-   "beskrivning": "Den 12–13 februari står Göteborg värd för den andra deltävlingen av Melodifestivalen 2027. Ta chansen att uppleva den unika stämningen på plats. Varje år levereras en magisk show fylld av glädje, musik och spänning!",
-   "url": "https://www.goteborg.com/evenemang/melodifestivalen/",
-   "kalla": "goteborg.com",
-   "bild": "https://cms.goteborg.com/uploads/2026/09/Melodifestivalen_Photo_PaxEngstrom-750x500.jpg",
-   "_mod": "goteborg"
   },
   {
    "id": "gbib-5d280fb97c",
@@ -1092,6 +876,21 @@
    "kalla": "Göteborgs bibliotek",
    "bild": "https://s3.eu-central-1.amazonaws.com/gbg.images/21c351a8-486b-4304-a7fe-645c1a12e249.jpg",
    "_mod": "gbg_bibliotek"
+  },
+  {
+   "id": "vs-ddb3e2c972",
+   "titel": "Körsång - för dig med IF",
+   "start": "2027-02-14T17:00",
+   "slut": "2027-02-14T17:45",
+   "ort": "Stenungsund",
+   "minuter": 25,
+   "gratis": false,
+   "kategori": "musik",
+   "beskrivning": "Välkommen att testa på att sjunga i kör!",
+   "url": "https://www.vastsverige.com/stenungsund/evenemang/korsang---for-dig-med-if/",
+   "kalla": "Västsverige",
+   "bild": "https://www.vastsverige.com/contentassets/b020f787c07245f0aed15d15a784a8b0/korbild.jpg",
+   "_mod": "vastsverige"
   },
   {
    "id": "vs-12ee30ac33",
@@ -1188,8 +987,7 @@
    "beskrivning": "En fartfylld familjeföreställning med skratt, kluriga tricks och hisnande slapstickakrobatik. Med sitt fysiska uttryck bjuder Jecko på underhållning som alla kan ta del av, oavsett språkkunskaper.",
    "url": "https://www.goteborg.com/evenemang/jecko-ar-okcej-en-forestallning-i-delar/",
    "kalla": "goteborg.com",
-   "bild": "https://cms.goteborg.com/uploads/2026/11/Bild-2-750x422.png",
-   "_mod": "goteborg"
+   "bild": "https://cms.goteborg.com/uploads/2026/11/Bild-2-750x422.png"
   },
   {
    "id": "vs-fe55a88909",
@@ -1304,8 +1102,7 @@
    "beskrivning": "Alla är barn – musik i öronhöjd med barnen. En maffig och lekfull konsert med Britta Persson och hennes band, där stora frågor möter finurliga funderingar.",
    "url": "https://www.goteborg.com/evenemang/alla-ar-barn-britta-persson/",
    "kalla": "goteborg.com",
-   "bild": "https://cms.goteborg.com/uploads/2026/11/webbbritta-750x422.png",
-   "_mod": "goteborg"
+   "bild": "https://cms.goteborg.com/uploads/2026/11/webbbritta-750x422.png"
   },
   {
    "id": "gbg-20747c1765",
@@ -1322,44 +1119,7 @@
    "beskrivning": "Årets mest magiska familjeäventyr: Lejonkungen – Livekonsert. Perfekt för barn och hela familjen!",
    "url": "https://www.goteborg.com/evenemang/musiken-fran-lejonkungen-livekonsert/",
    "kalla": "goteborg.com",
-   "bild": "https://cms.goteborg.com/uploads/2026/07/LK-1920x1080-sw-1-750x422.jpg",
-   "_mod": "goteborg"
-  },
-  {
-   "id": "gbg-056b02b525",
-   "titel": "Musiken från Star Wars – Livekonsert",
-   "start": "2027-03-15T17:00",
-   "plats": "Lisebergsteatern",
-   "ort": "Göteborg",
-   "lat": 57.6967,
-   "lon": 11.992,
-   "minuter": 26,
-   "gratis": false,
-   "miljo": "inne",
-   "kategori": "teater",
-   "beskrivning": "En galax långt, långt borta väcks till liv genom musiken. Upplev John Williams legendariska filmmusik som aldrig förr — från den mäktiga “Main Title” och “Duel of the Fates” till det känslosamma “Leia’s Theme” och de ikoniska tonerna i “The Imperial March”.",
-   "url": "https://www.goteborg.com/evenemang/musiken-fran-star-wars-livekonsert/",
-   "kalla": "goteborg.com",
-   "bild": "https://cms.goteborg.com/uploads/2026/01/SW-750x422.png",
-   "_mod": "goteborg"
-  },
-  {
-   "id": "gbg-8b26962bfe",
-   "titel": "Sagan om ringen, Hobbiten och Maktens ringar",
-   "start": "2027-03-15T17:00",
-   "plats": "Lisebergsteatern",
-   "ort": "Göteborg",
-   "lat": 57.6967,
-   "lon": 11.992,
-   "minuter": 26,
-   "gratis": false,
-   "miljo": "inne",
-   "kategori": "teater",
-   "beskrivning": "Efter de utsålda konserterna 2026 är Sagan om Ringen-konsert tillbaka i Göteborg.",
-   "url": "https://www.goteborg.com/evenemang/sagan-om-ringen-hobbiten-och-maktens-ringar/",
-   "kalla": "goteborg.com",
-   "bild": "https://cms.goteborg.com/uploads/2026/07/New-LOTR-1920x1080-sw-750x422.jpg",
-   "_mod": "goteborg"
+   "bild": "https://cms.goteborg.com/uploads/2026/07/LK-1920x1080-sw-1-750x422.jpg"
   },
   {
    "id": "gbib-629038d302",
@@ -1411,24 +1171,6 @@
    "_mod": "vastsverige"
   },
   {
-   "id": "gbg-4d5421a20b",
-   "titel": "Gothenburg Horse Show med FEI World Cup™ Finals 2027",
-   "start": "2027-03-22",
-   "slut": "2027-03-28",
-   "plats": "Scandinavium",
-   "ort": "Göteborg",
-   "lat": 57.6992,
-   "lon": 11.9878,
-   "minuter": 25,
-   "gratis": false,
-   "kategori": "djur",
-   "beskrivning": "Räkna med hästfest och storslagna tävlingsdagar när världens bästa ekipage och publik fyller Scandinavium!",
-   "url": "https://www.goteborg.com/evenemang/gothenburg-horse-show/",
-   "kalla": "goteborg.com",
-   "bild": "https://cms.goteborg.com/uploads/2020/10/gothenburg_horse_show-750x549.jpg",
-   "_mod": "goteborg"
-  },
-  {
    "id": "vs-14e2617fc0",
    "titel": "Bibblans bok- och skrivklubb",
    "start": "2027-03-22T15:00",
@@ -1442,59 +1184,6 @@
    "kalla": "Västsverige",
    "bild": "https://www.vastsverige.com/contentassets/d6aaeb81da2c40d58aeadfafd78ad1a7/bild--20250519-135200-e69a1df4.jpeg",
    "_mod": "vastsverige"
-  },
-  {
-   "id": "gbg-b58c3c16bb",
-   "titel": "Eurohorse 2027",
-   "start": "2027-03-24",
-   "slut": "2027-03-28",
-   "plats": "Svenska Mässan",
-   "ort": "Göteborg",
-   "lat": 57.6981,
-   "lon": 11.989,
-   "minuter": 25,
-   "gratis": false,
-   "kategori": "marknad",
-   "beskrivning": "Norra Europas största mötesplats för alla hästälskare – EuroHorse 24-28 mars 2027 på Svenska Mässan i Göteborg!",
-   "url": "https://www.goteborg.com/evenemang/eurohorse/",
-   "kalla": "goteborg.com",
-   "bild": "https://cms.goteborg.com/uploads/2021/08/EuroHorse-750x422.jpg",
-   "_mod": "goteborg"
-  },
-  {
-   "id": "gbg-2d7256e0b9",
-   "titel": "Future Cup",
-   "start": "2027-03-26",
-   "slut": "2027-03-29",
-   "ort": "Gothenburg",
-   "lat": 57.7044,
-   "lon": 11.9851,
-   "minuter": 25,
-   "pris": "Gratis",
-   "gratis": true,
-   "kategori": "sport",
-   "beskrivning": "Future Cup är Europas största försäsongsturnering i fotboll för pojkar och flickor, med omkring 600 lag och totalt 10 000 spelare och ledare.",
-   "url": "https://www.goteborg.com/evenemang/future-cup/",
-   "kalla": "goteborg.com",
-   "bild": "https://cms.goteborg.com/uploads/2026/12/Grundlogo8x-750x433.jpg",
-   "_mod": "goteborg"
-  },
-  {
-   "id": "gbg-a18ce0ff9f",
-   "titel": "GothCon – Sveriges största spelkonvent",
-   "start": "2027-03-26",
-   "slut": "2027-03-28",
-   "ort": "Göteborg",
-   "lat": 57.696,
-   "lon": 11.9743,
-   "minuter": 26,
-   "gratis": false,
-   "kategori": "ovrigt",
-   "beskrivning": "Gothcon är samlingsplatsen för alla som gillar brädspel, rollspel, kortspel, figurspel, med mera. 2027 firar de 50-årsjubileum.",
-   "url": "https://www.goteborg.com/evenemang/gothcon/",
-   "kalla": "goteborg.com",
-   "bild": "https://cms.goteborg.com/uploads/2026/12/Bilder_verskamhetsar_2026-2341-750x500.jpg",
-   "_mod": "goteborg"
   },
   {
    "id": "gbg-718d104ac1",
@@ -1515,8 +1204,7 @@
    "beskrivning": "Babblarna är tillbaka – och bjuder in till ett magiskt kalas! Efter mer än 1100 föreställningar är succén större än någonsin. Musikalen ”Babblarna & Klonks Klapp-kalas” är en färgsprakande, svängig och interaktiv musikal för de allra yngsta. Idag fyller Klonk år – och alla Babblarna är på plats för att fira! Det blir tårta, ballonger, fiskdamm, kalashattar och massor av sång, dans och skratt. Barnen får vara med på…",
    "url": "https://www.goteborg.com/evenemang/babblarna-klonks-klapp-kalas/",
    "kalla": "goteborg.com",
-   "bild": "https://cms.goteborg.com/uploads/2026/04/babblarna_1920x1080_nologo-750x422.jpg",
-   "_mod": "goteborg"
+   "bild": "https://cms.goteborg.com/uploads/2026/04/babblarna_1920x1080_nologo-750x422.jpg"
   },
   {
    "id": "gbib-630d3951d3",
@@ -1599,26 +1287,7 @@
    "beskrivning": "Barnoperan Guld! är en magisk, rolig och tänkvärd familjeföreställning om vad som egentligen gör oss rika. Opera i en akt av Leonard Evers (f. 1985). Libretto Flora Verbrugge, baserat på sagan Fiskaren och hans hustru av bröderna Grimm.",
    "url": "https://www.goteborg.com/evenemang/guld/",
    "kalla": "goteborg.com",
-   "bild": "https://cms.goteborg.com/uploads/2026/09/GO_Guld_1200x1200-750x750.jpg",
-   "_mod": "goteborg"
-  },
-  {
-   "id": "gbg-866313e799",
-   "titel": "Husdjursföreställningen – Marionetteatern",
-   "start": "2027-04-11T15:00",
-   "plats": "Stora Teatern",
-   "ort": "Göteborg",
-   "lat": 57.7026,
-   "lon": 11.9707,
-   "minuter": 25,
-   "gratis": false,
-   "miljo": "inne",
-   "kategori": "teater",
-   "beskrivning": "Har du ett husdjur, drömmer du om ett eller har du kanske haft en alldeles särskild djurvän?",
-   "url": "https://www.goteborg.com/evenemang/husdjursforestallningen-marionetteatern/",
-   "kalla": "goteborg.com",
-   "bild": "https://cms.goteborg.com/uploads/2026/11/Husdjursforestallningen-webb1-750x422.jpg",
-   "_mod": "goteborg"
+   "bild": "https://cms.goteborg.com/uploads/2026/09/GO_Guld_1200x1200-750x750.jpg"
   },
   {
    "id": "vs-e2953d9e81",
@@ -1685,24 +1354,6 @@
    "_mod": "gbg_bibliotek"
   },
   {
-   "id": "gbg-50e9666799",
-   "titel": "Bohus Cup 2027",
-   "start": "2027-04-30",
-   "slut": "2027-05-02",
-   "plats": "Prioritet Serneke Arena",
-   "ort": "Göteborg",
-   "lat": 57.7377,
-   "lon": 12.036,
-   "minuter": 21,
-   "gratis": false,
-   "kategori": "ovrigt",
-   "beskrivning": "Upplev årets roligaste avslutningsturnering i handboll när ungdomar från hela Norden kommer på besök i Göteborg!",
-   "url": "https://www.goteborg.com/evenemang/bohus-cup/",
-   "kalla": "goteborg.com",
-   "bild": "https://cms.goteborg.com/uploads/2025/12/DSC07680-750x500.jpg",
-   "_mod": "goteborg"
-  },
-  {
    "id": "gbg-74bfab88e7",
    "titel": "Bebiskonsert",
    "start": "2027-05-08T14:00",
@@ -1721,8 +1372,7 @@
    "beskrivning": "En familjär konsert för dig och din bebis med klassisk musik anpassad för den allra yngsta publiken. Sjung med, dansa och mys tillsammans med musiker ur Göteborgs Symfoniker! Medverkande Musiker ur Göteborgs Symfoniker.",
    "url": "https://www.goteborg.com/evenemang/bebiskonsert/",
    "kalla": "goteborg.com",
-   "bild": "https://cms.goteborg.com/uploads/2026/06/gso-bebiskonsert-nikebjorned-viggoalvarez-klintwallhult-1278-foto-annahult-1920x1254-1-750x490.jpg",
-   "_mod": "goteborg"
+   "bild": "https://cms.goteborg.com/uploads/2026/06/gso-bebiskonsert-nikebjorned-viggoalvarez-klintwallhult-1278-foto-annahult-1920x1254-1-750x490.jpg"
   },
   {
    "id": "vs-b25e4a63d3",
@@ -1772,24 +1422,6 @@
    "_mod": "vastsverige"
   },
   {
-   "id": "gbg-5ac64b0204",
-   "titel": "Specialvarvet",
-   "start": "2027-05-18T11:00",
-   "plats": "Slottsskogen",
-   "ort": "Göteborg",
-   "lat": 57.6841,
-   "lon": 11.9446,
-   "minuter": 27,
-   "gratis": false,
-   "miljo": "ute",
-   "kategori": "natur",
-   "beskrivning": "Årets gladaste lopp, anpassat för dig med funktionsvariation.",
-   "url": "https://www.goteborg.com/evenemang/specialvarvet/",
-   "kalla": "goteborg.com",
-   "bild": "https://cms.goteborg.com/uploads/2022/03/Specialvarvet2026-3995-750x500.jpg",
-   "_mod": "goteborg"
-  },
-  {
    "id": "vs-dcd41be015",
    "titel": "Föreställning: Tomtebobarnen",
    "start": "2027-05-19",
@@ -1802,25 +1434,6 @@
    "kalla": "Västsverige",
    "bild": "https://www.vastsverige.com/contentassets/ee14e20683ee4cb4aaec17da70cb9c89/tomtebobarnen-3-foto-thomas-zamolo.webp",
    "_mod": "vastsverige"
-  },
-  {
-   "id": "gbg-be770d94a1",
-   "titel": "Trollkarlen från Oz",
-   "start": "2027-05-21",
-   "slut": "2027-05-22",
-   "plats": "Lisebergsteatern",
-   "ort": "Göteborg",
-   "lat": 57.6967,
-   "lon": 11.992,
-   "minuter": 26,
-   "gratis": false,
-   "miljo": "inne",
-   "kategori": "teater",
-   "beskrivning": "Välkommen att kliva in i en värld av magi och äventyr – och låt dig förtrollas av Trollkarlen från Oz.",
-   "url": "https://www.goteborg.com/evenemang/trollkarlen-fran-oz/",
-   "kalla": "goteborg.com",
-   "bild": "https://cms.goteborg.com/uploads/2026/07/Bild2-Trollkarlen-600x750.jpg",
-   "_mod": "goteborg"
   },
   {
    "id": "gbg-67b59660bb",
@@ -1842,8 +1455,7 @@
    "beskrivning": "Loppet som är laddat med spring, glädje, lek och äventyr.",
    "url": "https://www.goteborg.com/evenemang/minivarvet/",
    "kalla": "goteborg.com",
-   "bild": "https://cms.goteborg.com/uploads/2022/03/familjedagarna_2026_EJ_0399-750x500.jpg",
-   "_mod": "goteborg"
+   "bild": "https://cms.goteborg.com/uploads/2022/03/familjedagarna_2026_EJ_0399-750x500.jpg"
   },
   {
    "id": "gbg-fb1f19b28d",
@@ -1860,8 +1472,7 @@
    "beskrivning": "Tusentals barn och unga mellan 7 och 13 år springer Lilla Varvet i Slottsskogen. En dag för hela familjen, fullspäckad med aktiviteter och härlig stämning. Perfekt för alla med spring i benen.",
    "url": "https://www.goteborg.com/evenemang/lilla-varvet/",
    "kalla": "goteborg.com",
-   "bild": "https://cms.goteborg.com/uploads/2022/03/familjedagarna_2026_EJ_2286-750x500.jpg",
-   "_mod": "goteborg"
+   "bild": "https://cms.goteborg.com/uploads/2022/03/familjedagarna_2026_EJ_2286-750x500.jpg"
   },
   {
    "id": "vs-67bfbfcf9a",
@@ -1895,42 +1506,6 @@
    "_mod": "gbg_bibliotek"
   },
   {
-   "id": "gbg-e1949c263a",
-   "titel": "Partille World Cup 2027",
-   "start": "2027-07-05",
-   "slut": "2027-07-10",
-   "ort": "Gothenburg",
-   "lat": 57.7044,
-   "lon": 11.9851,
-   "minuter": 25,
-   "pris": "Gratis",
-   "gratis": true,
-   "kategori": "ovrigt",
-   "beskrivning": "Världens största handbollsturnering äger rum i Göteborg.",
-   "url": "https://www.goteborg.com/evenemang/partille-cup/",
-   "kalla": "goteborg.com",
-   "bild": "https://cms.goteborg.com/uploads/2020/10/partille_cup_foto_partille_world_cup-750x500.jpg",
-   "_mod": "goteborg"
-  },
-  {
-   "id": "gbg-fbae2bc96b",
-   "titel": "Gothia Cup 2027",
-   "start": "2027-07-18",
-   "slut": "2027-07-24",
-   "ort": "Göteborg",
-   "lat": 57.7059,
-   "lon": 11.9873,
-   "minuter": 24,
-   "pris": "Gratis",
-   "gratis": true,
-   "kategori": "sport",
-   "beskrivning": "Gothia Cup är världens största och mest internationella fotbollsturnering för ungdomar.",
-   "url": "https://www.goteborg.com/evenemang/gothia-cup/",
-   "kalla": "goteborg.com",
-   "bild": "https://cms.goteborg.com/uploads/2021/02/Cedar-Stars-–-Cantolao_4237-750x499.jpg",
-   "_mod": "goteborg"
-  },
-  {
    "id": "vs-b3c871a821",
    "titel": "Sekelskiftesdagarna i Marstrand",
    "start": "2027-08-05",
@@ -1945,21 +1520,6 @@
    "kalla": "Västsverige",
    "bild": "https://www.vastsverige.com/contentassets/843e55665eaf4e63869703b383561a66/pr-bild-kungen.jpg",
    "_mod": "vastsverige"
-  },
-  {
-   "id": "gbg-5eea90eb50",
-   "titel": "Bokmässan 2027",
-   "start": "2027-09-23",
-   "slut": "2027-09-26",
-   "ort": "Göteborg",
-   "minuter": 20,
-   "gratis": false,
-   "kategori": "marknad",
-   "beskrivning": "Varje september återvänder Bokmässan till Göteborg och förvandlar Svenska Mässan till Nordens största mötesplats för litteratur, kunskap och kultur.",
-   "url": "https://www.goteborg.com/evenemang/bokmassan/",
-   "kalla": "goteborg.com",
-   "bild": "https://cms.goteborg.com/uploads/2023/01/Bokmassan-2023-fotograf-Natalie-Greppi-HQ-182-750x500.jpg",
-   "_mod": "goteborg"
   }
  ]
 }
