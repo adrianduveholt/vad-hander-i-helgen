@@ -1,83 +1,76 @@
 {
- "uppdaterad": "2026-12-21T11:46:25Z",
+ "uppdaterad": "2026-12-21T21:50:28Z",
  "kalla": "SMHI",
  "dagar": {
-  "2026-12-21": {
-   "tmax": 4.1,
-   "tmin": 3.4,
-   "nederbord": 0.0,
-   "ikon": "☁️",
-   "text": "Mulet"
-  },
   "2026-12-22": {
-   "tmax": 4.1,
-   "tmin": 2.7,
+   "tmax": 4.4,
+   "tmin": 3.2,
    "nederbord": 0.0,
    "ikon": "☁️",
    "text": "Mulet"
   },
   "2026-12-23": {
-   "tmax": 5.1,
-   "tmin": 3.8,
-   "nederbord": 1.4,
+   "tmax": 4.2,
+   "tmin": 3.2,
+   "nederbord": 2.9,
    "ikon": "🌧️",
    "text": "Lätt regn"
   },
   "2026-12-24": {
-   "tmax": 4.6,
-   "tmin": 2.0,
-   "nederbord": 0.2,
-   "ikon": "⛅",
-   "text": "Växlande moln"
+   "tmax": 5.1,
+   "tmin": 3.6,
+   "nederbord": 0.1,
+   "ikon": "☁️",
+   "text": "Mulet"
   },
   "2026-12-25": {
-   "tmax": 8.0,
-   "tmin": 3.4,
-   "nederbord": 0.5,
+   "tmax": 9.4,
+   "tmin": 5.4,
+   "nederbord": 0.4,
    "ikon": "☁️",
    "text": "Mulet"
   },
   "2026-12-26": {
    "tmax": 8.5,
-   "tmin": 5.7,
-   "nederbord": 3.3,
+   "tmin": 6.0,
+   "nederbord": 3.5,
    "ikon": "🌧️",
-   "text": "Regn"
+   "text": "Lätt regn"
   },
   "2026-12-27": {
-   "tmax": 5.9,
-   "tmin": 5.2,
-   "nederbord": 2.0,
-   "ikon": "🌦️",
-   "text": "Lätta regnskurar"
+   "tmax": 6.4,
+   "tmin": 5.1,
+   "nederbord": 1.4,
+   "ikon": "⛅",
+   "text": "Halvklart"
   },
   "2026-12-28": {
-   "tmax": 5.9,
-   "tmin": 4.9,
-   "nederbord": 0.4,
+   "tmax": 7.0,
+   "tmin": 5.8,
+   "nederbord": 0.2,
    "ikon": "⛅",
    "text": "Växlande moln"
   },
   "2026-12-29": {
-   "tmax": 4.4,
-   "tmin": 2.7,
-   "nederbord": 1.1,
+   "tmax": 5.5,
+   "tmin": 4.1,
+   "nederbord": 0.9,
+   "ikon": "⛅",
+   "text": "Växlande moln"
+  },
+  "2026-12-30": {
+   "tmax": 3.6,
+   "tmin": 2.2,
+   "nederbord": 1.2,
    "ikon": "🌦️",
    "text": "Lätta regnskurar"
   },
-  "2026-12-30": {
-   "tmax": 2.4,
-   "tmin": 0.6,
-   "nederbord": 0.8,
-   "ikon": "⛅",
-   "text": "Halvklart"
-  },
   "2026-12-31": {
-   "tmax": 1.4,
-   "tmin": 0.0,
-   "nederbord": 1.1,
-   "ikon": "⛅",
-   "text": "Halvklart"
+   "tmax": 1.9,
+   "tmin": 0.4,
+   "nederbord": 1.5,
+   "ikon": "🌦️",
+   "text": "Lätta regnskurar"
   }
  }
 }
