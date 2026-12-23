@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-22T20:25+00:00",
+ "uppdaterad": "2026-12-23T11:30+00:00",
  "kallor": [
   {
    "kalla": "Göteborgs bibliotek",
@@ -13,12 +13,12 @@
   },
   {
    "kalla": "Kungälvs kommun",
-   "antal": 10,
+   "antal": 9,
    "ok": true
   },
   {
    "kalla": "Västsverige",
-   "antal": 67,
+   "antal": 65,
    "ok": true
   }
  ],
@@ -41,26 +41,9 @@
    "_mod": "kungalv"
   },
   {
-   "id": "kungalv-d7b9f98b9f",
-   "titel": "Utställning Vi måste ha ketchup!",
-   "start": "2026-11-14",
-   "slut": "2026-12-23",
-   "plats": "Kungälvs stadsbibliotek",
-   "ort": "Kungälv",
-   "minuter": 5,
-   "gratis": false,
-   "miljo": "inne",
-   "kategori": "bibliotek",
-   "beskrivning": "Utställning där barn tolkar årets Kungälv läser-bok Vi måste ha ketchup! av Pija Lindenbaum. Vill du medverka i utställningen? Lämna in ditt bidrag till biblioteket senast 12 november. Arrangör: Kungälvs kommun",
-   "url": "https://www.kungalv.se/kultur--fritid/evenemang-kungalv/utstallning-vi-maste-ha-ketchup/",
-   "kalla": "Kungälvs kommun",
-   "bild": "https://www.kungalv.se/siteassets/bilder/evenemangskalendern/mp69441481-ketchup-bottles-different-shapes-and-sizes-illustration-set.jpg?preset=large",
-   "_mod": "kungalv"
-  },
-  {
    "id": "gbg-c2054dcfe9",
    "titel": "Betraktelser i miniatyr",
-   "start": "2026-12-22",
+   "start": "2026-12-23",
    "slut": "2027-01-31",
    "plats": "Mölndals stadsmuseum",
    "ort": "Göteborg",
@@ -80,7 +63,7 @@
   {
    "id": "gbg-e02043709b",
    "titel": "Djuren i staden",
-   "start": "2026-12-22",
+   "start": "2026-12-23",
    "slut": "2028-01-09",
    "plats": "Göteborgs Naturhistoriska Museum",
    "ort": "Göteborg",
@@ -97,28 +80,9 @@
    "_mod": "goteborg"
   },
   {
-   "id": "gbg-c764189a45",
-   "titel": "Jul i Lisebergsparken 2026",
-   "start": "2026-12-22",
-   "slut": "2026-12-23",
-   "plats": "Liseberg",
-   "ort": "Göteborg",
-   "lat": 57.6952,
-   "lon": 11.9925,
-   "minuter": 26,
-   "gratis": false,
-   "miljo": "ute",
-   "kategori": "jul",
-   "beskrivning": "Julen på Liseberg välkomnar till en vintervärld med julmarknader, vintervakna karuseller och sex miljoner juleljus. Årets stora nyhet är Luma Celestia – en kilometerlång ljusvandring runt berget inne i parken. Julsäsongen pågår utvalda dagar 14 november–30 december.",
-   "url": "https://www.goteborg.com/evenemang/jul-i-lisebergsparken/",
-   "kalla": "goteborg.com",
-   "bild": "https://cms.goteborg.com/uploads/2022/09/luma_celestia_liseberg-750x422.jpg",
-   "_mod": "goteborg"
-  },
-  {
    "id": "vs-de81fdcfa4",
    "titel": "Jullov: Frågesport & frisk luft",
-   "start": "2026-12-22",
+   "start": "2026-12-23",
    "slut": "2027-01-11",
    "ort": "Myggenäs",
    "minuter": 30,
@@ -134,7 +98,7 @@
   {
    "id": "gbg-aa1a1b49df",
    "titel": "Upptäck Alfons sagolika värld på jullovet",
-   "start": "2026-12-22",
+   "start": "2026-12-23",
    "slut": "2027-01-10",
    "plats": "Alfons Åbergs Kulturhus",
    "ort": "Göteborg",
@@ -153,7 +117,7 @@
   {
    "id": "vs-ec08e336b5",
    "titel": "Utställning: Britta Marakatt-Labba",
-   "start": "2026-12-22",
+   "start": "2026-12-23",
    "slut": "2027-04-11",
    "plats": "Nordiska Akvarellmuseet",
    "ort": "Tjörn",
@@ -170,7 +134,7 @@
   {
    "id": "gbg-73dcc4fa02",
    "titel": "Vinterljus i Göteborg – Reflektioner i Kungsparken",
-   "start": "2026-12-22",
+   "start": "2026-12-23",
    "slut": "2027-02-28",
    "ort": "Göteborg",
    "lat": 57.7008,
@@ -185,22 +149,6 @@
    "kalla": "goteborg.com",
    "bild": "https://cms.goteborg.com/uploads/2026/11/stills_kungsparken2025_jonatanfernstrom-750x562.jpg",
    "_mod": "goteborg"
-  },
-  {
-   "id": "vs-ecf127d942",
-   "titel": "Jullov: Julöppet på Kultur- och Fritidscentra",
-   "start": "2026-12-22T16:00",
-   "slut": "2026-12-22T20:00",
-   "ort": "Höviksnäs",
-   "minuter": 32,
-   "gratis": false,
-   "miljo": "inne",
-   "kategori": "jul",
-   "beskrivning": "Välkommen till Kultur- och Fritidscentra under jullovet!",
-   "url": "https://www.vastsverige.com/tjorn/evenemang/juloppet-pa-kultur--och-fritidscentra/",
-   "kalla": "Västsverige",
-   "bild": "https://www.vastsverige.com/contentassets/2c657887317840369b416021bb4b315a/ungdomar-eventbild.jpg",
-   "_mod": "vastsverige"
   },
   {
    "id": "vs-dc19f0a584",
@@ -218,6 +166,25 @@
    "kalla": "Västsverige",
    "bild": "https://www.vastsverige.com/contentassets/3893399da6b445e69bad8c29f17c0c77/pexels-karola-g-5725872.jpg",
    "_mod": "vastsverige"
+  },
+  {
+   "id": "gbg-5e2ffb2415",
+   "titel": "Jul i Lisebergsparken 2026",
+   "start": "2026-12-23T12:00",
+   "slut": "2026-12-23T21:00",
+   "plats": "Liseberg",
+   "ort": "Göteborg",
+   "lat": 57.6952,
+   "lon": 11.9925,
+   "minuter": 26,
+   "gratis": false,
+   "miljo": "ute",
+   "kategori": "jul",
+   "beskrivning": "Julen på Liseberg välkomnar till en vintervärld med julmarknader, vintervakna karuseller och sex miljoner juleljus. Årets stora nyhet är Luma Celestia – en kilometerlång ljusvandring runt berget inne i parken. Julsäsongen pågår utvalda dagar 14 november–30 december.",
+   "url": "https://www.goteborg.com/evenemang/jul-i-lisebergsparken/",
+   "kalla": "goteborg.com",
+   "bild": "https://cms.goteborg.com/uploads/2022/09/luma_celestia_liseberg-750x422.jpg",
+   "_mod": "goteborg"
   },
   {
    "id": "gbg-ff9ddf5df7",
