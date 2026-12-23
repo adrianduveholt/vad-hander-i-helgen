@@ -1,80 +1,73 @@
 {
- "uppdaterad": "2026-12-23T11:16:55Z",
+ "uppdaterad": "2026-12-23T19:51:16Z",
  "kalla": "SMHI",
  "dagar": {
-  "2026-12-23": {
-   "tmax": 5.0,
-   "tmin": 4.0,
-   "nederbord": 1.4,
-   "ikon": "🌧️",
-   "text": "Lätt regn"
-  },
   "2026-12-24": {
-   "tmax": 5.4,
+   "tmax": 5.5,
    "tmin": 4.5,
-   "nederbord": 0.7,
-   "ikon": "🌧️",
-   "text": "Lätt regn"
+   "nederbord": 0.5,
+   "ikon": "☁️",
+   "text": "Mulet"
   },
   "2026-12-25": {
-   "tmax": 7.1,
-   "tmin": 4.5,
-   "nederbord": 1.6,
+   "tmax": 8.1,
+   "tmin": 4.6,
+   "nederbord": 1.5,
    "ikon": "🌧️",
    "text": "Lätt regn"
   },
   "2026-12-26": {
-   "tmax": 7.6,
-   "tmin": 7.4,
+   "tmax": 8.4,
+   "tmin": 7.2,
    "nederbord": 1.3,
    "ikon": "🌧️",
    "text": "Lätt regn"
   },
   "2026-12-27": {
-   "tmax": 7.8,
-   "tmin": 5.9,
+   "tmax": 7.1,
+   "tmin": 5.6,
    "nederbord": 0.6,
-   "ikon": "☁️",
-   "text": "Mulet"
+   "ikon": "⛅",
+   "text": "Växlande moln"
   },
   "2026-12-28": {
-   "tmax": 7.2,
-   "tmin": 5.9,
+   "tmax": 7.9,
+   "tmin": 6.4,
    "nederbord": 0.0,
-   "ikon": "🌤️",
-   "text": "Nästan klart"
+   "ikon": "⛅",
+   "text": "Växlande moln"
   },
   "2026-12-29": {
-   "tmax": 6.0,
-   "tmin": 4.4,
+   "tmax": 6.7,
+   "tmin": 5.2,
    "nederbord": 1.2,
    "ikon": "🌦️",
    "text": "Lätta regnskurar"
   },
   "2026-12-30": {
-   "tmax": 4.0,
-   "tmin": 2.6,
+   "tmax": 4.1,
+   "tmin": 3.7,
    "nederbord": 1.8,
-   "ikon": "🌦️",
-   "text": "Lätta regnskurar"
+   "ikon": "🌧️",
+   "text": "Lätt regn"
   },
   "2026-12-31": {
-   "tmax": 2.6,
-   "tmin": 0.9,
+   "tmax": 4.4,
+   "tmin": 1.1,
    "nederbord": 1.1,
    "ikon": "🌦️",
    "text": "Lätta regnskurar"
   },
   "2027-01-01": {
-   "tmax": 1.3,
-   "tmin": 0.1,
+   "tmax": 1.5,
+   "tmin": 0.0,
    "nederbord": 0.6,
    "ikon": "⛅",
    "text": "Halvklart"
   },
   "2027-01-02": {
-   "tmax": 1.2,
-   "tmin": 0.1,
+   "tmax": 1.3,
+   "tmin": 0.3,
    "nederbord": 1.0,
    "ikon": "⛅",
    "text": "Halvklart"
