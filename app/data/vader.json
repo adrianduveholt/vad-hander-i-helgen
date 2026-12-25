@@ -1,74 +1,81 @@
 {
- "uppdaterad": "2026-12-24T19:51:10Z",
+ "uppdaterad": "2026-12-25T11:16:51Z",
  "kalla": "SMHI",
  "dagar": {
   "2026-12-25": {
-   "tmax": 7.6,
-   "tmin": 5.2,
-   "nederbord": 1.5,
+   "tmax": 7.0,
+   "tmin": 5.6,
+   "nederbord": 1.8,
    "ikon": "🌧️",
    "text": "Lätt regn"
   },
   "2026-12-26": {
-   "tmax": 8.9,
-   "tmin": 7.9,
+   "tmax": 8.5,
+   "tmin": 7.2,
    "nederbord": 0.1,
    "ikon": "🌫️",
    "text": "Dimma"
   },
   "2026-12-27": {
-   "tmax": 8.0,
-   "tmin": 5.1,
-   "nederbord": 0.3,
-   "ikon": "☀️",
-   "text": "Klart"
+   "tmax": 7.9,
+   "tmin": 4.7,
+   "nederbord": 0.9,
+   "ikon": "☁️",
+   "text": "Mulet"
   },
   "2026-12-28": {
    "tmax": 7.0,
-   "tmin": 6.0,
-   "nederbord": 0.2,
+   "tmin": 4.7,
+   "nederbord": 0.0,
    "ikon": "⛅",
    "text": "Växlande moln"
   },
   "2026-12-29": {
-   "tmax": 6.2,
-   "tmin": 4.1,
-   "nederbord": 1.6,
-   "ikon": "🌦️",
-   "text": "Lätta regnskurar"
+   "tmax": 5.8,
+   "tmin": 4.2,
+   "nederbord": 0.7,
+   "ikon": "⛅",
+   "text": "Växlande moln"
   },
   "2026-12-30": {
-   "tmax": 5.2,
-   "tmin": 3.7,
+   "tmax": 3.9,
+   "tmin": 3.1,
+   "nederbord": 2.4,
+   "ikon": "🌧️",
+   "text": "Lätt regn"
+  },
+  "2026-12-31": {
+   "tmax": 3.0,
+   "tmin": 1.4,
    "nederbord": 1.7,
    "ikon": "🌦️",
    "text": "Lätta regnskurar"
   },
-  "2026-12-31": {
-   "tmax": 3.4,
-   "tmin": 1.7,
-   "nederbord": 1.3,
-   "ikon": "🌦️",
-   "text": "Lätta regnskurar"
-  },
   "2027-01-01": {
-   "tmax": 1.6,
+   "tmax": 1.4,
+   "tmin": -0.2,
+   "nederbord": 0.5,
+   "ikon": "⛅",
+   "text": "Halvklart"
+  },
+  "2027-01-02": {
+   "tmax": 1.4,
+   "tmin": -0.5,
+   "nederbord": 0.9,
+   "ikon": "⛅",
+   "text": "Halvklart"
+  },
+  "2027-01-03": {
+   "tmax": 1.4,
    "tmin": -0.0,
    "nederbord": 0.7,
    "ikon": "⛅",
    "text": "Halvklart"
   },
-  "2027-01-02": {
-   "tmax": 1.6,
-   "tmin": -0.0,
-   "nederbord": 1.0,
-   "ikon": "⛅",
-   "text": "Halvklart"
-  },
-  "2027-01-03": {
-   "tmax": 2.1,
-   "tmin": 1.3,
-   "nederbord": 0.6,
+  "2027-01-04": {
+   "tmax": 0.9,
+   "tmin": -0.6,
+   "nederbord": 0.5,
    "ikon": "⛅",
    "text": "Halvklart"
   }

@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-24T19:57+00:00",
+ "uppdaterad": "2026-12-25T11:32+00:00",
  "kallor": [
   {
    "kalla": "Göteborgs bibliotek",
@@ -43,7 +43,7 @@
   {
    "id": "vs-de81fdcfa4",
    "titel": "Jullov: Frågesport & frisk luft",
-   "start": "2026-12-24",
+   "start": "2026-12-25",
    "slut": "2027-01-11",
    "ort": "Myggenäs",
    "minuter": 30,
@@ -59,7 +59,7 @@
   {
    "id": "vs-ec08e336b5",
    "titel": "Utställning: Britta Marakatt-Labba",
-   "start": "2026-12-24",
+   "start": "2026-12-25",
    "slut": "2027-04-11",
    "plats": "Nordiska Akvarellmuseet",
    "ort": "Tjörn",
@@ -76,7 +76,7 @@
   {
    "id": "gbg-73dcc4fa02",
    "titel": "Vinterljus i Göteborg – Reflektioner i Kungsparken",
-   "start": "2026-12-24",
+   "start": "2026-12-25",
    "slut": "2027-02-28",
    "ort": "Göteborg",
    "lat": 57.7008,
