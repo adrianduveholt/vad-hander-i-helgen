@@ -1,74 +1,81 @@
 {
- "uppdaterad": "2026-12-25T19:35:12Z",
+ "uppdaterad": "2026-12-26T10:47:11Z",
  "kalla": "SMHI",
  "dagar": {
   "2026-12-26": {
-   "tmax": 8.5,
-   "tmin": 7.2,
-   "nederbord": 0.3,
+   "tmax": 8.1,
+   "tmin": 7.9,
+   "nederbord": 0.2,
    "ikon": "🌧️",
    "text": "Lätt regn"
   },
   "2026-12-27": {
-   "tmax": 7.9,
-   "tmin": 5.2,
-   "nederbord": 0.3,
-   "ikon": "🌤️",
-   "text": "Nästan klart"
+   "tmax": 7.7,
+   "tmin": 4.8,
+   "nederbord": 0.4,
+   "ikon": "☁️",
+   "text": "Mulet"
   },
   "2026-12-28": {
-   "tmax": 7.3,
-   "tmin": 5.1,
+   "tmax": 7.1,
+   "tmin": 4.8,
    "nederbord": 0.0,
-   "ikon": "🌤️",
-   "text": "Nästan klart"
+   "ikon": "☁️",
+   "text": "Mulet"
   },
   "2026-12-29": {
    "tmax": 5.9,
-   "tmin": 4.8,
-   "nederbord": 0.7,
-   "ikon": "☀️",
-   "text": "Klart"
+   "tmin": 5.2,
+   "nederbord": 0.1,
+   "ikon": "🌤️",
+   "text": "Nästan klart"
   },
   "2026-12-30": {
-   "tmax": 5.5,
-   "tmin": 2.7,
+   "tmax": 5.0,
+   "tmin": 3.6,
    "nederbord": 2.4,
    "ikon": "🌧️",
    "text": "Lätt regn"
   },
   "2026-12-31": {
-   "tmax": 3.5,
-   "tmin": 1.4,
-   "nederbord": 1.7,
+   "tmax": 3.0,
+   "tmin": 1.7,
+   "nederbord": 1.9,
    "ikon": "🌦️",
    "text": "Lätta regnskurar"
   },
   "2027-01-01": {
-   "tmax": 1.4,
-   "tmin": -0.2,
+   "tmax": 1.7,
+   "tmin": 0.1,
    "nederbord": 0.5,
    "ikon": "⛅",
    "text": "Halvklart"
   },
   "2027-01-02": {
-   "tmax": 1.4,
-   "tmin": -0.5,
-   "nederbord": 0.9,
+   "tmax": 1.6,
+   "tmin": -0.1,
+   "nederbord": 0.5,
    "ikon": "⛅",
    "text": "Halvklart"
   },
   "2027-01-03": {
-   "tmax": 1.4,
-   "tmin": -0.0,
-   "nederbord": 0.7,
+   "tmax": 1.6,
+   "tmin": 0.6,
+   "nederbord": 1.1,
    "ikon": "⛅",
    "text": "Halvklart"
   },
   "2027-01-04": {
-   "tmax": 0.9,
-   "tmin": -0.6,
+   "tmax": 1.9,
+   "tmin": 0.8,
    "nederbord": 0.5,
+   "ikon": "⛅",
+   "text": "Halvklart"
+  },
+  "2027-01-05": {
+   "tmax": 1.7,
+   "tmin": 0.4,
+   "nederbord": 0.7,
    "ikon": "⛅",
    "text": "Halvklart"
   }
