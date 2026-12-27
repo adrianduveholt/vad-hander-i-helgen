@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-26T18:50+00:00",
+ "uppdaterad": "2026-12-27T11:12+00:00",
  "kallor": [
   {
    "kalla": "Göteborgs bibliotek",
@@ -18,8 +18,9 @@
   },
   {
    "kalla": "Västsverige",
-   "antal": 62,
-   "ok": true
+   "antal": 34,
+   "ok": false,
+   "fel": "HTTPSConnectionPool(host='www.vastsverige.com', port=443): Max retries exceeded with url: /sv/businesslist/list/?vgrform=1&includeCategories=true&page=1&site=330962&settings=330964&sort=Date&lang=sv&d"
   }
  ],
  "events": [
@@ -39,151 +40,6 @@
    "kalla": "Kungälvs kommun",
    "bild": "https://www.kungalv.se/siteassets/bilder/evenemangskalendern/skaparatelje.jpg?preset=large",
    "_mod": "kungalv"
-  },
-  {
-   "id": "gbg-e02043709b",
-   "titel": "Djuren i staden",
-   "start": "2026-12-26",
-   "slut": "2028-01-09",
-   "plats": "Göteborgs Naturhistoriska Museum",
-   "ort": "Göteborg",
-   "lat": 57.6899,
-   "lon": 11.9492,
-   "minuter": 26,
-   "gratis": false,
-   "miljo": "blandat",
-   "kategori": "museum",
-   "beskrivning": "Djuren i staden är en utställning baserad på Sarah Sheppards populära barnbok. Här möter du skvallriga sparvar, kan kika ner i råttornas gångar och upptäcka stadens hemliga invånare när de åker spårvagn, smyger i parken eller kalasar på bullar. Utställningen är fylld av humor, kunskap och wow-fakta – för barn och vuxna som vill se staden med nya ögon. Planera ditt besök Det är många som vill hälsa på sparvarna,…",
-   "url": "https://www.goteborg.com/evenemang/djuren-i-staden/",
-   "kalla": "goteborg.com",
-   "bild": "https://cms.goteborg.com/uploads/2025/09/1080x1080_3-750x750.jpeg",
-   "_mod": "goteborg"
-  },
-  {
-   "id": "gbg-ff9ddf5df7",
-   "titel": "Family Fun på Hjullovet",
-   "start": "2026-12-26",
-   "slut": "2027-01-10",
-   "ort": "Göteborg",
-   "lat": 57.6898,
-   "lon": 11.9965,
-   "minuter": 26,
-   "pris": "Gratis",
-   "gratis": true,
-   "kategori": "jul",
-   "beskrivning": "När skolorna tar jullov blir det hjullov hos World of Volvo. Här finns det fullt av saker att bygga, spela och upptäcka. Skapa och bygg med LEGO®-bitar, utmana familj och vänner i spel och pussel eller testa körsimulatorerna.",
-   "url": "https://www.goteborg.com/evenemang/family-fun-pa-hjullovet/",
-   "kalla": "goteborg.com",
-   "bild": "https://cms.goteborg.com/uploads/2026/12/WoV_Landningssida_3840x2160_16x9-750x422.jpg",
-   "_mod": "goteborg"
-  },
-  {
-   "id": "gbg-8982c9a07c",
-   "titel": "Jul i Lisebergsparken 2026",
-   "start": "2026-12-26",
-   "slut": "2026-12-30",
-   "plats": "Liseberg",
-   "ort": "Göteborg",
-   "lat": 57.6952,
-   "lon": 11.9925,
-   "minuter": 26,
-   "gratis": false,
-   "miljo": "ute",
-   "kategori": "jul",
-   "beskrivning": "Julen på Liseberg välkomnar till en vintervärld med julmarknader, vintervakna karuseller och sex miljoner juleljus. Årets stora nyhet är Luma Celestia – en kilometerlång ljusvandring runt berget inne i parken. Julsäsongen pågår utvalda dagar 14 november–30 december.",
-   "url": "https://www.goteborg.com/evenemang/jul-i-lisebergsparken/",
-   "kalla": "goteborg.com",
-   "bild": "https://cms.goteborg.com/uploads/2022/09/luma_celestia_liseberg-750x422.jpg",
-   "_mod": "goteborg"
-  },
-  {
-   "id": "gbg-04cab51bcb",
-   "titel": "Jul på Aeroseum",
-   "start": "2026-12-26",
-   "slut": "2027-01-10",
-   "plats": "Aeroseum",
-   "ort": "Göteborg",
-   "lat": 57.7735,
-   "lon": 11.8839,
-   "minuter": 18,
-   "gratis": false,
-   "kategori": "jul",
-   "beskrivning": "Bland historiska flygplan, julgranar och glittrande ljusslingor skapas en unik atmosfär där julens traditioner möter flygets historia.",
-   "url": "https://www.goteborg.com/evenemang/jul-pa-aeroseum/",
-   "kalla": "goteborg.com",
-   "bild": "https://cms.goteborg.com/uploads/2026/11/Affisch-jullov-750x530.jpg",
-   "_mod": "goteborg"
-  },
-  {
-   "id": "vs-de81fdcfa4",
-   "titel": "Jullov: Frågesport & frisk luft",
-   "start": "2026-12-26",
-   "slut": "2027-01-11",
-   "ort": "Myggenäs",
-   "minuter": 30,
-   "gratis": false,
-   "miljo": "ute",
-   "kategori": "jul",
-   "beskrivning": "Poängpromenad när och där det passar dig bäst",
-   "url": "https://www.vastsverige.com/tjorn/evenemang/fragesport--frisk-luft/",
-   "kalla": "Västsverige",
-   "bild": "https://www.vastsverige.com/contentassets/ddd39909a8514bada4fd929be10e0cb0/sundsb16_mrj-1-2-2.jpg",
-   "_mod": "vastsverige"
-  },
-  {
-   "id": "gbg-a849b45819",
-   "titel": "Ronja Rövardotter",
-   "start": "2026-12-26",
-   "slut": "2027-01-03",
-   "plats": "Lorensbergsteatern",
-   "ort": "Göteborg",
-   "lat": 57.6982,
-   "lon": 11.9801,
-   "minuter": 25,
-   "gratis": false,
-   "miljo": "inne",
-   "kategori": "jul",
-   "beskrivning": "En av Astrid Lindgrens mest älskade berättelser tar plats på Lorensbergsteaterns scen i jul. Ronja Rövardotter blir ett spännande och storslaget teateräventyr för hela familjen fylld av musik, magi och äventyr i julens stora familjeföreställning.",
-   "url": "https://www.goteborg.com/evenemang/ronja-rovardotter/",
-   "kalla": "goteborg.com",
-   "bild": "https://cms.goteborg.com/uploads/2026/05/Ronja-GBG-1920x1005-1-750x393.jpg",
-   "_mod": "goteborg"
-  },
-  {
-   "id": "vs-ec08e336b5",
-   "titel": "Utställning: Britta Marakatt-Labba",
-   "start": "2026-12-26",
-   "slut": "2027-04-11",
-   "plats": "Nordiska Akvarellmuseet",
-   "ort": "Tjörn",
-   "minuter": 40,
-   "gratis": false,
-   "miljo": "inne",
-   "kategori": "museum",
-   "beskrivning": "För allra första gången visas en utställning med Marakatt-Labbas verk på papper!",
-   "url": "https://www.vastsverige.com/tjorn/evenemang/utstallning-britta-marakatt-labba/",
-   "kalla": "Västsverige",
-   "bild": "https://www.vastsverige.com/contentassets/ffd856dad8184a96b0867a286124dfea/-britta-marakatt-labba--bildupphovsratt-2026.jpg",
-   "_mod": "vastsverige"
-  },
-  {
-   "id": "gbg-73dcc4fa02",
-   "titel": "Vinterljus i Göteborg – Reflektioner i Kungsparken",
-   "start": "2026-12-26",
-   "slut": "2027-02-28",
-   "ort": "Göteborg",
-   "lat": 57.7008,
-   "lon": 11.9659,
-   "minuter": 25,
-   "pris": "Gratis",
-   "gratis": true,
-   "miljo": "blandat",
-   "kategori": "jul",
-   "beskrivning": "Upptäck Göteborg i vinterskrud! Följ ljuskonsten genom Kungsparken, testa interaktiva ljus- och ljudinstallationer på vintertorgen och njut av stämningsfull körsång mitt i stan. Reflektioner i Kungsparken I Kungsparken väntar Reflektioner, en ljuskonstupplevelse med konstnärliga installationer och interaktiva verk. Följ parkens gångar och upptäck bland annat ljus- och ljudkonstverket Klockspelet, svävande…",
-   "url": "https://www.goteborg.com/evenemang/reflektioner-i-kungsparken/",
-   "kalla": "goteborg.com",
-   "bild": "https://cms.goteborg.com/uploads/2026/11/stills_kungsparken2025_jonatanfernstrom-750x562.jpg",
-   "_mod": "goteborg"
   },
   {
    "id": "gbg-c2054dcfe9",
@@ -206,6 +62,99 @@
    "_mod": "goteborg"
   },
   {
+   "id": "gbg-e02043709b",
+   "titel": "Djuren i staden",
+   "start": "2026-12-27",
+   "slut": "2028-01-09",
+   "plats": "Göteborgs Naturhistoriska Museum",
+   "ort": "Göteborg",
+   "lat": 57.6899,
+   "lon": 11.9492,
+   "minuter": 26,
+   "gratis": false,
+   "miljo": "blandat",
+   "kategori": "museum",
+   "beskrivning": "Djuren i staden är en utställning baserad på Sarah Sheppards populära barnbok. Här möter du skvallriga sparvar, kan kika ner i råttornas gångar och upptäcka stadens hemliga invånare när de åker spårvagn, smyger i parken eller kalasar på bullar. Utställningen är fylld av humor, kunskap och wow-fakta – för barn och vuxna som vill se staden med nya ögon. Planera ditt besök Det är många som vill hälsa på sparvarna,…",
+   "url": "https://www.goteborg.com/evenemang/djuren-i-staden/",
+   "kalla": "goteborg.com",
+   "bild": "https://cms.goteborg.com/uploads/2025/09/1080x1080_3-750x750.jpeg",
+   "_mod": "goteborg"
+  },
+  {
+   "id": "gbg-ff9ddf5df7",
+   "titel": "Family Fun på Hjullovet",
+   "start": "2026-12-27",
+   "slut": "2027-01-10",
+   "ort": "Göteborg",
+   "lat": 57.6898,
+   "lon": 11.9965,
+   "minuter": 26,
+   "pris": "Gratis",
+   "gratis": true,
+   "kategori": "jul",
+   "beskrivning": "När skolorna tar jullov blir det hjullov hos World of Volvo. Här finns det fullt av saker att bygga, spela och upptäcka. Skapa och bygg med LEGO®-bitar, utmana familj och vänner i spel och pussel eller testa körsimulatorerna.",
+   "url": "https://www.goteborg.com/evenemang/family-fun-pa-hjullovet/",
+   "kalla": "goteborg.com",
+   "bild": "https://cms.goteborg.com/uploads/2026/12/WoV_Landningssida_3840x2160_16x9-750x422.jpg",
+   "_mod": "goteborg"
+  },
+  {
+   "id": "gbg-8982c9a07c",
+   "titel": "Jul i Lisebergsparken 2026",
+   "start": "2026-12-27",
+   "slut": "2026-12-30",
+   "plats": "Liseberg",
+   "ort": "Göteborg",
+   "lat": 57.6952,
+   "lon": 11.9925,
+   "minuter": 26,
+   "gratis": false,
+   "miljo": "ute",
+   "kategori": "jul",
+   "beskrivning": "Julen på Liseberg välkomnar till en vintervärld med julmarknader, vintervakna karuseller och sex miljoner juleljus. Årets stora nyhet är Luma Celestia – en kilometerlång ljusvandring runt berget inne i parken. Julsäsongen pågår utvalda dagar 14 november–30 december.",
+   "url": "https://www.goteborg.com/evenemang/jul-i-lisebergsparken/",
+   "kalla": "goteborg.com",
+   "bild": "https://cms.goteborg.com/uploads/2022/09/luma_celestia_liseberg-750x422.jpg",
+   "_mod": "goteborg"
+  },
+  {
+   "id": "gbg-04cab51bcb",
+   "titel": "Jul på Aeroseum",
+   "start": "2026-12-27",
+   "slut": "2027-01-10",
+   "plats": "Aeroseum",
+   "ort": "Göteborg",
+   "lat": 57.7735,
+   "lon": 11.8839,
+   "minuter": 18,
+   "gratis": false,
+   "kategori": "jul",
+   "beskrivning": "Bland historiska flygplan, julgranar och glittrande ljusslingor skapas en unik atmosfär där julens traditioner möter flygets historia.",
+   "url": "https://www.goteborg.com/evenemang/jul-pa-aeroseum/",
+   "kalla": "goteborg.com",
+   "bild": "https://cms.goteborg.com/uploads/2026/11/Affisch-jullov-750x530.jpg",
+   "_mod": "goteborg"
+  },
+  {
+   "id": "gbg-a849b45819",
+   "titel": "Ronja Rövardotter",
+   "start": "2026-12-27",
+   "slut": "2027-01-03",
+   "plats": "Lorensbergsteatern",
+   "ort": "Göteborg",
+   "lat": 57.6982,
+   "lon": 11.9801,
+   "minuter": 25,
+   "gratis": false,
+   "miljo": "inne",
+   "kategori": "jul",
+   "beskrivning": "En av Astrid Lindgrens mest älskade berättelser tar plats på Lorensbergsteaterns scen i jul. Ronja Rövardotter blir ett spännande och storslaget teateräventyr för hela familjen fylld av musik, magi och äventyr i julens stora familjeföreställning.",
+   "url": "https://www.goteborg.com/evenemang/ronja-rovardotter/",
+   "kalla": "goteborg.com",
+   "bild": "https://cms.goteborg.com/uploads/2026/05/Ronja-GBG-1920x1005-1-750x393.jpg",
+   "_mod": "goteborg"
+  },
+  {
    "id": "gbg-aa1a1b49df",
    "titel": "Upptäck Alfons sagolika värld på jullovet",
    "start": "2026-12-27",
@@ -225,6 +174,25 @@
    "_mod": "goteborg"
   },
   {
+   "id": "gbg-73dcc4fa02",
+   "titel": "Vinterljus i Göteborg – Reflektioner i Kungsparken",
+   "start": "2026-12-27",
+   "slut": "2027-02-28",
+   "ort": "Göteborg",
+   "lat": 57.7008,
+   "lon": 11.9659,
+   "minuter": 25,
+   "pris": "Gratis",
+   "gratis": true,
+   "miljo": "blandat",
+   "kategori": "jul",
+   "beskrivning": "Upptäck Göteborg i vinterskrud! Följ ljuskonsten genom Kungsparken, testa interaktiva ljus- och ljudinstallationer på vintertorgen och njut av stämningsfull körsång mitt i stan. Reflektioner i Kungsparken I Kungsparken väntar Reflektioner, en ljuskonstupplevelse med konstnärliga installationer och interaktiva verk. Följ parkens gångar och upptäck bland annat ljus- och ljudkonstverket Klockspelet, svävande…",
+   "url": "https://www.goteborg.com/evenemang/reflektioner-i-kungsparken/",
+   "kalla": "goteborg.com",
+   "bild": "https://cms.goteborg.com/uploads/2026/11/stills_kungsparken2025_jonatanfernstrom-750x562.jpg",
+   "_mod": "goteborg"
+  },
+  {
    "id": "vs-c7380c4821",
    "titel": "Jullov: Tomteluvejakt",
    "start": "2026-12-28",
@@ -238,24 +206,7 @@
    "beskrivning": "Leta bland böcker och bokhyllor i hela biblioteket",
    "url": "https://www.vastsverige.com/tjorn/evenemang/tomteluvejakt/",
    "kalla": "Västsverige",
-   "bild": "https://www.vastsverige.com/contentassets/3893399da6b445e69bad8c29f17c0c77/pexels-karola-g-5725872.jpg",
-   "_mod": "vastsverige"
-  },
-  {
-   "id": "vs-47f786fb86",
-   "titel": "Jullov: Julöppet på Kultur- och Fritidscentra",
-   "start": "2026-12-29",
-   "slut": "2026-12-30",
-   "ort": "Höviksnäs",
-   "minuter": 32,
-   "gratis": false,
-   "miljo": "inne",
-   "kategori": "jul",
-   "beskrivning": "Välkommen till Kultur- och Fritidscentra under jullovet!",
-   "url": "https://www.vastsverige.com/tjorn/evenemang/juloppet-pa-kultur--och-fritidscentra/",
-   "kalla": "Västsverige",
-   "bild": "https://www.vastsverige.com/contentassets/2c657887317840369b416021bb4b315a/ungdomar-eventbild.jpg",
-   "_mod": "vastsverige"
+   "bild": "https://www.vastsverige.com/contentassets/3893399da6b445e69bad8c29f17c0c77/pexels-karola-g-5725872.jpg"
   },
   {
    "id": "gbib-1d699399ba",
@@ -344,8 +295,7 @@
    "beskrivning": "Leta bland böcker och bokhyllor i hela biblioteket",
    "url": "https://www.vastsverige.com/tjorn/evenemang/tomteluvejakt/",
    "kalla": "Västsverige",
-   "bild": "https://www.vastsverige.com/contentassets/3893399da6b445e69bad8c29f17c0c77/pexels-karola-g-5725872.jpg",
-   "_mod": "vastsverige"
+   "bild": "https://www.vastsverige.com/contentassets/3893399da6b445e69bad8c29f17c0c77/pexels-karola-g-5725872.jpg"
   },
   {
    "id": "gbg-ff45b768e0",
@@ -435,56 +385,7 @@
    "beskrivning": "Leta bland böcker och bokhyllor i hela biblioteket",
    "url": "https://www.vastsverige.com/tjorn/evenemang/tomteluvejakt/",
    "kalla": "Västsverige",
-   "bild": "https://www.vastsverige.com/contentassets/3893399da6b445e69bad8c29f17c0c77/pexels-karola-g-5725872.jpg",
-   "_mod": "vastsverige"
-  },
-  {
-   "id": "vs-64cc48a438",
-   "titel": "Jullov: Julöppet på Kultur- och Fritidscentra",
-   "start": "2027-01-05T16:00",
-   "slut": "2027-01-05T20:00",
-   "ort": "Höviksnäs",
-   "minuter": 32,
-   "gratis": false,
-   "miljo": "inne",
-   "kategori": "jul",
-   "beskrivning": "Välkommen till Kultur- och Fritidscentra under jullovet!",
-   "url": "https://www.vastsverige.com/tjorn/evenemang/juloppet-pa-kultur--och-fritidscentra/",
-   "kalla": "Västsverige",
-   "bild": "https://www.vastsverige.com/contentassets/2c657887317840369b416021bb4b315a/ungdomar-eventbild.jpg",
-   "_mod": "vastsverige"
-  },
-  {
-   "id": "vs-c22a8f202a",
-   "titel": "Vernissage: Skapande verksamhet",
-   "start": "2027-01-06T15:00",
-   "slut": "2027-01-06T17:00",
-   "ort": "STATIONEN i Svenshögen",
-   "minuter": 28,
-   "gratis": false,
-   "kategori": "skapa",
-   "beskrivning": "Ta del av \"Liten som ett berg, stor som en myra\" och delta i en gemensam workshop.",
-   "url": "https://www.vastsverige.com/stenungsund/evenemang/vernissage-skapande-verksamhet/",
-   "kalla": "Västsverige",
-   "bild": "https://www.vastsverige.com/contentassets/52db61ecc3ec40249edfab0a3da51811/skapande-verksamhet-vernissage.jpg",
-   "_mod": "vastsverige"
-  },
-  {
-   "id": "vs-9f8fcf7584",
-   "titel": "Vi spelar för Anna - Black Diamonds vs RIK A-lag",
-   "start": "2027-01-06T17:00",
-   "slut": "2027-01-06T21:00",
-   "plats": "Tjörns ishall",
-   "ort": "Tjörn",
-   "minuter": 40,
-   "gratis": false,
-   "miljo": "inne",
-   "kategori": "ovrigt",
-   "beskrivning": "Välgörenhetsmatch för Anna",
-   "url": "https://www.vastsverige.com/tjorn/evenemang/vi-spelar-for-anna---black-diamonds-vs-rik-a-lag-/",
-   "kalla": "Västsverige",
-   "bild": "https://www.vastsverige.com/contentassets/1aa9a192f1484f1f98e012767919215a/annaa.png",
-   "_mod": "vastsverige"
+   "bild": "https://www.vastsverige.com/contentassets/3893399da6b445e69bad8c29f17c0c77/pexels-karola-g-5725872.jpg"
   },
   {
    "id": "vs-d4e889b0c6",
@@ -500,23 +401,7 @@
    "beskrivning": "Leta bland böcker och bokhyllor i hela biblioteket",
    "url": "https://www.vastsverige.com/tjorn/evenemang/tomteluvejakt/",
    "kalla": "Västsverige",
-   "bild": "https://www.vastsverige.com/contentassets/3893399da6b445e69bad8c29f17c0c77/pexels-karola-g-5725872.jpg",
-   "_mod": "vastsverige"
-  },
-  {
-   "id": "vs-ddf53d3df1",
-   "titel": "GameSpace",
-   "start": "2027-01-08",
-   "slut": "2027-07-02",
-   "ort": "Stenungsund",
-   "minuter": 25,
-   "gratis": false,
-   "kategori": "ovrigt",
-   "beskrivning": "Spela VR och PlayStation i Rum1 varje fredag",
-   "url": "https://www.vastsverige.com/stenungsund/evenemang/gamespace/",
-   "kalla": "Västsverige",
-   "bild": "https://www.vastsverige.com/contentassets/295f96620e474fd9ae0a093e8741b6b8/gamespace24.webp",
-   "_mod": "vastsverige"
+   "bild": "https://www.vastsverige.com/contentassets/3893399da6b445e69bad8c29f17c0c77/pexels-karola-g-5725872.jpg"
   },
   {
    "id": "kungalv-c50ab81648",
@@ -568,21 +453,6 @@
    "kalla": "Göteborgs bibliotek",
    "bild": "https://s3.eu-central-1.amazonaws.com/gbg.images/d3daff49-8754-42ab-842a-d7f4d36b5d42.jpg",
    "_mod": "gbg_bibliotek"
-  },
-  {
-   "id": "vs-250e9e197a",
-   "titel": "Funkisglamour med drakar och dragqueens",
-   "start": "2027-01-16T14:00",
-   "slut": "2027-01-16T15:30",
-   "ort": "Stenungsund",
-   "minuter": 25,
-   "gratis": false,
-   "kategori": "teater",
-   "beskrivning": "Välkommen till en varm, musikalisk och lustfylld föreställning!",
-   "url": "https://www.vastsverige.com/stenungsund/evenemang/funkisglamour-med-drakar-och-dragqueens/",
-   "kalla": "Västsverige",
-   "bild": "https://www.vastsverige.com/contentassets/e5bff6c453e34251a624bf5d94d8fe60/bland-drakar-och-dragqueens-artist-inga-tvivel.-foto-av-johannes-helje.jpg",
-   "_mod": "vastsverige"
   },
   {
    "id": "gbg-d91bb55a50",
@@ -656,21 +526,6 @@
    "_mod": "gbg_bibliotek"
   },
   {
-   "id": "vs-f0f84be955",
-   "titel": "Bibblans bok- och skrivklubb",
-   "start": "2027-01-25T15:00",
-   "slut": "2027-01-25T16:15",
-   "ort": "Stenungsund",
-   "minuter": 25,
-   "gratis": false,
-   "kategori": "ovrigt",
-   "beskrivning": "Vi pratar böcker, skriver och fikar tillsammans.",
-   "url": "https://www.vastsverige.com/stenungsund/evenemang/bibblans-bok--och-skrivklubb/",
-   "kalla": "Västsverige",
-   "bild": "https://www.vastsverige.com/contentassets/d6aaeb81da2c40d58aeadfafd78ad1a7/bild--20250519-135200-e69a1df4.jpeg",
-   "_mod": "vastsverige"
-  },
-  {
    "id": "vs-738254645c",
    "titel": "Sagofredag på bibblan",
    "start": "2027-01-29",
@@ -682,8 +537,7 @@
    "beskrivning": "Vi upptäcker bilderbokens fantastiska värld tillsammans.",
    "url": "https://www.vastsverige.com/stenungsund/evenemang/sagofredag-pa-bibblan/",
    "kalla": "Västsverige",
-   "bild": "https://www.vastsverige.com/contentassets/cb1cc6c952724441865eb82c97655939/sagofredag-1.png",
-   "_mod": "vastsverige"
+   "bild": "https://www.vastsverige.com/contentassets/cb1cc6c952724441865eb82c97655939/sagofredag-1.png"
   },
   {
    "id": "gbg-13bab26dd4",
@@ -702,21 +556,6 @@
    "kalla": "goteborg.com",
    "bild": "https://cms.goteborg.com/uploads/2024/08/Sjomat-juni-24-59-av-111-copy-750x500.jpg",
    "_mod": "goteborg"
-  },
-  {
-   "id": "vs-729659336c",
-   "titel": "Fregattens Fredagsfilm",
-   "start": "2027-01-29T15:00",
-   "slut": "2027-01-29T16:00",
-   "ort": "Stenungsund",
-   "minuter": 25,
-   "gratis": true,
-   "kategori": "film",
-   "beskrivning": "Starta helgen med en bioupplevelse. Gratis bio för alla!",
-   "url": "https://www.vastsverige.com/stenungsund/evenemang/fregattens-fredagsfilm/",
-   "kalla": "Västsverige",
-   "bild": "https://www.vastsverige.com/contentassets/7c96e0131d1a49f2b2001ee1f9fd65fc/7tdpx0zg.png",
-   "_mod": "vastsverige"
   },
   {
    "id": "gbib-f2d03bc78a",
@@ -833,20 +672,6 @@
    "_mod": "kungalv"
   },
   {
-   "id": "vs-37974e4265",
-   "titel": "Föreställning: När Findus var liten och försvann",
-   "start": "2027-02-03",
-   "ort": "Stenungsund",
-   "minuter": 25,
-   "gratis": false,
-   "kategori": "teater",
-   "beskrivning": "En berättelse om att våga tappa bort sig ibland",
-   "url": "https://www.vastsverige.com/stenungsund/evenemang/forestallning-nar-findus-var-liten-och-forsvann/",
-   "kalla": "Västsverige",
-   "bild": "https://www.vastsverige.com/contentassets/74a868524fa44951a81cbde2fa72d161/findus_06_foto-jose-figueroa.jpg",
-   "_mod": "vastsverige"
-  },
-  {
    "id": "kungalv-d43164fe73",
    "titel": "Småbarnsmys Kärna",
    "start": "2027-02-04",
@@ -878,8 +703,7 @@
    "beskrivning": "En dag för alla barn med familj och vänner!",
    "url": "https://www.vastsverige.com/stenungsund/evenemang/barnlordag/",
    "kalla": "Västsverige",
-   "bild": "https://www.vastsverige.com/contentassets/480ecf074fbf429d8c561f3b88668044/midvintersaga-1.webp",
-   "_mod": "vastsverige"
+   "bild": "https://www.vastsverige.com/contentassets/480ecf074fbf429d8c561f3b88668044/midvintersaga-1.webp"
   },
   {
    "id": "gbib-5ea3509761",
@@ -899,21 +723,6 @@
    "_mod": "gbg_bibliotek"
   },
   {
-   "id": "vs-997d66aa3f",
-   "titel": "Körsång - för dig med IF",
-   "start": "2027-02-07T17:00",
-   "slut": "2027-02-07T17:45",
-   "ort": "Stenungsund",
-   "minuter": 25,
-   "gratis": false,
-   "kategori": "musik",
-   "beskrivning": "Välkommen att testa på att sjunga i kör!",
-   "url": "https://www.vastsverige.com/stenungsund/evenemang/korsang---for-dig-med-if/",
-   "kalla": "Västsverige",
-   "bild": "https://www.vastsverige.com/contentassets/b020f787c07245f0aed15d15a784a8b0/korbild.jpg",
-   "_mod": "vastsverige"
-  },
-  {
    "id": "vs-d925abad1e",
    "titel": "Bebben på bibblan",
    "start": "2027-02-09T10:30",
@@ -925,8 +734,7 @@
    "beskrivning": "Ett sång- och sagoäventyr för dig och din bebis.",
    "url": "https://www.vastsverige.com/stenungsund/evenemang/bebben-pa-bibblan-/",
    "kalla": "Västsverige",
-   "bild": "https://www.vastsverige.com/contentassets/71a3f9cb392c4bcd8522ca1e972656ae/bebben-pa-bibblan-vt-27.jpeg",
-   "_mod": "vastsverige"
+   "bild": "https://www.vastsverige.com/contentassets/71a3f9cb392c4bcd8522ca1e972656ae/bebben-pa-bibblan-vt-27.jpeg"
   },
   {
    "id": "gbg-324aa96183",
@@ -979,50 +787,6 @@
    "kalla": "Göteborgs bibliotek",
    "bild": "https://s3.eu-central-1.amazonaws.com/gbg.images/21c351a8-486b-4304-a7fe-645c1a12e249.jpg",
    "_mod": "gbg_bibliotek"
-  },
-  {
-   "id": "vs-ddb3e2c972",
-   "titel": "Körsång - för dig med IF",
-   "start": "2027-02-14T17:00",
-   "slut": "2027-02-14T17:45",
-   "ort": "Stenungsund",
-   "minuter": 25,
-   "gratis": false,
-   "kategori": "musik",
-   "beskrivning": "Välkommen att testa på att sjunga i kör!",
-   "url": "https://www.vastsverige.com/stenungsund/evenemang/korsang---for-dig-med-if/",
-   "kalla": "Västsverige",
-   "bild": "https://www.vastsverige.com/contentassets/b020f787c07245f0aed15d15a784a8b0/korbild.jpg",
-   "_mod": "vastsverige"
-  },
-  {
-   "id": "vs-12ee30ac33",
-   "titel": "Pappa Kapsyl - Dinosaurielåtar",
-   "start": "2027-02-17",
-   "ort": "Stenungsund",
-   "minuter": 25,
-   "gratis": false,
-   "kategori": "museum",
-   "beskrivning": "Dinosaurier tar över Stenungsund!",
-   "url": "https://www.vastsverige.com/stenungsund/evenemang/pappa-kapsyl---dinosaurielatar/",
-   "kalla": "Västsverige",
-   "bild": "https://www.vastsverige.com/contentassets/d144402a611845539fadea105061878d/1920x1080-utan-logga-2.webp",
-   "_mod": "vastsverige"
-  },
-  {
-   "id": "vs-88dde4f650",
-   "titel": "Sportlov: Musiklabbet - prova på instrument",
-   "start": "2027-02-17T15:00",
-   "slut": "2027-02-17T17:00",
-   "ort": "Höviksnäs",
-   "minuter": 32,
-   "gratis": false,
-   "kategori": "musik",
-   "beskrivning": "Testa instrument, sjung och spela tillsammans. Inga förkunskaper krävs!",
-   "url": "https://www.vastsverige.com/tjorn/evenemang/sportlov-musiklabbet---prova-pa-instrument/",
-   "kalla": "Västsverige",
-   "bild": "https://www.vastsverige.com/contentassets/5c4d4f9af8384a55a1b98a890210a9e0/elgitarr.jpg",
-   "_mod": "vastsverige"
   },
   {
    "id": "gbib-b3e405c159",
@@ -1094,21 +858,6 @@
    "_mod": "goteborg"
   },
   {
-   "id": "vs-fe55a88909",
-   "titel": "Bibblans bok- och skrivklubb",
-   "start": "2027-02-22T15:00",
-   "slut": "2027-02-22T16:15",
-   "ort": "Stenungsund",
-   "minuter": 25,
-   "gratis": false,
-   "kategori": "ovrigt",
-   "beskrivning": "Vi pratar böcker, skriver och fikar tillsammans.",
-   "url": "https://www.vastsverige.com/stenungsund/evenemang/bibblans-bok--och-skrivklubb/",
-   "kalla": "Västsverige",
-   "bild": "https://www.vastsverige.com/contentassets/d6aaeb81da2c40d58aeadfafd78ad1a7/bild--20250519-135200-e69a1df4.jpeg",
-   "_mod": "vastsverige"
-  },
-  {
    "id": "gbib-dae338a0b0",
    "titel": "Utställning: Barn har också rättigheter!",
    "start": "2027-02-27",
@@ -1154,8 +903,7 @@
    "beskrivning": "Ett sång- och sagoäventyr för dig och din bebis",
    "url": "https://www.vastsverige.com/stenungsund/evenemang/bebben-pa-bibblan-2/",
    "kalla": "Västsverige",
-   "bild": "https://www.vastsverige.com/contentassets/669ddc9b07df4a87ab5091e6ceb333ea/bebben-pa-bibblan-vt-27.jpeg",
-   "_mod": "vastsverige"
+   "bild": "https://www.vastsverige.com/contentassets/669ddc9b07df4a87ab5091e6ceb333ea/bebben-pa-bibblan-vt-27.jpeg"
   },
   {
    "id": "gbib-6de4452699",
@@ -1309,8 +1057,7 @@
    "beskrivning": "Skrattfest för hela familjen! Här dyker det upp livsfarliga ankor och arga illrar!",
    "url": "https://www.vastsverige.com/kungalv/evenemang/ett-magiskt-kaos-med-tobbe-trollkarl/",
    "kalla": "Västsverige",
-   "bild": "https://www.vastsverige.com/contentassets/561ff7a68e3b40d89a8eb13485a50ee0/tobbe-trollkar.webp",
-   "_mod": "vastsverige"
+   "bild": "https://www.vastsverige.com/contentassets/561ff7a68e3b40d89a8eb13485a50ee0/tobbe-trollkar.webp"
   },
   {
    "id": "gbg-4d5421a20b",
@@ -1329,21 +1076,6 @@
    "kalla": "goteborg.com",
    "bild": "https://cms.goteborg.com/uploads/2020/10/gothenburg_horse_show-750x549.jpg",
    "_mod": "goteborg"
-  },
-  {
-   "id": "vs-14e2617fc0",
-   "titel": "Bibblans bok- och skrivklubb",
-   "start": "2027-03-22T15:00",
-   "slut": "2027-03-22T16:15",
-   "ort": "Stenungsund",
-   "minuter": 25,
-   "gratis": false,
-   "kategori": "ovrigt",
-   "beskrivning": "Vi pratar böcker, skriver och fikar tillsammans.",
-   "url": "https://www.vastsverige.com/stenungsund/evenemang/bibblans-bok--och-skrivklubb/",
-   "kalla": "Västsverige",
-   "bild": "https://www.vastsverige.com/contentassets/d6aaeb81da2c40d58aeadfafd78ad1a7/bild--20250519-135200-e69a1df4.jpeg",
-   "_mod": "vastsverige"
   },
   {
    "id": "gbg-b58c3c16bb",
@@ -1483,8 +1215,7 @@
    "beskrivning": "Ett sång- och sagoäventyr för dig och din bebis",
    "url": "https://www.vastsverige.com/stenungsund/evenemang/bebben-pa-bibblan-22/",
    "kalla": "Västsverige",
-   "bild": "https://www.vastsverige.com/contentassets/ecfb784b40c64fe88d8384fa446830e2/bebben-pa-bibblan-vt-27.jpeg",
-   "_mod": "vastsverige"
+   "bild": "https://www.vastsverige.com/contentassets/ecfb784b40c64fe88d8384fa446830e2/bebben-pa-bibblan-vt-27.jpeg"
   },
   {
    "id": "gbg-764d248c25",
@@ -1534,23 +1265,7 @@
    "beskrivning": "En dag med roliga aktiviteter för hela familjen och allt är gratis!",
    "url": "https://www.vastsverige.com/stenungsund/evenemang/barnlordag2/",
    "kalla": "Västsverige",
-   "bild": "https://www.vastsverige.com/contentassets/d3d2a1d130c2462b9e3ebe185248df62/dromskapet.jpg",
-   "_mod": "vastsverige"
-  },
-  {
-   "id": "vs-fbf3f185e6",
-   "titel": "Bibblans bok- och skrivklubb",
-   "start": "2027-04-19T15:00",
-   "slut": "2027-04-19T16:15",
-   "ort": "Stenungsund",
-   "minuter": 25,
-   "gratis": false,
-   "kategori": "ovrigt",
-   "beskrivning": "Vi pratar böcker, skriver och fikar tillsammans.",
-   "url": "https://www.vastsverige.com/stenungsund/evenemang/bibblans-bok--och-skrivklubb/",
-   "kalla": "Västsverige",
-   "bild": "https://www.vastsverige.com/contentassets/d6aaeb81da2c40d58aeadfafd78ad1a7/bild--20250519-135200-e69a1df4.jpeg",
-   "_mod": "vastsverige"
+   "bild": "https://www.vastsverige.com/contentassets/d3d2a1d130c2462b9e3ebe185248df62/dromskapet.jpg"
   },
   {
    "id": "gbib-da8a2c8a2c",
@@ -1638,8 +1353,7 @@
    "beskrivning": "Ett sång- och sagoäventyr för dig och din bebis",
    "url": "https://www.vastsverige.com/stenungsund/evenemang/bebben-pa-bibblan-3/",
    "kalla": "Västsverige",
-   "bild": "https://www.vastsverige.com/contentassets/74b89a474f4c4f22b1e78522f1a27b04/bebben-pa-bibblan-vt-27.jpeg",
-   "_mod": "vastsverige"
+   "bild": "https://www.vastsverige.com/contentassets/74b89a474f4c4f22b1e78522f1a27b04/bebben-pa-bibblan-vt-27.jpeg"
   },
   {
    "id": "gbib-c924a29b1b",
@@ -1657,21 +1371,6 @@
    "kalla": "Göteborgs bibliotek",
    "bild": "https://s3.eu-central-1.amazonaws.com/gbg.images/46bb4d25-1b93-4104-9806-df806ddbb549.png",
    "_mod": "gbg_bibliotek"
-  },
-  {
-   "id": "vs-08d3b8e9cb",
-   "titel": "Bibblans bok- och skrivklubb",
-   "start": "2027-05-17T15:00",
-   "slut": "2027-05-17T16:15",
-   "ort": "Stenungsund",
-   "minuter": 25,
-   "gratis": false,
-   "kategori": "ovrigt",
-   "beskrivning": "Vi pratar böcker, skriver och fikar tillsammans.",
-   "url": "https://www.vastsverige.com/stenungsund/evenemang/bibblans-bok--och-skrivklubb/",
-   "kalla": "Västsverige",
-   "bild": "https://www.vastsverige.com/contentassets/d6aaeb81da2c40d58aeadfafd78ad1a7/bild--20250519-135200-e69a1df4.jpeg",
-   "_mod": "vastsverige"
   },
   {
    "id": "gbg-5ac64b0204",
@@ -1702,8 +1401,7 @@
    "beskrivning": "Fritt baserad på Elsa Beskows klassiska barnbok",
    "url": "https://www.vastsverige.com/stenungsund/evenemang/forestallning-tomtebobarnen/",
    "kalla": "Västsverige",
-   "bild": "https://www.vastsverige.com/contentassets/ee14e20683ee4cb4aaec17da70cb9c89/tomtebobarnen-3-foto-thomas-zamolo.webp",
-   "_mod": "vastsverige"
+   "bild": "https://www.vastsverige.com/contentassets/ee14e20683ee4cb4aaec17da70cb9c89/tomtebobarnen-3-foto-thomas-zamolo.webp"
   },
   {
    "id": "gbg-be770d94a1",
@@ -1764,20 +1462,6 @@
    "kalla": "goteborg.com",
    "bild": "https://cms.goteborg.com/uploads/2022/03/familjedagarna_2026_EJ_2286-750x500.jpg",
    "_mod": "goteborg"
-  },
-  {
-   "id": "vs-67bfbfcf9a",
-   "titel": "Föreställning: Den röda kantelen",
-   "start": "2027-06-02",
-   "ort": "Stenungsund",
-   "minuter": 25,
-   "gratis": false,
-   "kategori": "teater",
-   "beskrivning": "En lugn och vacker musikföreställning om ett instrument som kom ifrån havet: Kantelen",
-   "url": "https://www.vastsverige.com/stenungsund/evenemang/forestallning-den-roda-kantelen/",
-   "kalla": "Västsverige",
-   "bild": "https://www.vastsverige.com/contentassets/bbebcec09e364049908754a75e2672b5/den-roda-kantelen--anna-heikkinen-foto-magnus-lorentzson.jpg",
-   "_mod": "vastsverige"
   },
   {
    "id": "gbib-9c8d163e0f",
@@ -1849,22 +1533,6 @@
    "kalla": "goteborg.com",
    "bild": "https://cms.goteborg.com/uploads/2021/02/Cedar-Stars-–-Cantolao_4237-750x499.jpg",
    "_mod": "goteborg"
-  },
-  {
-   "id": "vs-b3c871a821",
-   "titel": "Sekelskiftesdagarna i Marstrand",
-   "start": "2027-08-05",
-   "plats": "Marstrand",
-   "ort": "Kungälv",
-   "minuter": 30,
-   "gratis": false,
-   "miljo": "ute",
-   "kategori": "musik",
-   "beskrivning": "Sekelskiftesdagarna är ett folklust spel med musik, skådespel och en trevlig marknad.",
-   "url": "https://www.vastsverige.com/kungalv/evenemang/sekelskiftesdagarna-i-marstrand-/",
-   "kalla": "Västsverige",
-   "bild": "https://www.vastsverige.com/contentassets/843e55665eaf4e63869703b383561a66/pr-bild-kungen.jpg",
-   "_mod": "vastsverige"
   },
   {
    "id": "gbg-5eea90eb50",
