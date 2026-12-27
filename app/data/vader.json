@@ -1,27 +1,20 @@
 {
- "uppdaterad": "2026-12-27T11:03:05Z",
+ "uppdaterad": "2026-12-27T18:36:10Z",
  "kalla": "SMHI",
  "dagar": {
-  "2026-12-27": {
-   "tmax": 7.0,
-   "tmin": 5.1,
-   "nederbord": 0.1,
-   "ikon": "☀️",
-   "text": "Klart"
-  },
   "2026-12-28": {
-   "tmax": 7.4,
-   "tmin": 4.9,
+   "tmax": 7.5,
+   "tmin": 4.8,
    "nederbord": 0.0,
    "ikon": "☁️",
    "text": "Mulet"
   },
   "2026-12-29": {
-   "tmax": 6.7,
-   "tmin": 3.7,
-   "nederbord": 0.3,
-   "ikon": "⛅",
-   "text": "Växlande moln"
+   "tmax": 6.8,
+   "tmin": 4.3,
+   "nederbord": 1.1,
+   "ikon": "☁️",
+   "text": "Mulet"
   },
   "2026-12-30": {
    "tmax": 5.6,
