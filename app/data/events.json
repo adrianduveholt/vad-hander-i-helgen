@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-29T12:34+00:00",
+ "uppdaterad": "2026-12-29T21:11+00:00",
  "kallor": [
   {
    "kalla": "Göteborgs bibliotek",
@@ -256,27 +256,6 @@
    "kalla": "goteborg.com",
    "bild": "https://cms.goteborg.com/uploads/2026/11/stills_kungsparken2025_jonatanfernstrom-750x562.jpg",
    "_mod": "goteborg"
-  },
-  {
-   "id": "gbib-1d699399ba",
-   "titel": "UFO-Kabinettet - en kärleksfull rymdinvasion, från 4 år",
-   "start": "2026-12-29T14:00",
-   "slut": "2026-12-29T15:00",
-   "plats": "Stadsbiblioteket på Götaplatsen",
-   "ort": "Stadset på Götaplatsen",
-   "minuter": 20,
-   "pris": "Gratis",
-   "gratis": true,
-   "miljo": "inne",
-   "alder": [
-    4,
-    99
-   ],
-   "kategori": "bibliotek",
-   "url": "https://goteborg.se/wps/portal/start/uppleva-och-gora/bibliotek/for-barn/bibliotekens-aktiviteter-for-barn?activityId=deeff30d-5807-4385-ada0-656772a11d88",
-   "kalla": "Göteborgs bibliotek",
-   "bild": "https://s3.eu-central-1.amazonaws.com/gbg.images/5fe80fbf-9309-48b1-87f9-077a813a4865.jpg",
-   "_mod": "gbg_bibliotek"
   },
   {
    "id": "gbib-de36aa5c7b",
@@ -1056,6 +1035,23 @@
    "url": "https://goteborg.se/wps/portal/start/uppleva-och-gora/bibliotek/for-barn/bibliotekens-aktiviteter-for-barn?activityId=f88d129b-00c8-420d-a736-03bd8740b350",
    "kalla": "Göteborgs bibliotek",
    "bild": "https://s3.eu-central-1.amazonaws.com/gbg.images/46bb4d25-1b93-4104-9806-df806ddbb549.png",
+   "_mod": "gbg_bibliotek"
+  },
+  {
+   "id": "gbib-bec6ce2e2c",
+   "titel": "Modersmålsdagen ​",
+   "start": "2027-02-20T11:00",
+   "slut": "2027-02-20T14:00",
+   "plats": "Torslanda bibliotek",
+   "ort": "Torslanda",
+   "minuter": 22,
+   "pris": "Gratis",
+   "gratis": true,
+   "miljo": "inne",
+   "kategori": "bibliotek",
+   "url": "https://goteborg.se/wps/portal/start/uppleva-och-gora/bibliotek/for-barn/bibliotekens-aktiviteter-for-barn?activityId=0d1aba41-f323-4e0d-a9ae-d1d62d210a71",
+   "kalla": "Göteborgs bibliotek",
+   "bild": "https://s3.eu-central-1.amazonaws.com/gbg.images/990a5363-2cac-4517-801c-b90b9cab01c1.png",
    "_mod": "gbg_bibliotek"
   },
   {
