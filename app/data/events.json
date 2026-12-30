@@ -1,9 +1,9 @@
 {
- "uppdaterad": "2026-12-29T21:11+00:00",
+ "uppdaterad": "2026-12-30T11:53+00:00",
  "kallor": [
   {
    "kalla": "Göteborgs bibliotek",
-   "antal": 35,
+   "antal": 34,
    "ok": true
   },
   {
@@ -18,7 +18,7 @@
   },
   {
    "kalla": "Västsverige",
-   "antal": 58,
+   "antal": 57,
    "ok": true
   }
  ],
@@ -43,7 +43,7 @@
   {
    "id": "gbg-c2054dcfe9",
    "titel": "Betraktelser i miniatyr",
-   "start": "2026-12-29",
+   "start": "2026-12-30",
    "slut": "2027-01-31",
    "plats": "Mölndals stadsmuseum",
    "ort": "Göteborg",
@@ -63,7 +63,7 @@
   {
    "id": "gbg-e02043709b",
    "titel": "Djuren i staden",
-   "start": "2026-12-29",
+   "start": "2026-12-30",
    "slut": "2028-01-09",
    "plats": "Göteborgs Naturhistoriska Museum",
    "ort": "Göteborg",
@@ -82,7 +82,7 @@
   {
    "id": "gbg-ff9ddf5df7",
    "titel": "Family Fun på Hjullovet",
-   "start": "2026-12-29",
+   "start": "2026-12-30",
    "slut": "2027-01-10",
    "ort": "Göteborg",
    "lat": 57.6898,
@@ -98,28 +98,9 @@
    "_mod": "goteborg"
   },
   {
-   "id": "gbg-8982c9a07c",
-   "titel": "Jul i Lisebergsparken 2026",
-   "start": "2026-12-29",
-   "slut": "2026-12-30",
-   "plats": "Liseberg",
-   "ort": "Göteborg",
-   "lat": 57.6952,
-   "lon": 11.9925,
-   "minuter": 26,
-   "gratis": false,
-   "miljo": "ute",
-   "kategori": "jul",
-   "beskrivning": "Julen på Liseberg välkomnar till en vintervärld med julmarknader, vintervakna karuseller och sex miljoner juleljus. Årets stora nyhet är Luma Celestia – en kilometerlång ljusvandring runt berget inne i parken. Julsäsongen pågår utvalda dagar 14 november–30 december.",
-   "url": "https://www.goteborg.com/evenemang/jul-i-lisebergsparken/",
-   "kalla": "goteborg.com",
-   "bild": "https://cms.goteborg.com/uploads/2022/09/luma_celestia_liseberg-750x422.jpg",
-   "_mod": "goteborg"
-  },
-  {
    "id": "gbg-04cab51bcb",
    "titel": "Jul på Aeroseum",
-   "start": "2026-12-29",
+   "start": "2026-12-30",
    "slut": "2027-01-10",
    "plats": "Aeroseum",
    "ort": "Göteborg",
@@ -137,7 +118,7 @@
   {
    "id": "vs-de81fdcfa4",
    "titel": "Jullov: Frågesport & frisk luft",
-   "start": "2026-12-29",
+   "start": "2026-12-30",
    "slut": "2027-01-11",
    "ort": "Myggenäs",
    "minuter": 30,
@@ -151,42 +132,9 @@
    "_mod": "vastsverige"
   },
   {
-   "id": "vs-47f786fb86",
-   "titel": "Jullov: Julöppet på Kultur- och Fritidscentra",
-   "start": "2026-12-29",
-   "slut": "2026-12-30",
-   "ort": "Höviksnäs",
-   "minuter": 32,
-   "gratis": false,
-   "miljo": "inne",
-   "kategori": "jul",
-   "beskrivning": "Välkommen till Kultur- och Fritidscentra under jullovet!",
-   "url": "https://www.vastsverige.com/tjorn/evenemang/juloppet-pa-kultur--och-fritidscentra/",
-   "kalla": "Västsverige",
-   "bild": "https://www.vastsverige.com/contentassets/2c657887317840369b416021bb4b315a/ungdomar-eventbild.jpg",
-   "_mod": "vastsverige"
-  },
-  {
-   "id": "vs-c7380c4821",
-   "titel": "Jullov: Tomteluvejakt",
-   "start": "2026-12-29",
-   "slut": "2026-12-30",
-   "plats": "Skärhamns bibliotek",
-   "ort": "Tjörn",
-   "minuter": 40,
-   "gratis": false,
-   "miljo": "inne",
-   "kategori": "jul",
-   "beskrivning": "Leta bland böcker och bokhyllor i hela biblioteket",
-   "url": "https://www.vastsverige.com/tjorn/evenemang/tomteluvejakt/",
-   "kalla": "Västsverige",
-   "bild": "https://www.vastsverige.com/contentassets/3893399da6b445e69bad8c29f17c0c77/pexels-karola-g-5725872.jpg",
-   "_mod": "vastsverige"
-  },
-  {
    "id": "gbg-a849b45819",
    "titel": "Ronja Rövardotter",
-   "start": "2026-12-29",
+   "start": "2026-12-30",
    "slut": "2027-01-03",
    "plats": "Lorensbergsteatern",
    "ort": "Göteborg",
@@ -205,7 +153,7 @@
   {
    "id": "gbg-aa1a1b49df",
    "titel": "Upptäck Alfons sagolika värld på jullovet",
-   "start": "2026-12-29",
+   "start": "2026-12-30",
    "slut": "2027-01-10",
    "plats": "Alfons Åbergs Kulturhus",
    "ort": "Göteborg",
@@ -224,7 +172,7 @@
   {
    "id": "vs-ec08e336b5",
    "titel": "Utställning: Britta Marakatt-Labba",
-   "start": "2026-12-29",
+   "start": "2026-12-30",
    "slut": "2027-04-11",
    "plats": "Nordiska Akvarellmuseet",
    "ort": "Tjörn",
@@ -241,7 +189,7 @@
   {
    "id": "gbg-73dcc4fa02",
    "titel": "Vinterljus i Göteborg – Reflektioner i Kungsparken",
-   "start": "2026-12-29",
+   "start": "2026-12-30",
    "slut": "2027-02-28",
    "ort": "Göteborg",
    "lat": 57.7008,
@@ -258,21 +206,40 @@
    "_mod": "goteborg"
   },
   {
-   "id": "gbib-de36aa5c7b",
-   "titel": "KUSIN KARAMELL och farmors guld med Teater Marang",
-   "start": "2026-12-30T11:00",
-   "slut": "2026-12-30T11:45",
-   "plats": "Torslanda bibliotek",
-   "ort": "Torslanda",
-   "minuter": 22,
-   "pris": "Gratis",
-   "gratis": true,
+   "id": "vs-ce3ea37985",
+   "titel": "Jullov: Tomteluvejakt",
+   "start": "2026-12-30T08:00",
+   "slut": "2026-12-30T15:00",
+   "plats": "Skärhamns bibliotek",
+   "ort": "Tjörn",
+   "minuter": 40,
+   "gratis": false,
    "miljo": "inne",
-   "kategori": "bibliotek",
-   "url": "https://goteborg.se/wps/portal/start/uppleva-och-gora/bibliotek/for-barn/bibliotekens-aktiviteter-for-barn?activityId=c0c08339-d8a0-405f-859f-70a976a1fab1",
-   "kalla": "Göteborgs bibliotek",
-   "bild": "https://s3.eu-central-1.amazonaws.com/gbg.images/8e1d10e2-3222-4e44-a82a-dd8f8b7de733.jpg",
-   "_mod": "gbg_bibliotek"
+   "kategori": "jul",
+   "beskrivning": "Leta bland böcker och bokhyllor i hela biblioteket",
+   "url": "https://www.vastsverige.com/tjorn/evenemang/tomteluvejakt/",
+   "kalla": "Västsverige",
+   "bild": "https://www.vastsverige.com/contentassets/3893399da6b445e69bad8c29f17c0c77/pexels-karola-g-5725872.jpg",
+   "_mod": "vastsverige"
+  },
+  {
+   "id": "gbg-6c7a3d32b0",
+   "titel": "Jul i Lisebergsparken 2026",
+   "start": "2026-12-30T12:00",
+   "slut": "2026-12-30T20:00",
+   "plats": "Liseberg",
+   "ort": "Göteborg",
+   "lat": 57.6952,
+   "lon": 11.9925,
+   "minuter": 26,
+   "gratis": false,
+   "miljo": "ute",
+   "kategori": "jul",
+   "beskrivning": "Julen på Liseberg välkomnar till en vintervärld med julmarknader, vintervakna karuseller och sex miljoner juleljus. Årets stora nyhet är Luma Celestia – en kilometerlång ljusvandring runt berget inne i parken. Julsäsongen pågår utvalda dagar 14 november–30 december.",
+   "url": "https://www.goteborg.com/evenemang/jul-i-lisebergsparken/",
+   "kalla": "goteborg.com",
+   "bild": "https://cms.goteborg.com/uploads/2022/09/luma_celestia_liseberg-750x422.jpg",
+   "_mod": "goteborg"
   },
   {
    "id": "gbib-9eb7b12f92",
@@ -290,6 +257,22 @@
    "kalla": "Göteborgs bibliotek",
    "bild": "https://s3.eu-central-1.amazonaws.com/gbg.images/491e7435-9916-4ed8-8f8a-336fbaadce67.png",
    "_mod": "gbg_bibliotek"
+  },
+  {
+   "id": "vs-fb1367f022",
+   "titel": "Jullov: Julöppet på Kultur- och Fritidscentra",
+   "start": "2026-12-30T16:00",
+   "slut": "2026-12-30T20:00",
+   "ort": "Höviksnäs",
+   "minuter": 32,
+   "gratis": false,
+   "miljo": "inne",
+   "kategori": "jul",
+   "beskrivning": "Välkommen till Kultur- och Fritidscentra under jullovet!",
+   "url": "https://www.vastsverige.com/tjorn/evenemang/juloppet-pa-kultur--och-fritidscentra/",
+   "kalla": "Västsverige",
+   "bild": "https://www.vastsverige.com/contentassets/2c657887317840369b416021bb4b315a/ungdomar-eventbild.jpg",
+   "_mod": "vastsverige"
   },
   {
    "id": "gbg-f4cc86ac14",
