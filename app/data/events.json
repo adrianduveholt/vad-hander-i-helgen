@@ -1,5 +1,5 @@
 {
- "uppdaterad": "2026-12-31T20:55+00:00",
+ "uppdaterad": "2027-01-01T12:50+00:00",
  "kallor": [
   {
    "kalla": "Göteborgs bibliotek",
@@ -24,26 +24,9 @@
  ],
  "events": [
   {
-   "id": "kungalv-943b3fe37c",
-   "titel": "Skaparateljé",
-   "start": "2026-08-15",
-   "slut": "2027-05-29",
-   "plats": "Ateljén, Mimers Kulturhus",
-   "ort": "Kungälv",
-   "minuter": 5,
-   "gratis": false,
-   "miljo": "inne",
-   "kategori": "bibliotek",
-   "beskrivning": "I Mimers ateljé finns möjligheter till skapande för hela familjen. Kreativt skapande med pedagog från Kungälvs kulturskola. För alla åldrar! Stängt helgdagar. Du hittar Ateljén mittemot teatern eller via biblioteket. Välkomna! Arrangör: Kungälvs kommun",
-   "url": "https://www.kungalv.se/kultur--fritid/evenemang-kungalv/skaparatelje2/",
-   "kalla": "Kungälvs kommun",
-   "bild": "https://www.kungalv.se/siteassets/bilder/evenemangskalendern/skaparatelje.jpg?preset=large",
-   "_mod": "kungalv"
-  },
-  {
    "id": "gbg-f4cc86ac14",
    "titel": "Jullov i Kaninlandet",
-   "start": "2026-12-31",
+   "start": "2027-01-01",
    "slut": "2027-01-10",
    "plats": "Liseberg",
    "ort": "Göteborg",
@@ -61,7 +44,7 @@
   {
    "id": "vs-de81fdcfa4",
    "titel": "Jullov: Frågesport & frisk luft",
-   "start": "2026-12-31",
+   "start": "2027-01-01",
    "slut": "2027-01-11",
    "ort": "Myggenäs",
    "minuter": 30,
@@ -73,42 +56,6 @@
    "kalla": "Västsverige",
    "bild": "https://www.vastsverige.com/contentassets/ddd39909a8514bada4fd929be10e0cb0/sundsb16_mrj-1-2-2.jpg",
    "_mod": "vastsverige"
-  },
-  {
-   "id": "vs-ec08e336b5",
-   "titel": "Utställning: Britta Marakatt-Labba",
-   "start": "2026-12-31",
-   "slut": "2027-04-11",
-   "plats": "Nordiska Akvarellmuseet",
-   "ort": "Tjörn",
-   "minuter": 40,
-   "gratis": false,
-   "miljo": "inne",
-   "kategori": "museum",
-   "beskrivning": "För allra första gången visas en utställning med Marakatt-Labbas verk på papper!",
-   "url": "https://www.vastsverige.com/tjorn/evenemang/utstallning-britta-marakatt-labba/",
-   "kalla": "Västsverige",
-   "bild": "https://www.vastsverige.com/contentassets/ffd856dad8184a96b0867a286124dfea/-britta-marakatt-labba--bildupphovsratt-2026.jpg",
-   "_mod": "vastsverige"
-  },
-  {
-   "id": "gbg-73dcc4fa02",
-   "titel": "Vinterljus i Göteborg – Reflektioner i Kungsparken",
-   "start": "2026-12-31",
-   "slut": "2027-02-28",
-   "ort": "Göteborg",
-   "lat": 57.7008,
-   "lon": 11.9659,
-   "minuter": 25,
-   "pris": "Gratis",
-   "gratis": true,
-   "miljo": "blandat",
-   "kategori": "jul",
-   "beskrivning": "Upptäck Göteborg i vinterskrud! Följ ljuskonsten genom Kungsparken, testa interaktiva ljus- och ljudinstallationer på vintertorgen och njut av stämningsfull körsång mitt i stan. Reflektioner i Kungsparken I Kungsparken väntar Reflektioner, en ljuskonstupplevelse med konstnärliga installationer och interaktiva verk. Följ parkens gångar och upptäck bland annat ljus- och ljudkonstverket Klockspelet, svävande…",
-   "url": "https://www.goteborg.com/evenemang/reflektioner-i-kungsparken/",
-   "kalla": "goteborg.com",
-   "bild": "https://cms.goteborg.com/uploads/2026/11/stills_kungsparken2025_jonatanfernstrom-750x562.jpg",
-   "_mod": "goteborg"
   },
   {
    "id": "gbg-aa1a1b49df",
@@ -127,6 +74,42 @@
    "url": "https://www.goteborg.com/evenemang/upptack-alfons-sagolika-varld-pa-jullovet/",
    "kalla": "goteborg.com",
    "bild": "https://cms.goteborg.com/uploads/2023/10/Alfons_jul_Alfons-Abergs-Kulturhus-750x750.png",
+   "_mod": "goteborg"
+  },
+  {
+   "id": "vs-ec08e336b5",
+   "titel": "Utställning: Britta Marakatt-Labba",
+   "start": "2027-01-01",
+   "slut": "2027-04-11",
+   "plats": "Nordiska Akvarellmuseet",
+   "ort": "Tjörn",
+   "minuter": 40,
+   "gratis": false,
+   "miljo": "inne",
+   "kategori": "museum",
+   "beskrivning": "För allra första gången visas en utställning med Marakatt-Labbas verk på papper!",
+   "url": "https://www.vastsverige.com/tjorn/evenemang/utstallning-britta-marakatt-labba/",
+   "kalla": "Västsverige",
+   "bild": "https://www.vastsverige.com/contentassets/ffd856dad8184a96b0867a286124dfea/-britta-marakatt-labba--bildupphovsratt-2026.jpg",
+   "_mod": "vastsverige"
+  },
+  {
+   "id": "gbg-73dcc4fa02",
+   "titel": "Vinterljus i Göteborg – Reflektioner i Kungsparken",
+   "start": "2027-01-01",
+   "slut": "2027-02-28",
+   "ort": "Göteborg",
+   "lat": 57.7008,
+   "lon": 11.9659,
+   "minuter": 25,
+   "pris": "Gratis",
+   "gratis": true,
+   "miljo": "blandat",
+   "kategori": "jul",
+   "beskrivning": "Upptäck Göteborg i vinterskrud! Följ ljuskonsten genom Kungsparken, testa interaktiva ljus- och ljudinstallationer på vintertorgen och njut av stämningsfull körsång mitt i stan. Reflektioner i Kungsparken I Kungsparken väntar Reflektioner, en ljuskonstupplevelse med konstnärliga installationer och interaktiva verk. Följ parkens gångar och upptäck bland annat ljus- och ljudkonstverket Klockspelet, svävande…",
+   "url": "https://www.goteborg.com/evenemang/reflektioner-i-kungsparken/",
+   "kalla": "goteborg.com",
+   "bild": "https://cms.goteborg.com/uploads/2026/11/stills_kungsparken2025_jonatanfernstrom-750x562.jpg",
    "_mod": "goteborg"
   },
   {
@@ -1777,6 +1760,23 @@
    "_mod": "vastsverige"
   },
   {
+   "id": "kungalv-65a71eb4d2",
+   "titel": "Skaparateljé",
+   "start": "2027-08-15",
+   "slut": "2028-05-29",
+   "plats": "Ateljén, Mimers Kulturhus",
+   "ort": "Kungälv",
+   "minuter": 5,
+   "gratis": false,
+   "miljo": "inne",
+   "kategori": "bibliotek",
+   "beskrivning": "I Mimers ateljé finns möjligheter till skapande för hela familjen. Kreativt skapande med pedagog från Kungälvs kulturskola. För alla åldrar! Stängt helgdagar. Du hittar Ateljén mittemot teatern eller via biblioteket. Välkomna! Arrangör: Kungälvs kommun",
+   "url": "https://www.kungalv.se/kultur--fritid/evenemang-kungalv/skaparatelje2/",
+   "kalla": "Kungälvs kommun",
+   "bild": "https://www.kungalv.se/siteassets/bilder/evenemangskalendern/skaparatelje.jpg?preset=large",
+   "_mod": "kungalv"
+  },
+  {
    "id": "gbg-5eea90eb50",
    "titel": "Bokmässan 2027",
    "start": "2027-09-23",
@@ -1790,6 +1790,22 @@
    "kalla": "goteborg.com",
    "bild": "https://cms.goteborg.com/uploads/2023/01/Bokmassan-2023-fotograf-Natalie-Greppi-HQ-182-750x500.jpg",
    "_mod": "goteborg"
+  },
+  {
+   "id": "kungalv-1059b20ed8",
+   "titel": "Aktiviteter för barn och ungdomar på lovet",
+   "start": "2027-12-18",
+   "slut": "2028-01-11",
+   "ort": "Kungälv",
+   "minuter": 5,
+   "gratis": true,
+   "miljo": "ute",
+   "kategori": "jul",
+   "beskrivning": "På den här sidan hittar du aktiviteter för barn och unga under skolornas lov. Vi samlar allt som händer här, så att du enkelt kan få en överblick och hitta något som passar just dig. Aktiviteterna publiceras löpande. Vissa är klara redan nu, andra kommer in allt eftersom och kan dyka upp nära inpå lovet. En del aktiviteter behöver du anmäla dig till, andra kan du bara dyka upp på. Dela gärna sidan med någon du vill…",
+   "url": "https://www.kungalv.se/kultur--fritid/evenemang-kungalv/skollov/",
+   "kalla": "Kungälvs kommun",
+   "bild": "https://www.kungalv.se/siteassets/bilder/evenemangskalendern/skollov/skollov_vinter.png?preset=large",
+   "_mod": "kungalv"
   }
  ]
 }
